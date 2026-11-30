@@ -1,0 +1,179 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C13",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C87",
+      "C88",
+      "C89"
+    ],
+    "result": "The authors introduce a neuronal least-action (NLA) principle as a theoretical framework for cortical processing. The principle postulates that voltage dynamics of pyramidal neurons prospectively minimize local somato-dendritic mismatch errors, with implications for output neurons (minimizing behavioral error) and deep network neurons (prospective firing to overcome delays). The framework connects local neuronal errors to global behavioral errors and derives local gradient-based plasticity rules.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge this as a 'potentially important theoretical framework' (Editor's summary) that 'describes a theoretical framework to link predictive coding, error-based learning, and neuronal dynamics' (Reviewer 3). Reviewer 3 specifically notes that 'no theory had to my knowledge related adaptive dynamics widely observed in the brain...with the dynamics of learning rules,' indicating the novelty is recognized. The reviewers do not challenge the core theoretical formulation itself.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C32",
+      "C35",
+      "C37",
+      "C100",
+      "C101"
+    ],
+    "result": "The NLA principle predicts prospective (phase-advanced) firing rates in cortical neurons. The authors cite experimental evidence showing that instantaneous spike rates of cortical pyramidal neurons are phase-advanced relative to sinusoidal input (Köndgen et al., 2008), and that apical current injection causes lag-less somatic voltage responses (Ulrich, 2002). Similar prospective coding is cited in retinal ganglion cells and cerebellar Purkinje cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these experimental observations or their relevance to the model. Reviewer 3 explicitly notes that the theory 'related adaptive dynamics widely observed in the brain (referred to as prospective coding in the text, but is sometimes referred to as adaptive coding or redundancy reduction),' acknowledging the empirical basis. The cited experimental data is accepted without critique.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C62",
+      "C63"
+    ],
+    "result": "Simulations demonstrate that a recurrently connected network following NLA dynamics can learn to represent intracortical EEG (iEEG) data from epileptic patients (Figure 3b,c). After training, the network can reproduce activity at non-nudged electrodes when presented with a subset of electrode recordings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the simulations as part of 'multiple and diverse simulations illustrating the model's functioning' (Reviewer 2). No specific concerns are raised about the iEEG reproduction results. The demonstration is treated as one of several illustrations of the framework's capabilities.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C65",
+      "C69",
+      "C70",
+      "C71",
+      "C83",
+      "C86"
+    ],
+    "result": "The NLA framework enables real-time learning with extremely short stimulus presentation times (5-200ms) through prospective coding, which allows instantaneous voltage propagation and continuous synaptic plasticity without requiring steady states. Networks can learn MNIST digit classification with presentation times as short as 5ms, which is impossible without lookahead firing rates. The microcircuit can learn simultaneously without fine-tuning when interneuron populations are sufficiently large.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes that 'no theory had to my knowledge related adaptive dynamics...with the dynamics of learning rules,' implicitly acknowledging the real-time learning capability as novel. The reviewers describe 'multiple and diverse simulations' (Reviewer 2) without challenging the MNIST results or the claims about instantaneous processing. The 'provided evidence is solid' (Editor's summary) suggests acceptance of these simulation results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C48",
+      "C51"
+    ],
+    "result": "The authors apply the NLA framework to motor control, proposing a 'moving equilibrium hypothesis' where sensory input, network state, motor commands, and muscle feedback are in instantaneous equilibrium during movement. They cite evidence that muscle spindles prospectively encode length/velocity and are adjusted before movement starts, and that spindle activity correlates with movement errors during learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the motor control application or the cited experimental evidence. The framework is described as linking to 'normative or observational constraints' (Reviewer 3), and the motor control interpretation appears to be accepted as one application domain. No specific critiques of the moving equilibrium hypothesis are raised.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C72",
+      "C77",
+      "C80"
+    ],
+    "result": "The authors propose a cortical microcircuit implementation where interneurons extract apical errors through lateral inhibition that cancels top-down feedback. When lateral feedback weights are learned appropriately (Theorem 2), apical prediction errors take the role of backpropagated errors in classical backpropagation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes that 'the credit assignment problem is solved by an apical-compartment projecting set of interneurons with learning rules whose role is to align many weight matrices.' The microcircuit mechanism is acknowledged as part of the theoretical framework without specific challenges, though Reviewer 3 mentions 'there remain a few thorny assumptions (unobserved details of the learning rules or soma-dendrites interactions),' suggesting some uncertainty about biological implementation details rather than rejection of the concept.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C95",
+      "C96",
+      "C97",
+      "C98"
+    ],
+    "result": "The NLA framework integrates and extends multiple existing theoretical approaches: it builds on output nudging (Urbanczik & Senn 2014), lateral inhibition microcircuits (Sacramento et al. 2018), Equilibrium Propagation (Scellier & Bengio 2017), and predictive coding (Rao & Ballard 1999). The theory covers both weak and strong nudging and generalizes from steady-state to real-time dynamics, distinguishing itself by using prospective (not just instantaneous) prediction errors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly acknowledges that 'much of the article agglomerates previous theoretical papers by the same authors' but notes 'a number of adaptations to previous theoretical results were necessary, so the present article is not easily reduced to a compendium of previous pre-prints.' The integration and extension of prior work is recognized as legitimate theoretical contribution rather than mere compilation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "The authors characterize NLA as a 'bottom-up' theory building from neurons to behavior, contrasting it with the free energy principle's 'top-down' approach. The theory makes specific predictions for synaptic plasticity and suggests that learning is more robust when error representation learning occurs during sleep-like phases without output teaching.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the theoretical positioning and characterization without challenge. Reviewer 3 notes the theory 'is likely going to be regarded as an important step towards a comprehensive theory of the brain,' suggesting the bottom-up approach and theoretical framing are viewed favorably. The comparison to free energy principle and discussion of learning phases are not contested.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C39",
+      "C102",
+      "C103",
+      "C104"
+    ],
+    "result": "The authors claim instantaneous voltage propagation is independent of network size and depth in feedforward networks, that the framework is consistent with prospective sensory processing in human cortex, and suggest potential applications to neuromorphic hardware and future extensions to spiking neurons, attention mechanisms, and other features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These claims about instantaneity, consistency with human data, and future directions are not challenged by reviewers. They are treated as reasonable theoretical predictions and potential applications. Reviewer 3's statement that the theory 'is likely going to be regarded as an important step' suggests acceptance of its potential for future development.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C14",
+      "C15",
+      "C49"
+    ],
+    "result": "The authors provide background context citing that machine learning and neuroscience have revealed near-optimal strategies, that the physical least-action principle can derive equations of motion, and that prior minimal action principles exist in motor control. They position their work as reformulating the equilibrium point hypothesis in a dynamical setting.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background and contextual claims are standard citations and positioning statements that reviewers do not challenge. They serve to motivate and contextualize the work rather than make novel empirical claims.",
+    "result_type": "MINOR"
+  }
+]

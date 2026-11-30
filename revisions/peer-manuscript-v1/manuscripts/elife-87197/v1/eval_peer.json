@@ -1,0 +1,306 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "result": "The study demonstrates that human participants achieved 77.94% accuracy on reading comprehension questions, while simple heuristic models (orthographic: 25.6%, semantic: 27.3%) and the SAR model (47.6%) performed poorly. Transformer-based models achieved 37.08% accuracy after pre-training and 73% after fine-tuning, indicating that the task requires complex contextual integration beyond word-level matching.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the study's methodological rigor and do not challenge the task performance results. One reviewer notes the study 'leverages recent models from the NLP literature which are known to provide strong performance on such question-answering tasks,' implicitly accepting the reported model accuracies. The ecological validity of the stimuli is praised, supporting the human performance data.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C51",
+      "C52",
+      "C60",
+      "C61",
+      "C71",
+      "C72"
+    ],
+    "result": "Reading speeds varied systematically across experiments: Experiment 1 (457±142 words/min, almost twice normal reading speed), Experiment 2 (298±123 words/min), Experiment 3 (506±155 words/min), and Experiment 4 (225±40 words/min). These differences reflect task-specific reading strategies, with faster speeds when questions were previewed and question types were blocked.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question the reading speed measurements. One reviewer explicitly notes that 'participants show faster reading and modulated eye-movement patterns of short passages when given a preview of a question,' directly supporting the reported speed differences. The experimental manipulation is described as a strength that 'allowed the paper to assess how different reading task conditions influence reading and eye movements.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C53",
+      "C63",
+      "C73"
+    ],
+    "result": "Transformer-based DNN attention weights predicted human word reading time with correlations around 0.3 for randomly initialized models, 0.5 for pre-trained models, and higher for fine-tuned models (especially for local questions). This predictive power was significantly higher than heuristic models (~0.2) and the SAR model (~0.1), and varied systematically across experimental conditions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers consistently affirm this core finding. The editor states the study 'reveals that attention-weights from a deep neural network show a statistically reliable fit to the word-level reading patterns of humans.' One reviewer notes 'the attention weights of a Transformer-based neural network (BERT and variants) show a statistically reliable fit to these reading patterns above-and-beyond text- and semantic-similarity baseline metrics.' The evidence is described as 'convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C54",
+      "C64",
+      "C74"
+    ],
+    "result": "Text features (layout and word properties) and question relevance significantly predicted word reading time, with differential effects across question types and experiments. Layout features showed higher predictive power for global than local questions. Even after regressing out text features and question relevance, DNN attention weights retained significant predictive power (~0.2-0.3), indicating they capture additional variance beyond these explicit features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise this aspect of the methodology. One reviewer states 'the modeling uses text- and question-based features in addition to DNNs, specifically evaluates relevant effects, and compares vanilla pretrained and task-finetuned models. This makes the results more transparent and helps assess the contributions of task optimization.' The role of question relevance is noted as establishing 'the claim that human reading is predicted better by task-optimized attention distributions.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C56",
+      "C57",
+      "C58",
+      "C67",
+      "C68",
+      "C69",
+      "C76",
+      "C77"
+    ],
+    "result": "Question-relevant words showed distinct spatial distributions: for global questions, they concentrated near passage beginnings, while for local questions they were uniformly distributed. Readers spent more time on question-relevant lines and passage beginnings, with effects varying by question type and experimental condition. These effects were strongest in Experiment 1 (blocked design) and weakest in Experiment 4 (no question preview).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings as evidence for task-directed attention. One reviewer notes 'the role of the task is further established by directly modeling the question relevance of each word,' and cites '(i) a role of question relevance in influencing reading in Expts 1-2 but not 4' as supporting the task optimization hypothesis. The experimental manipulation across conditions is praised as strengthening the conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C55",
+      "C65",
+      "C66",
+      "C75",
+      "C81",
+      "C82"
+    ],
+    "result": "Different eye-tracking measures revealed temporal dynamics of attention: layout and word features primarily influenced gaze duration (early processing), while question relevance primarily influenced rereading counts (late processing). This pattern was consistent across experiments, with stronger effects in L2 readers compared to native readers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these temporal dynamics findings. The hierarchical processing interpretation aligns with the reviewers' acceptance of the overall task optimization framework. One reviewer notes the study 'considers a substantially more high-level task in comparison to prior work,' implicitly accepting the complexity of the processing stages revealed by different eye-tracking measures.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C110"
+    ],
+    "result": "Layer-wise analysis of DNN models revealed hierarchical attention control: shallow layers were sensitive to text features across all model types, while deep layers were sensitive to question relevance only in fine-tuned models. Pre-training produced text-based attention explaining general-purpose reading (Experiment 4), while fine-tuning produced goal-directed attention (Experiments 1-3).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this hierarchical finding as a key contribution. One reviewer explicitly notes 'the modeling...compares vanilla pretrained and task-finetuned models' as a strength, and cites '(ii) the fact that fine-tuned DNNs improve prediction of gaze in Expts 1-2 but not 4' as supporting evidence. The layer-wise analysis is not questioned and aligns with the accepted task optimization framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C59",
+      "C62",
+      "C70",
+      "C78",
+      "C103"
+    ],
+    "result": "Language proficiency and task design modulated attention patterns: L2 readers (Experiment 2) showed stronger question relevance effects than native readers (Experiment 3), though both groups achieved comparable accuracy. Blocking question types (Experiment 1) led to stronger task-specific strategies than mixing them (Experiment 2). Reading without question preview (Experiment 4) eliminated question relevance effects, confirming their task-dependence.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise the cross-experiment design. One reviewer states 'multiple experiments provide reasonable effort towards generalization across readers and different reading scenarios' and notes 'the paper conducts experiments on both L2 and L1 speakers' as a strength. The task-dependence findings are accepted as supporting the optimization hypothesis, with one reviewer citing the contrast between Experiments 1-3 and 4 as key evidence.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C99",
+      "C100",
+      "C114",
+      "C115"
+    ],
+    "result": "The study's central claim is that human attention distribution during goal-directed reading can be explained by task-optimized DNN attention weights, even though DNNs were trained without access to human eye-tracking data. Transformer models outperformed simpler models (heuristics, SAR) that failed to capture human performance, suggesting task optimization as a computational principle underlying human attention.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers consistently endorse this main conclusion. The editor states the work 'strengthens a line of research arguing that attention in reading reflects task optimization.' One reviewer notes 'results are taken to support the theoretical claim that human reading reflects task-optimized attention allocation' and states 'the modeling results contribute to theoretical understanding of human reading behavior, and strengthens a line of research arguing that it reflects task-adaptive behavior.' The evidence is described as 'convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C59"
+    ],
+    "result": "Experiment 1's blocked design encouraged development of question-type-specific reading strategies, leading to faster reading and stronger task modulation compared to Experiment 2's mixed design. However, fine-tuning DNNs on specific question types did not reproduce this differential behavior in model predictions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer identifies this as a limitation: 'Experiment 1 tests questions from different types in blocks (local and global), and the paper provides evidence that this encourages the development of question-type-specific reading strategies...On the other hand, finetuning the model on one of the two types does not seem to reproduce this differential behavior, in the sense that fit to reading data is not improved. In this sense, the model seems to have limited abilities in reproducing the observed task dependence of human reading.' This represents a gap between human and model behavior.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "The study provides theoretical context explaining why transformer-based DNNs might generate human-like attention: pre-training on word prediction tasks introduces sensitivity to word surprisal (known to affect human reading), tokenization processes create length-based attention biases similar to human fixation patterns, and task-optimized DNNs have been shown to explain neural responses in other domains.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this theoretical framing without challenge. One reviewer notes the study 'is methodologically well grounded in the NLP literature' and 'leverages recent models from the NLP literature which are known to provide strong performance on such question-answering tasks.' The connection to prior work on DNNs explaining neural responses is implicitly accepted as part of the study's motivation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C101",
+      "C102",
+      "C104"
+    ],
+    "result": "The study situates its findings within prior reading research, noting that classic models (E-Z reader, SWIFT) focus on single-sentence reading and basic text features, while goal-directed reading research has shown inconsistent results regarding attention to task-relevant information. The current findings help explain this inconsistency by showing effects vary with reader proficiency and task difficulty.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this contextualization. One reviewer notes 'while the claim that human attention reflects optimal behavior is not new, the paper considers a substantially more high-level task in comparison to prior work,' acknowledging the study's contribution relative to existing literature. The theoretical discussion is not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C111",
+      "C112",
+      "C113"
+    ],
+    "result": "The study addresses mixed findings in prior DNN interpretability research by showing that last-layer attention weights correlate with task relevance but may not robustly predict human reading time (especially for native readers), while shallower layers reliably capture text feature effects across reader populations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this interpretation of prior literature or the study's contribution to resolving inconsistencies. The layer-wise analysis is accepted as providing insight into why previous studies found variable correlations between DNN attention and human reading patterns.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The authors acknowledge that human-like attention may not be a unique solution to the reading task, but argue that sharing attention distributions with humans provides interpretability for computational models. The dataset and methods offer a probe for testing biological plausibility of NLP models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this framing. One reviewer states 'the data are likely to be useful as a benchmark in further modeling of eye-movements, an area of interest to computational research on psycholinguistics.' Another notes 'the methods and data presented in this study are valuable for gaining insights into the psychological mechanisms of reading' and 'may prove instrumental in enhancing the performance of future DNN models.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124"
+    ],
+    "result": "The experimental materials consisted of 800 question/passage pairs from the RACE dataset, covering six question types (three local, three global), with questions requiring inference rather than simple word matching. Participants were high-proficiency L2 readers (Experiments 1, 2, 4) or native readers (Experiment 3) who demonstrated high confidence and accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise the materials and participant selection. One reviewer states 'the present study employed stimuli consisting of paragraphs read by middle and high school students, covering a wide range of diverse topics. This choice ensured that the reading experience for participants remained natural, ultimately enhancing the ecological validity of the findings and conclusions.' The task difficulty is accepted as appropriate for testing the optimization hypothesis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C14",
+      "C21"
+    ],
+    "result": "The study notes that recent DNN models (GPT-3.5, GPT-4) have shown remarkable capabilities but could not be evaluated due to lack of code access, representing a limitation of the investigation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer explicitly identifies this as a weakness: 'recent months have seen significant advancements in Deep Neural Network (DNN) models, including the development of models such as GPT-3.5 and GPT-4...However, as the code for these cutting-edge models was not publicly accessible, they were unable to evaluate whether the attention mechanisms in the most up-to-date DNN models could provide improved predictions for human eye-movement data. This constraint represents a limitation in the investigation.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "The study tested multiple transformer architectures (BERT, ALBERT, RoBERTa) that varied in size, training data, and other characteristics, but the specific model characteristics supporting their fit to human reading patterns are not always clear.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer notes as a weakness: 'Generalization across neural network models may be limited (models differ in size, training data etc.); it is thus not always clear which specific model characteristics support their fit to human reading patterns.' This suggests the reviewer would like more systematic analysis of which model properties drive the human-model correspondence.",
+    "result_type": "MINOR"
+  }
+]

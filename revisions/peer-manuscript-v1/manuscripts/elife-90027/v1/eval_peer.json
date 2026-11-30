@@ -1,0 +1,161 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C19",
+      "C20",
+      "C21",
+      "C25",
+      "C26",
+      "C31",
+      "C32",
+      "C33",
+      "C55",
+      "C56",
+      "C57",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "The authors simulated 100,000 phenotypically diverse cardiomyocytes without drugs to identify a linear decision boundary separating ectopic from benign phenotypes in parameter space. They defined the 'axis of arrhythmia' as orthogonal to this boundary, representing the shortest path to ectopy, and used projection onto this axis to calculate drug risk scores without requiring drug-specific simulations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised this approach as 'novel,' 'compelling,' 'potentially paradigm-shifting,' and demonstrating 'elegance' in communication. One reviewer noted it provides 'novelty in a way that is potentially paradigm-shifting' and another highlighted 'the method is potentially useful because of its simplicity, accessibility, and ease of use.' The core methodological innovation was accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C7",
+      "C49",
+      "C50",
+      "C51"
+    ],
+    "result": "The method achieved 88.1–90.8% classification accuracy across different dosages when tested on 109 drugs, with AUROC values of 91.3–91.5%, outperforming the conventional hERG assay (78.9% accuracy).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledged the method's performance, one reviewer noted 'the comparison to conventional approaches suggests that the presented method isn't necessarily better than conventional methods' and questioned whether 'the method yield important information when realistic drug concentrations are used.' Another reviewer raised concerns about data quality affecting results, indicating uncertainty about the practical significance of the accuracy improvements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C24",
+      "C29",
+      "C30"
+    ],
+    "result": "The use of logarithmic coordinates transforms multiplicative drug blockade into an additive process, which is crucial for the mathematical framework enabling linear analysis of drug effects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge this mathematical foundation. One reviewer praised 'the clear explication of difficult concepts' and noted the 'novel combination of detailed mechanistic simulations with rigorous statistical modeling,' implicitly accepting the logarithmic framework as valid.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "The method correctly predicted that Ajmaline is pro-arrhythmic (risk score +1.16, 26% population susceptible) while Linezolid is not (risk score -1.18, 0.0095% susceptible), with the negative score suggesting potential anti-arrhythmic properties for Linezolid.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge these specific drug examples or the population risk calculations. The case studies were presented as validation of the method, and reviewers' acceptance of the overall approach implicitly supports these illustrative results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C47"
+    ],
+    "result": "Drug action changes direction with dosage due to differing response rates for each ion channel, causing curvilinear pathways in parameter space.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer specifically raised concerns about this finding, noting 'when a drug blocks multiple channels, it is not only the IC50 but also the Hill coefficient that can differ' and that 'if the Hill coefficients were to be significantly different, the concentration-dependent curves shown in Figure 6 could look very different.' The reviewer also noted difficulty comprehending the curved lines and requested clarification about 'hidden channels' (INaL & IKs) not shown in 2D projections.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C58",
+      "C59",
+      "C60"
+    ],
+    "result": "The method can predict population susceptibility without explicit simulation because drug blockade and phenotypic diversity are mathematically interchangeable, both operating on ion channel conductances.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge this theoretical insight. One reviewer praised the 'elegance' of the approach and another noted the 'novel combination of detailed mechanistic simulations with rigorous statistical modeling,' accepting the mathematical equivalence underlying population risk prediction.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C61",
+      "C63",
+      "C64",
+      "C65",
+      "C67",
+      "C69",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "The method's performance is comparable to existing approaches (MICE, Bnet, CiPA models) while combining biophysical realism with computational simplicity, resolving the debate between model complexity and practical applicability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer explicitly stated 'I have struggled to grasp the exceptional novelty of the new metric as presented' and noted 'the comparison to conventional approaches suggests that the presented method isn't necessarily better than conventional methods.' This directly challenges the claim that the method represents a significant advance over existing approaches, despite the authors' framing.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C80",
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "The method has limitations including heterogeneous data quality from multiple sources, variability in drug measurements across laboratories, dependence on a single model variant (ORd) at one pacing rate (1 Hz), and potential sensitivity to Hill coefficients.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly raised these limitations. One noted 'the method described in the manuscript suffers from a number of weaknesses that plague current screening methods. Included in these are the data quality and selection used to inform the drug-blocking profile' and 'there doesn't seem to be any consideration of pacing frequency.' Another reviewer emphasized the Hill coefficient issue as 'the most important scientific issue that can be addressed.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C54",
+      "C76"
+    ],
+    "result": "The method's simplicity (calculable with pen and paper using standard patch clamp data) will accelerate adoption of computational assays and reduce animal testing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While one reviewer noted the method 'adds to the field for this reason - a number of existing methods are overly complex and unwieldy,' another reviewer questioned the practical impact, stating 'I have struggled to grasp the exceptional novelty' and noting 'the badly needed future state must include a component of precision medicine,' suggesting the method may not address critical future needs.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C4",
+      "C6"
+    ],
+    "result": "Assessing risk using four ion currents (IKr, ICaL, INaL, IKs) is better than the standard single-channel (hERG/IKr) approach, and the axis of arrhythmia serves as a yardstick for quantifying risk from multi-channel blockade profiles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the multi-channel approach as an improvement. One noted it represents a 'method for predicting drug safety that can be used during drug development' and praised the 'novel combination of detailed mechanistic simulations with rigorous statistical modeling.' The multi-channel framework was not challenged.",
+    "result_type": "MAJOR"
+  }
+]

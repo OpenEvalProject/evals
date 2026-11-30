@@ -1,0 +1,213 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C14",
+      "C15",
+      "C20",
+      "C58",
+      "C63",
+      "C64"
+    ],
+    "result": "The authors analyzed single-cell methylation data from 15,000-21,000 cells across three male brains, using ~31,000 X-chromosome fCpG sites with sparse coverage (<5% of CpG sites sequenced). X-chromosome sites were chosen because single reads can infer binary methylation states in males, with at least 500 fCpGs covered per cell and ~48 common sites between cell pairs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises significant concerns about data sparsity and representativeness, noting 'the methylation status is detected in only a small fraction (~500/31,000 = 1.6%) of fCpGs per cell, with only 48 common sites identified between cell pairs' and questions 'whether these fCpGs are truly representative.' Reviewer 2 also challenges the reliability of single-read methylation calls: 'the confidence in determining its methylation status (0 or 1) is questionable when a CpG site is covered by only one read.' While the data collection is not disputed, its adequacy for the conclusions is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C13",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C43",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C83"
+    ],
+    "result": "The barcode appears to initialize as predominantly methylated in progenitor cells and progressively demethylates during development, with early-appearing neurons (brainstem, thalamus) showing higher methylation (~58-80%) than later-appearing excitatory neurons and glial cells. This pattern was consistent across all three brains and correlates with known developmental timing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 fundamentally challenges the interpretation, stating 'the author assumed that the early-formed brain stem would resemble progenitors better and have a higher average methylation level than the forebrain - however, this difference in DNA methylation status could well reflect cell-type-specific gene expression instead of cell lineage progression.' This represents a critical alternative hypothesis that the authors have not adequately ruled out. Reviewer 1 notes 'inconsistent or erroneous use of neurodevelopmental concepts which hinders appropriate interpretation of the results,' suggesting the developmental framework may be flawed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C7",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C66",
+      "C71",
+      "C72"
+    ],
+    "result": "The barcodes show sufficient polymorphism to distinguish most cells, with average pairwise differences (PWDs) of ~0.47 between cells. About 10 cell pairs per million were closely related (PWD <0.05), occurring ~2.9 times more frequently within brains than between brains. Cells of the same phenotype showed lower PWDs, suggesting common ancestry.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not directly challenge the polymorphism data, Reviewer 2's fundamental concern about methylation instability undermines confidence in these findings: 'DNA methylation is unstable across cell divisions and differentiation, and is hardly called barcodes.' The observation that closely related cells had fewer matching sites and were more common early in development (C30, C72) suggests potential false positives from chance matching, which the authors acknowledge but reviewers find insufficiently addressed. The editor notes 'the evidence supporting the claims of the author remains incomplete.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C73",
+      "C74",
+      "C75",
+      "C84"
+    ],
+    "result": "Phylogenetic trees constructed from ~1000 cells using IQtree show sequential branching roughly consistent with caudal-to-rostral brain development, with brainstem neurons branching early and hippocampal neurons at the terminus. However, bootstrap support was typically <15%, indicating low statistical confidence.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 1 states the authors 'failed to convincingly show the power of fCpG analysis to determine lineages in the human brain' and notes 'the application to detect specific lineages is less convincing.' The extremely low bootstrap support (<15%) acknowledged by the authors severely undermines confidence in the tree topology. Reviewer 2's concern that 'DNA methylation is unstable across cell divisions' directly challenges whether these trees represent true lineage relationships. The editor concludes 'the evidence supporting the claims of the author remains incomplete.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C6",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C44",
+      "C45",
+      "C76",
+      "C77",
+      "C86",
+      "C87"
+    ],
+    "result": "The barcodes suggest inhibitory neurons have high lineage fidelity (>90%) and show more tangential migration than excitatory neurons, with related inhibitory neurons found in the same cortical region only ~25% of the time versus ~50% for excitatory neurons. Some evidence suggests common progenitors for inhibitory and excitatory neurons early in development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 specifically questions the migration findings: 'The conclusion that excitatory neurons undergo tangential migration is unclear - how far away did the author mean for the tangential direction? Lateral dispersion is known, but it is hard to believe that the excitatory neurons travel across different brain regions.' The authors themselves acknowledge (C77, C88) that 'the extent of migration is uncertain due to sparse sampling and because barcodes can match by chance' and that 'the approach remains speculative due to several factors: the absence of direct experimental validation, limited experimental cell sampling, and the possibility that barcode similarities may arise by chance.' These caveats significantly undermine confidence in the lineage and migration conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C8",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C89"
+    ],
+    "result": "DNA methylation replication errors are much higher than base replication errors, allowing fCpGs to distinguish cells more efficiently than mutations. The barcode shows balanced fluctuating methylation (both demethylation and remethylation) rather than unidirectional demethylation, as no fully demethylated neurons were observed and brain tumors maintained ~50% methylation despite additional divisions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 2 fundamentally challenges the stability assumption underlying the entire approach: 'DNA methylation is unstable across cell divisions and differentiation, and is hardly called barcodes' and 'The unstable nature of CpG methylation would introduce significant problems in inferring the true cell lineage.' The reviewer explicitly states 'it is questionable that CpG methylation is always stably inherited by daughter cells' and notes 'This problem is even more concerning in the last section of the results, where CpG status fluctuates in post-mitotic cells.' The claim of balanced fluctuation (C48, C89) actually undermines rather than supports the barcode concept, as it introduces uncertainty about whether observed differences reflect lineage or stochastic fluctuation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C9",
+      "C19",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "Most fCpG sites (84%) are intergenic or in unexpressed genes, suggesting their methylation is neutral and not subject to selection. The authors acknowledge untested assumptions including constant error rates, neutrality, and a methylated starting state. While epigenetic remodeling could erase barcode information, the range of PWDs within cell types suggests fCpG sites are not systematically altered.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 challenges the fundamental assumptions: 'The manuscript frequently states assumptions in a tone of conclusions and interprets results without rejecting alternative hypotheses.' The neutrality assumption is particularly problematic given Reviewer 2's point that methylation differences 'could well reflect cell-type-specific gene expression instead of cell lineage progression.' The authors' own acknowledgment (C52) that interpretation 'relies on several untested assumptions' combined with the potential for epigenetic remodeling (C53) creates substantial uncertainty. Reviewer 1 notes 'inconsistent or erroneous use of neurodevelopmental concepts,' suggesting the biological framework may be flawed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "Trees reconstructed with more neurons (~2800) showed greater evidence of localized excitatory neuron radial migration, though related lower and upper layer excitatory neuron pairs remained uncommon, possibly due to sparse sampling of small radial clonal units. Neurons of the same subtype remained more related.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the observation that more cells improve resolution is logical, Reviewer 1's concern about the migration conclusions applies here: the interpretation of radial migration patterns is questionable given the sparse sampling and potential for chance matches. The authors' own caveat (C40, C78) that the rarity of related layer pairs 'may reflect the unlikely chance of sampling very small radial clonal units' suggests the data may be insufficient to draw strong conclusions about migration patterns. The low bootstrap support (<15%) further undermines confidence in these tree-based inferences.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C81",
+      "C82"
+    ],
+    "result": "The authors position fCpG barcodes as markers of somatic cell ancestry rather than cell type classifiers, leveraging the brain's developmental biology where neurons stop dividing at defined times and locations, enabling validation through 'serial sampling' of adult neurons that differentiated at different developmental stages.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This conceptual framework is not directly challenged by reviewers, but its validity depends entirely on the fundamental assumptions about methylation stability and inheritance that Reviewer 2 questions. The editor's assessment that this is 'a valuable conceptual approach' but with 'incomplete' evidence suggests the concept has merit but requires better validation. Reviewer 2's requirement to 'test whether the DNA methylation patterns can faithfully track cell lineages with in vitro differentiated & visibly tracked cell lineages' indicates the validation strategy is insufficient.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C51",
+      "C55",
+      "C56",
+      "C57",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "The authors suggest future improvements including combining mutations with fCpGs, targeted sequencing of informative sites, and potential applications to other tissues. They note preliminary evidence of lineage heterogeneity between individuals and suggest a common initialized state could enable standardized fate maps.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are speculative suggestions for future work that reviewers do not challenge. They represent reasonable directions if the fundamental methodological concerns are addressed. The observation of inter-individual variation (C92) is descriptive and not disputed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C12",
+      "C16",
+      "C17",
+      "C18",
+      "C26",
+      "C46",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C65"
+    ],
+    "result": "The manuscript includes various methodological details and established biological knowledge about brain development, including that brain growth is largely prenatal, development follows caudal-to-rostral patterns, and brainstem neurons emerge early. Technical details about PWD calculations, IQtree parameters, and autosomal CpG requirements are provided.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These methodological and background claims are not challenged by reviewers. They represent either established knowledge or straightforward descriptions of analytical procedures. However, Reviewer 1 notes 'inconsistent or erroneous use of neurodevelopmental concepts,' suggesting some of the developmental biology framing may be problematic, though specific claims are not identified.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C49",
+      "C50",
+      "C51",
+      "C171"
+    ],
+    "result": "The authors developed sarcApp and yoU-Net, software tools for automatic binarization, segmentation, and quantitative analysis of sarcomeric proteins. sarcApp quantifies multiple sarcomere components (α-actinin-2, titin, myomesin) and produces 33 measurements per cell and 24 per myofibril, utilizing deep learning-based segmentation via yoU-Net.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge the development and utility of the tools. Reviewer 1 states 'the work is solid, and the methods, data and analyses broadly support the claims.' Reviewer 3 notes 'the authors developed and made publicly available an excellent software tool that will be very useful for labs that are interested in studying sarcomere assembly.' No reviewer challenges the core functionality or outputs of the software.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61"
+    ],
+    "result": "yoU-Net, a U-Net-based deep learning framework, was trained on hiCM images stained for α-actinin-2 and can reliably predict high-fidelity binaries that accurately separate Z-Bodies and Z-Lines, overcoming limitations of classical Otsu-based thresholding which oversaturates Z-Bodies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 notes 'They did not compare their approach to existing ones, but example from one image suggests their binarization tool outperforms Otsu thresholding binarization,' indicating limited systematic validation. The claim is based on demonstration in figures rather than comprehensive comparison, leaving uncertainty about the extent of superiority over existing methods.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84"
+    ],
+    "result": "sarcApp classifies α-actinin-2 structures as Z-Lines (>1.4 µm) or Z-Bodies (≤1.4 µm), assigns them to myofibrils or MSFs based on shape, orientation, and location, and generates comprehensive spreadsheets with measurements including myofibril orientation relative to cell edge. Parameters are customizable for different model systems.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the classification scheme and quantification approach. Reviewer 3 states 'The tools can then automatically count and measure multiple features (33 per cell and 24 per myofibril) and report them on a per-cell, per-myofibril, and per-stress fiber basis.' No concerns are raised about the methodology or definitions used.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102"
+    ],
+    "result": "Blebbistatin treatment of hiCMs results in reduced Z-Line assembly with fewer myofibrils, fewer Z-Lines, decreased myofibril persistence length, decreased Z-Line length, and more randomly oriented myofibrils compared to controls, as measured by sarcApp and confirmed by electron microscopy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 confirms 'they used Blebbistatin to inhibit sarcomere assembly and showed that the sarcApp tool could capture changes in multiple features such as fewer myofibrils, fewer Z-Lines, decreased myofibril persistence, decreased Z-Line length and altered myofibril orientation.' The validation with Blebbistatin is accepted as demonstrating the tool's functionality.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112"
+    ],
+    "result": "Titin localizes to both MSFs (as rings around Z-Bodies) and sarcomeres (as doublets), with titin doublets being 0.3 µm longer than Z-Lines. sarcApp accurately distinguishes between titin doublets and rings, producing multiple readouts including myofibril persistence length, doublet length, ring diameter, and ring aspect ratio.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the titin analysis capabilities. Reviewer 3 notes 'With some changes the tool was also shown to quantify sarcomeres in titin and myomesin stained cardiomyocytes,' accepting the extension to titin quantification without expressing concerns about accuracy or methodology.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119"
+    ],
+    "result": "Blebbistatin treatment results in fewer and shorter titin doublets at high concentration (100 µM), more rounded titin rings (decreased aspect ratio), and more randomly aligned myofibrils, while the number of myofibrils and titin rings per cell remains unchanged. This suggests disarrayed titin doublets can still align into periodic structures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The titin-based validation of Blebbistatin effects is accepted alongside the α-actinin-2 results. Reviewer 3's acknowledgment that the tool 'could capture changes in multiple features' in Blebbistatin-treated cells implicitly includes the titin measurements, as no specific concerns are raised about these findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125",
+      "C126",
+      "C127"
+    ],
+    "result": "M-Lines, marked by myomesin, lie at the midline between Z-Lines. yoU-Net accurately predicts myomesin binaries, and sarcApp was equipped to detect and measure M-Lines (>1.4 µm, adjacent to at least two other M-lines) with readouts including myofibrils per cell, M-Lines per cell, myofibril persistence length, and M-Line lengths.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 confirms the tool 'was also shown to quantify sarcomeres in titin and myomesin stained cardiomyocytes,' accepting the myomesin analysis capability. No reviewer challenges the M-Line quantification methodology or accuracy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132"
+    ],
+    "result": "Blebbistatin-treated hiCMs exhibit truncated and punctate M-Lines compared to elongated M-Lines in controls, with sarcApp detecting fewer myofibrils, fewer M-Lines, shortened M-Line length, and disorganized myofibril orientation relative to cell edge.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The Blebbistatin validation extends to M-Line measurements without reviewer objection. The consistency across multiple sarcomere components (Z-Lines, titin, M-Lines) strengthens the validation, and reviewers accept the overall Blebbistatin results as demonstrating tool functionality.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C137",
+      "C138",
+      "C139",
+      "C140",
+      "C141",
+      "C142",
+      "C143",
+      "C144",
+      "C145",
+      "C146",
+      "C147",
+      "C148",
+      "C149"
+    ],
+    "result": "α myosin II (MYH6) knockdown did not alter Z-Line, titin doublet, or M-Line lengths, though one siRNA increased Z-Line numbers. β myosin II (MYH7) knockdown resulted in more abundant but shorter Z-Lines and significantly shorter M-Lines, with no change in titin doublet length. Neither myosin is strictly required for Z- or M-line assembly, but β myosin II likely influences Z-line concatenation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 states 'The analysis indicates that neither MYH6 nor MYH7 knockdown perturbed the assembly of Z- or M-lines,' which aligns with the authors' conclusion that neither is strictly required. The differential effects on Z-Line and M-Line are accepted as demonstrating the tool's ability to detect subtle differences between sarcomere components.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C150",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C158",
+      "C159",
+      "C160"
+    ],
+    "result": "Myomesin knockdown did not affect Z-Line assembly (no difference in Z-Lines per cell) or titin doublet numbers/lengths, but resulted in less organized A-bands with shorter β myosin II stacks and increased titin precursor rings. This suggests myomesin regulates A-band/M-Line assembly but not Z-Line assembly, indicating decoupled regulation of Z-Line and M-Line assembly.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 confirms 'knockdown of MYOM perturbed the A-band/M-Line but not the Z-Line assembly according to features captured by the sarcApp tool.' This key finding about independent regulation is accepted by reviewers as a valid demonstration of the tool's utility in revealing differential effects on sarcomere components.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C161",
+      "C162"
+    ],
+    "result": "Using Z-Lines alone as a proxy for sarcomere status would have led to erroneous conclusions about the roles of β myosin II and myomesin in sarcomere assembly. Future studies should consider Z-Line assembly as distinct from assembly of other sarcomere components.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This interpretation follows logically from the accepted findings about differential effects on Z-Lines versus M-Lines. Reviewers do not challenge this conclusion, and it represents a key insight enabled by the multi-component analysis capability of sarcApp.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "Validation experiments with perturbations to sarcomere assembly revealed that some perturbations affected Z-Lines and M-Lines differently, suggesting independent regulation during sarcomere assembly. The data point to a disjointed or modular sarcomere assembly program more nuanced than previously believed and emphasize the need for multi-component high-throughput studies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the finding of differential regulation. Reviewer 1 states the work is 'solid' and 'broadly support[s] the claims.' The conclusion about modular assembly is supported by the myosin and myomesin knockdown experiments showing component-specific effects, which reviewers do not dispute.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C163",
+      "C164",
+      "C165",
+      "C166",
+      "C167",
+      "C168",
+      "C169",
+      "C170"
+    ],
+    "result": "The study used fixed-cell immunofluorescence with unbiased cell selection via DAPI staining. The current version of sarcApp quantifies in 2D rather than 3D, as sarcomeres assemble on the dorsal surface within a two-dimensional plane for up to 48 hr. Future goals include adapting sarcApp for live cell quantification and 3D analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises significant concerns about robustness: 'The tool was tested on images from one type of cardiomyocytes (hiCMs) taken from one lab using [specific microscopy setup]... It remains to be seen whether the tool would be equally effective with images taken with other microscopy systems, with other cardiomyocytes (chick or neonatal rat), with different magnifications, live imaging, etc.' This indicates uncertainty about generalizability beyond the tested conditions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C172",
+      "C173",
+      "C174"
+    ],
+    "result": "The software packages are anticipated to be useful for both lower-throughput single-cell analyses and high-throughput screens analyzing hundreds to thousands of cells. The authors hope to facilitate entry of more researchers into cardiac cell biology and plan to continue introducing novel metrics and proteins through open-source maintenance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'The tool will be relevant to biologists working on and interested in obtaining quantitative information on sarcomere structure, function and development.' Reviewer 3 notes the tool 'will be very useful for labs that are interested in studying sarcomere assembly.' The utility and accessibility are accepted, though future applications remain speculative.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C30",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48"
+    ],
+    "result": "The field lacks tractable high-throughput analysis workflows for sarcomere assembly. Manual quantification is time-consuming (several hours per image), and classical binarization methods have limitations. Existing automatic methods use frequency space calculations that detect repeating Z-Line patterns but provide no real-space information about Z-Lines, precursors, or other sarcomere components. The relationship between Z-Line assembly and other components is unclear.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes 'Automatic quantification of sarcomeres is definitely something that is useful to the field,' implicitly accepting the need for such tools. However, Reviewer 2 also points out 'I am surprised that there is no reference in the manuscript to SarcTrack, published by Toepfer and colleagues in 2019 (PMID 30700234), which has exactly the same purpose,' suggesting the characterization of the field's limitations may be incomplete.",
+    "result_type": "MINOR"
+  }
+]

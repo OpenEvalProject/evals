@@ -1,0 +1,239 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C30",
+      "C47",
+      "C48",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C60"
+    ],
+    "result": "The authors demonstrate that online value-RNN with fixed random feedback (oVRNNrf) can learn state values in a Pavlovian cue-reward association task, performing comparably to backpropagation-based training (oVRNNbp) though somewhat less effectively, and both outperform untrained RNN controls across various network sizes and delays.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge that the authors successfully demonstrate random feedback can work for TD learning in RNNs. Reviewer 1 states 'The authors show that random feedback can approximate well a model trained with detailed credit assignment.' Reviewer 2 notes 'solid evidence that the solution is adequate within relatively simple tasks.' The data in Figures 2E-M support these claims with statistical significance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C61",
+      "C62",
+      "C63",
+      "C68",
+      "C69"
+    ],
+    "result": "The mechanism of feedback alignment (FA) operates in TD learning, as evidenced by the angle between value weights and random feedback decreasing over trials, with better alignment correlating with better state value development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the FA mechanism demonstration. Reviewer 1 notes 'The authors show that random feedback can approximate well a model trained with detailed credit assignment' and 'The authors simulate several experiments...show results similar to those obtained with detailed credit assignments.' The correlation data in Figures 3A-B support the alignment claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C78"
+    ],
+    "result": "Online value-RNN with random feedback (oVRNNrf) can learn probabilistic task structures, reproducing experimentally observed TD-RPE patterns in tasks with variable reward timing, though with smaller effect sizes than backpropagation-based models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states 'The authors simulate several experiments including some with probabilistic reward schedules and show results similar to those obtained with detailed credit assignments as well as in experiments.' The data in Figures 4F-G demonstrate the expected TD-RPE patterns, though reviewers note these are 'relatively simple tasks' (Reviewer 2).",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C31",
+      "C85",
+      "C86",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "Biologically constraining downstream weights and random feedback to be non-negative not only preserves learning but may enhance it, with oVRNNrf-bio achieving better performance than models without non-negative constraints.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 identifies this as 'the most valuable theoretical insight of this paper: I understand why the alignment between w and c is automatically better at initialization.' Reviewer 1 notes 'The paper examines the impact of more biologically realistic learning rules and the results are still quite similar to the detailed back-prop model.' Data in Figures 6A-E support enhanced performance with non-negative constraints.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C106",
+      "C107"
+    ],
+    "result": "The non-negative constraint ensures 'loose alignment' between value weights and random feedback from the beginning, with better initial alignment correlating with better state value development, providing a mechanistic explanation for enhanced learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 specifically highlights 'non-negative FA (FA with non negative c and w) is the most valuable theoretical insight of this paper: I understand why the alignment between w and c is automatically better at initialization.' The data in Figures 8A-C demonstrate the loose alignment phenomenon and its correlation with learning performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "The biologically constrained online value-RNN with random feedback (oVRNNrf-bio) can learn differential characteristics of probabilistic tasks, generating expected TD-RPE patterns that distinguish between tasks with different reward contingencies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'The paper examines the impact of more biologically realistic learning rules and the results are still quite similar to the detailed back-prop model.' The data in Figures 7A-D show that oVRNNrf-bio produces the expected TD-RPE patterns while untrained RNN controls do not.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C111",
+      "C112",
+      "C113",
+      "C114"
+    ],
+    "result": "Extended models incorporating separate excitatory (E) and inhibitory (I) units that conform to Dale's law show largely similar behaviors to the original models with mixed positive/negative weights, demonstrating biological plausibility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique these E-I unit extensions. Reviewer 1 notes 'The paper examines the impact of more biologically realistic learning rules' without raising concerns. The data in Figures 9B-C show comparable performance between E-I models and original models.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The biologically constrained models (oVRNNrf-bio and oVRNNrf-bio-ei) demonstrate robustness against distractor cues, maintaining superior learning performance compared to untrained RNN controls even with distractor probabilities up to 0.3.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these distractor task results. The data in Figures 10B-E show statistically significant superior performance of trained models over untrained controls across different distractor probabilities, supporting the robustness claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123"
+    ],
+    "result": "Extended models incorporating action selection (oVRNNrf-bio-ac) can learn to select advantageous actions in both simple choice and inter-temporal choice tasks, demonstrating the framework's applicability to policy optimization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not critique the action selection extensions. The data in Figures 11Bb-c and 11Cb-c show that the models successfully learn to select better actions compared to untrained controls, though reviewers note these remain 'relatively simple tasks' (Reviewer 2).",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C94"
+    ],
+    "result": "Principal component analysis reveals that trained models (oVRNNbp, oVRNNrf, oVRNNrf-bio) develop higher-dimensional representations with later components having larger contributions compared to untrained RNN, explaining their superior learning performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the PCA analysis. The statistical results in Figures 2K and 6H show significant differences in PC contributions between trained and untrained models, supporting the dimensionality claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C4",
+      "C5"
+    ],
+    "result": "TD learning itself provides a solution for temporal credit assignment, and feedback alignment enables gradient approximation without weight transport, forming the theoretical basis for the biologically plausible learning mechanism.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states 'The main idea in this paper is to examine if replacing the values of these non-local changing weights, used for credit assignment, with random fixed weights can still produce similar results.' Reviewer 2 notes the work 'builds on previous work regarding random feedback alignment and value-RNNs, and extends them to a reinforcement learning context.' These theoretical foundations are accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C2",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "BPTT is biologically implausible due to requiring offline updates with transported downstream weights (inaccessible in cortex) and acausal temporal accumulation of errors, motivating the need for alternative learning mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'The traditional method of learning for recurrent network in such tasks (backpropagation through time) requires feedback weights which are a transposed copy of the feed-forward weights, a biologically implausible assumption.' Reviewers accept this motivation for the work without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C59",
+      "C95",
+      "C96"
+    ],
+    "result": "Learning dynamics show that oVRNNrf-bio outperforms oVRNNbp-rev in early trials because non-negative fixed random feedback works effectively from the beginning, while backprop-type feedback requires value weights to develop first.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these learning dynamics observations. The data in Figures 2L and 6I demonstrate the convergence patterns and early-trial advantages of oVRNNrf-bio, supporting the mechanistic explanation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "Analysis of value weight elements reveals that a few elements grow prominently during learning, and introducing slight weight decay can mitigate this growth and promote further alignment beyond initial loose alignment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not critique these weight decay analyses. The data in Figures 8Ea-c and 8F-G show the prominent growth of few elements and the effects of weight decay, though performance slightly decreases with decay.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C124",
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129"
+    ],
+    "result": "The models generate testable predictions about cortical DA modulation of plasticity, alignment of feedback and value weights, and the relationship between cortical activity summation and value representation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these predictions. Reviewer 3 notes 'The learning rules are implemented in a low-level fashion...interpretable in terms of measurable quantities in the wet-lab,' supporting the testability of predictions. These are presented as implications rather than tested claims.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C19",
+      "C20",
+      "C24",
+      "C25",
+      "C31",
+      "C32",
+      "C37",
+      "C38",
+      "C40",
+      "C41",
+      "C43",
+      "C44",
+      "C57",
+      "C58",
+      "C75"
+    ],
+    "result": "The authors propose that RNNs can be used to distinguish between model misspecification and behavioral stochasticity through two methods: (1) predictive performance, where RNNs achieve near-optimal fit and can classify whether poor theoretical model fit is due to misspecification, and (2) the point of early stopping (optimal epochs), which reflects the amount of noise in the data. In simulations (Study 1), RNNs achieved the second-best predictive score after the true generative model, with 86% classification accuracy for identifying misspecified agents, and the number of optimal epochs correlated strongly with true noise levels across different generative models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the simulation results are 'clear and compelling' and provide 'solid evidence for the validity of this technique' in the toy problem. However, they express significant concerns about generalizability: the toy problem is 'somewhat simple' and 'pretty extreme,' the method 'rests on the implicit assumption that the fitted RNNs explain as much variance as possible, an assumption that is likely incorrect,' and 'it is much less obvious that the RNNs will provide optimal fits in other types of tasks, particularly those with more complex rules and long-term sequential dependencies.' One reviewer notes 'the jury is still out on whether this method could be used to identify a case of model misspecification that actually affects how individual differences are interpreted in a real cognitive task.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C6",
+      "C34",
+      "C35",
+      "C36",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C53",
+      "C62",
+      "C73",
+      "C74"
+    ],
+    "result": "In the empirical study (Study 2), the authors found that the hybrid model showed systematically poorer fit to low IQ participants compared to high IQ participants. Using RNN analysis, they concluded that model misspecification frequency did not differ between IQ groups (no interaction between IQ and model type), and that low IQ individuals exhibited noisier decision-making rather than being more misspecified by the theoretical model. The number of optimal epochs also correlated positively with IQ, supporting the noise interpretation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers note this empirical finding represents a 'null result (failure to reject that the behavioral stochasticity hypothesis)' rather than actual identification of model misspecification. One reviewer states 'it remains unclear whether the method could identify model misspecification in real world data' and notes 'the rebuttal highlighted the better fit of the RNN on the empirical data as providing positive evidence for the ability of the method to identify model insufficiency, but I see this result as having limited epistemological value, given that there is no follow up to explore what the insufficiency actually was.' The authors themselves describe this as 'provisional evidence' and acknowledge the empirical findings 'depict a more complex scenario' than the simulations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C39",
+      "C40"
+    ],
+    "result": "The logistic regression (LR) model achieved poorer predictive scores and lower classification accuracy (70%) compared to RNN (86%) in the simulation study, suggesting LR is less expressive than RNN for this task.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these comparative findings between RNN and LR models. The simulation results showing RNN outperforming LR are part of the 'clear and compelling' evidence from synthetic data that reviewers acknowledge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C45",
+      "C68",
+      "C71"
+    ],
+    "result": "The authors acknowledge several limitations: the number of optimal epochs can be influenced by factors beyond noise (network architecture, learning rate, number of observations, network size), and whether RNNs will provide optimal fits for tasks with more complex rules and long-term sequential dependencies remains uncertain.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly highlight these limitations as significant concerns. One reviewer notes 'the relationship between the number of optimal epochs and behavioral stochasticity may not hold for every task and every subject' and that 'additional factors such as network architecture and other model parameters (e.g., learning rate) might influence this estimation.' Another reviewer emphasizes 'it is much less obvious that the RNNs will provide optimal fits in other types of tasks, particularly those with more complex rules and long-term sequential dependencies.' The authors' acknowledgment of these limitations is viewed as appropriate but insufficient to address the concerns about generalizability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C66",
+      "C67"
+    ],
+    "result": "The authors acknowledge that fitting a data-driven neural network is not sufficient to produce a comprehensive theoretical description of data generation mechanisms, and that best practices for cognitive modeling require identifying conditions where models struggle and describing alternative theoretical models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly emphasize this limitation. One reviewer states 'since other existing tools such as simulation and descriptive analyses can be combined to (1) identify model insufficiency, (2) motivate specific model changes that can fix the problem, it is not exactly clear what the value added from the proposed method is.' Another notes 'the issue posed in the toy data would easily be identified by following good modeling practices, which include using posterior predictive checking over summary measures.' The authors' acknowledgment aligns with reviewer concerns about the method's practical utility relative to existing approaches.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C69",
+      "C70"
+    ],
+    "result": "The authors acknowledge limitations regarding the empirical dataset (data collected at different time points with possible strategy changes) and that simulations were confined to known models, necessitating further validation before extrapolating to other model classes and tasks.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these as legitimate limitations. One reviewer notes 'since the evidence provided refers to a single task and to a single dataset, it is not clear that the method would be appropriate in general settings' and recommends 'it would be beneficial to test the proposed approach in a broader setting, including simulations of different tasks, different model classes, and different model parameters.' The authors' acknowledgment of these limitations is appropriate but highlights the restricted scope of current evidence.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C59"
+    ],
+    "result": "The point of early stopping method requires only two datasets per individual (training and validation) compared to three datasets (training, validation, test) needed for predictive accuracy estimation, and can be employed without empirical RNN pre-training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not directly challenge this methodological claim, one reviewer raises a significant practical concern: 'One final practical limitation of the method is that it requires extensive pretraining (on >500 participants) in existing study, limiting its applicability for most use cases.' This suggests that while the early stopping method may require fewer datasets per individual, the overall data requirements for the approach may still be prohibitive, undermining the practical advantage claimed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C12",
+      "C15",
+      "C16",
+      "C17",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "Previous research has demonstrated that RNNs can surpass typical theoretical models in pure action prediction and capture behavioral features that traditional models struggle to replicate, including work by Dezfouli et al. (2019a, 2019b), Fintz et al. (2022), and Song et al. (2021).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these literature citations or the general premise that RNNs have shown superior predictive performance in prior work. These claims provide established context for the current study and are accepted as background.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C13",
+      "C14",
+      "C18",
+      "C23"
+    ],
+    "result": "The authors present theoretical background on computational modeling challenges, including that the true underlying model is always unknown, model misspecification occurs when theoretical assumptions differ from true cognitive mechanisms, predictive gaps arise from both misspecification and stochasticity, some behavioral variance is irreducible, and neural networks are overparameterized models with high flexibility but are often considered black boxes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these foundational theoretical claims. One reviewer explicitly states 'The manuscript explores an extremely important topic to scientists interested in characterizing human decision-making' and acknowledges the fundamental problem that 'any computational model of behavior will be limited in its ability to describe a particular data set.' These background claims are accepted as establishing the motivation for the study.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C60",
+      "C61"
+    ],
+    "result": "The current work presents an application of RNN to human choice data in a multistage two-step decision task (expanding beyond previous single-stage tasks) and investigates the relationship between model misspecification and intelligence scores.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these as contributions of the work. The application to the two-step task and investigation of IQ differences are not challenged, though reviewers question the epistemological value of the null result regarding IQ and model misspecification.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C106",
+      "C107"
+    ],
+    "result": "Bayesian regression analysis found main effects showing higher IQ individuals had higher log probability scores and the RNN model obtained on average a higher predictive score than the hybrid model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these statistical findings. These results are part of the empirical analysis that leads to the main (uncertain) conclusion about noise vs. misspecification in low IQ individuals.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C82",
+      "C84",
+      "C86",
+      "C87",
+      "C88",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C99",
+      "C100",
+      "C102"
+    ],
+    "result": "The authors describe methodological details including the two-step task structure, theoretical models (Hybrid, Habit, K-DH), RNN architecture (GRU with 5 hidden units, 192 parameters), simulation procedures (100 agents per model, 200 trials per block), training procedures (Adam optimizer, learning rate 0.001, pre-training on 200 agents), and empirical dataset details (NSPN cohort, N=54, three time points with 121/121/201 trials, IQ scores included).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these methodological descriptions. The methods are accepted as clearly described, with one reviewer noting 'the paper to be extremely clear.' Concerns focus on the interpretation and generalizability of results rather than the execution of the described methods.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C14",
+      "C15",
+      "C20"
+    ],
+    "result": "Fiber photometry is a popular and increasingly used technique for measuring neural activity in vivo with high neurochemical and cell-type specificity, enabling chronic implantation for longitudinal experiments.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these background claims about fiber photometry as they describe the work as addressing an important need in the field. One reviewer states 'Fiber photometry has become a very popular tool in recording neuronal activity in freely behaving animals,' directly affirming the technique's popularity and utility.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C4",
+      "C16",
+      "C18",
+      "C19",
+      "C43",
+      "C44",
+      "C45"
+    ],
+    "result": "Common fiber photometry analysis strategies condense within-trial signals into summary measures and discard trial-level information by averaging across trials, which reduces the ability to detect effects and may dilute important patterns in the data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this critique of existing methods. One reviewer notes 'most of the data analyses confine to simple measurements of averaged activity and by doing so, erase valuable information encoded in the data.' Another states the work 'highlights how summary statistics as opposed to trial-by-trial analysis can obscure or even change the direction of statistical results.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C46",
+      "C47"
+    ],
+    "result": "Existing photometry-specific analysis methods have significant limitations: encoding models only test overall effects without time-point resolution and lack cross-subject pooling; permutation methods are restricted to two-condition comparisons; standard GLMs and correlations require trial-averaging; and pointwise methods like Lee et al. 2019 are overly conservative and do not exploit temporal correlation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this characterization of existing methods' limitations without challenge. One reviewer explicitly notes the work 'showcases the statistical robustness of FLMM by comparing this method to fitting pointwise linear mixed models and performing t-test and Benjamini-Hochberg correction as performed by Lee et al. (2019),' implicitly accepting the critique of that approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "The proposed FLMM framework enables hypothesis testing at every trial time-point using trial-level signals without averaging, compares timing and magnitude of signals across conditions while accounting for between-animal differences, and produces interpretable plots with joint 95% confidence intervals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly affirm these capabilities. One states 'The framework the authors present is solid and well explained.' Another notes 'The evidence supporting the benefits of the presented functional mixed-effect modeling analysis as opposed to (1) summary statistics and (2) other pointwise regression models is convincing with a thorough comparison with other methods and datasets.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C51",
+      "C71",
+      "C72",
+      "C73"
+    ],
+    "result": "The FLMM methodology exploits signal autocorrelation to yield joint 95% confidence intervals that account for inspecting effects across the entire trial and improve detection of event-related signal changes over common multiple comparisons correction strategies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this methodological advance. One reviewer notes the work 'improves statistical power and provides less conservative and more robust statistical inferences than in previous studies,' directly affirming the improvement in detection capability through joint confidence intervals.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C86",
+      "C87",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "FLMM combines benefits of linear mixed models and functional regression to extract information both across and within trials, modeling covariates that vary between trial, session, and animal while estimating and adjusting for between-animal differences through functional random-effects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this capability. One states 'The authors' use of linear mixed methods, allows for the estimation of random effects, which are an important consideration given the repeated-measures design of most photometry studies.' Another notes the work 'exemplifies how session and subject variability can lead to different conclusions when not considered.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C74",
+      "C75",
+      "C76",
+      "C142",
+      "C143",
+      "C144"
+    ],
+    "result": "The authors extended the FLMM framework from Cui et al. 2022 to enable joint 95% CIs for general random-effects specifications including nested models, deriving an extension based on Method of Moments that substantially improved model fits in the reanalyzed neuroscience experiments.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this technical contribution. One reviewer explicitly states 'The novelty of this study lies in (1) the introduction of joint 95% confidence intervals for statistical testing of functional mixed models with nested random-effects,' directly affirming this methodological advance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C11",
+      "C12",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104"
+    ],
+    "result": "FLMM reanalysis of Jeong et al. 2022 data revealed significant effects obscured by standard approaches, including identification of two dopamine components with distinct temporal dynamics in response to reward delivery (one rising rapidly before lick-onset possibly reflecting motivation/movement/reward detection, another beginning after lick-onset possibly tracking sucrose consumption).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly affirm these findings. One states 'The reanalysis of two studies using summary statistics on photometry data (Jeong et al., 2022; Coddington et al., 2023) highlights how trial-by-trial analysis at each time-point on the trial can reveal information obscured by averaging across trials.' Another notes 'Modeling the entire trial (function regression) removes the need to choose appropriate summary statistics...This is demonstrated in the re-analysis of Jeong et al., 2022.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119"
+    ],
+    "result": "FLMM reanalysis revealed that the Reward Number–DA association is negative within-session (contrary to the positive correlation reported by Jeong et al. 2022), with DA increasing across sessions in response to reward anticipation but decreasing within-session during reward consumption. This discrepancy arose from Simpson's paradox caused by pooling data without accounting for hierarchical structure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding as demonstrating FLMM's capability. One reviewer notes the work 'highlights how summary statistics as opposed to trial-by-trial analysis can obscure or even change the direction of statistical results,' directly affirming that FLMM revealed effects with opposite direction from the original analysis.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C124",
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129"
+    ],
+    "result": "FLMM estimated that mean DA was significantly lower in the latter parts of the cue-elicited response (1-2.5 sec after cue-onset) on long- compared to short-delay trials, an effect that may have been occluded in Jeong et al. 2022 because the AUC averaged over opposing effects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this as demonstrating FLMM's ability to detect subtle effects. One states 'the AUC measures presented masked important details about how the photometry signal was changing,' affirming that FLMM revealed effects obscured by summary measures.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C13",
+      "C133",
+      "C134",
+      "C135",
+      "C136",
+      "C137",
+      "C138",
+      "C139",
+      "C140",
+      "C141",
+      "C173",
+      "C174",
+      "C175",
+      "C176"
+    ],
+    "result": "In simulation experiments incorporating realistic trial-to-trial and session-to-session correlation and animal-to-animal variability, FLMM achieved nominal joint and pointwise CI coverage, yielded substantially better statistical power than other methods, and committed Type I errors at nominal levels, verifying it is not overly susceptible to trial-level noise.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the simulation results. One states 'The evidence supporting the benefits of the presented functional mixed-effect modeling analysis...is convincing with a thorough comparison with other methods and datasets.' Another notes the work demonstrates 'improved statistical power' through simulations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C130",
+      "C131",
+      "C132"
+    ],
+    "result": "The proportion of time-points deemed statistically significant by FLMM joint 95% CIs is fairly stable across sampling rates, while the Lee et al. 2019 approach is both inconsistent and often highly conservative across sampling rates, illustrating advantages of modeling trial signals as functions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this comparison. One explicitly states the work 'showcases the statistical robustness of FLMM by comparing this method to fitting pointwise linear mixed models and performing t-test and Benjamini-Hochberg correction as performed by Lee et al. (2019).'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C170",
+      "C171",
+      "C172"
+    ],
+    "result": "Reanalysis of a second study (Coddington et al. 2023) measuring calcium dynamics demonstrated FLMM's applicability to different photometry sensors and additional capabilities to model how signal dynamics early in training predict behavior later in training and estimate covariate interactions across trial time-points and sessions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this demonstration of broader applicability. One states 'They also made a convincing case showing that the proposed algorithm works on data with different preprocessing backgrounds,' accepting that FLMM works across different sensor types and experimental designs.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C196",
+      "C200"
+    ],
+    "result": "The authors provide an open-source package (fastFMM) that is the first to provide joint CIs for functional mixed models with nested random-effects, is fast and maintains low memory footprint even for complex models and large datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly affirm the software contribution. One states 'The open-source package in R using a similar syntax as lme4 package for the implementation of this framework, the high fitting speed and the low memory footprint, even in complex models, enhance the accessibility and usage by other researchers.' Another notes 'The development of this excellent open-source software is a great service to the wider neuroscience community.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C80",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C88",
+      "C89",
+      "C93"
+    ],
+    "result": "The Jeong et al. 2022 dataset exhibits common characteristics of photometry data including considerable heterogeneity across animals, high variability across conditions, trials, and sessions within-animal, nested longitudinal structure with within-animal correlations, between-animal variability in covariate-signal associations, and varying numbers of sessions/trials across animals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these data characteristics as they affirm FLMM's ability to handle them. One notes 'This work will be of great interest to researchers...wanting to implement trial-by-trial temporal analysis, taking also into account variability within the dataset,' accepting that such variability is a key challenge FLMM addresses.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C145",
+      "C146"
+    ],
+    "result": "FLMM allows direct comparison and testing of differences in signal time-courses between conditions and can reveal significant effects that were tested by authors but obscured by summary measure analyses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly affirm this capability. One states 'By reanalyzing formerly published data, the authors also further increase the significance of the proposed tool opening new avenues for reinterpreting already collected data.' Another notes the work 'highlights the pitfalls of other methods and the usefulness of their methods.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C147",
+      "C148",
+      "C149",
+      "C166",
+      "C167"
+    ],
+    "result": "The specific effects identified with FLMM bear on competing models (RPE vs ANCCR) for dopamine's role in learning, though adjudicating between these models and determining whether they predict the specific dynamics observed is beyond the scope of the paper.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this limitation. One notes 'There is an appropriate level of discussion of the interpretation of the reanalyzed data that highlights the pitfalls of other methods and the usefulness of their methods,' implicitly accepting that the authors appropriately scope their claims about theoretical implications.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R18",
+    "claim_ids": [
+      "C150",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C158",
+      "C159",
+      "C160"
+    ],
+    "result": "Alternative explanations for the observed DA dynamics include satiation/habituation, learning about reward-delivery mechanism cues, elevated indicator expression levels, and session boundary effects in learning, though evidence suggests some of these are less likely than others.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the discussion of alternative explanations as appropriate. One notes 'There is an appropriate level of discussion of the interpretation of the reanalyzed data,' implicitly accepting that the authors appropriately consider alternative interpretations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R19",
+    "claim_ids": [
+      "C120",
+      "C121",
+      "C122",
+      "C123"
+    ],
+    "result": "Within-session DA responses increase to reward-predictive cues but decrease to reward-delivery, and the ability to detect both increases and decreases to separate events on the same trials suggests photobleaching is not hiding within-session DA increases (a parsimonious interpretation agreed upon by Jeong et al. 2022 in personal communications).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept this finding as part of the broader demonstration of FLMM's capabilities. The finding is presented as supporting evidence that photobleaching does not explain the within-session decreases, and reviewers do not challenge this interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R20",
+    "claim_ids": [
+      "C177",
+      "C178",
+      "C179",
+      "C180",
+      "C181",
+      "C182",
+      "C183",
+      "C184",
+      "C185",
+      "C186",
+      "C187",
+      "C188",
+      "C189",
+      "C190",
+      "C191",
+      "C192",
+      "C193",
+      "C194"
+    ],
+    "result": "FLMM may provide several benefits beyond technical capabilities: reducing biases from summary statistics that obscure neural population heterogeneity, making model misspecification easier to identify, and improving reproducibility by eliminating some pre-processing steps or making their effects clearer through systematic modeling of signal components and uncertainty quantification.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these potential benefits as reasonable. One states 'More in depth analysis, more variables taken into account, better statistical power all lead to higher quality science,' affirming the broader scientific benefits beyond just the technical method.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R21",
+    "claim_ids": [
+      "C195",
+      "C197",
+      "C198",
+      "C199",
+      "C201",
+      "C202",
+      "C203",
+      "C204",
+      "C205",
+      "C206",
+      "C207",
+      "C208",
+      "C209"
+    ],
+    "result": "FLMM is applicable in a wide range of experimental settings, can characterize associations without strong assumptions about signal summarization, may extend to other techniques like electrophysiology and calcium imaging, and can be extended to model time-varying covariates and non-linear covariate-signal relationships, though one must consider tradeoffs between flexibility and interpretability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the broad applicability. One states 'This work will be of great interest to researchers using not only fiber photometry, but other time-series data such as calcium imaging or electrophysiology data.' Another notes 'These methods should have wide applicability to those who use photometry or similar methods.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R22",
+    "claim_ids": [
+      "C161",
+      "C162",
+      "C163",
+      "C164",
+      "C165"
+    ],
+    "result": "FLMM is well-suited to assess questions about DA activity backpropagation by testing signal timing evolution at each time-point; results align with Jeong et al. 2022 but differ from Amo et al. 2022, and thorough testing may require models that account for between-animal variability in timing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept this application example as demonstrating FLMM's utility for addressing specific neuroscience questions. The discussion is presented as showing how FLMM can be applied to test specific hypotheses, and reviewers do not challenge this.",
+    "result_type": "MINOR"
+  }
+]

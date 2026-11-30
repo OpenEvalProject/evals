@@ -1,0 +1,210 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C5",
+      "C6",
+      "C7",
+      "C28",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99"
+    ],
+    "result": "The authors propose a novel image segmentation method based on Local Moran's I coefficient that differentiates signal, background, and noise without requiring predefined thresholds or teaching algorithms. The method uses spatial autocorrelation by analyzing both pixel intensity and spatial arrangement of neighboring pixels through a series of computational steps including normalization, weight matrix definition, and Monte Carlo simulations to determine statistical significance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly affirm the methodological innovation and clarity. Reviewer 1 states the method 'significantly enhances accuracy over basic threshold-based techniques while remaining user-friendly.' Reviewer 2 praises the 'clear and concise descriptions that effectively highlight the method's advantages,' and Reviewer 3 notes 'the methods section is clear in explaining the rationale and the steps of the new method.' No concerns were raised about the methodological description or validity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C78",
+      "C80"
+    ],
+    "result": "Moran's method outperforms threshold-based methods in both artificial and natural images, especially under high noise conditions. The superior performance is attributed to effective elimination of false positive pixels from random noise, with quantitative data showing significantly lower FPR values for Moran's method at noise levels 80 and 160, while maintaining comparable or better TPR values.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the comparative performance data. Reviewer 2 states the manuscript 'provides compelling evidence through multiple experiments, showcasing the method's superior performance over traditional threshold-based techniques, particularly in noisy environments.' Reviewer 3 notes 'the study is able to compare these approaches directly and reveal their relative power in isolating clustered pixels.' The quantitative comparisons in Figures 2 and 3 are accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C12",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "The authors applied Moran's method to identify Kv4.2 and Kv4.3 ion channel clusters in the thalamic neuropil, revealing a novel association between large, high-density ion channel clusters and vGluT2-positive terminals of subcortical origin. This association was validated through multiple electron microscopy approaches showing significantly higher gold particle density at membrane segments contacted by vGluT2 boutons.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly support the biological validation. Reviewer 2 emphasizes 'The dual immuno-electron microscopy experiments further reinforce the robustness and effectiveness of this approach.' Reviewer 3 specifically states 'dual immuno-electron microscopy was used to test the biological relevance of a colocalization that was revealed by Local Moran's segmentation approach... The EM revealed that the two markers were present in terminals and their post-synaptic partners, respectively. This is a strong approach to verify the validity of the new approach.' The biological findings are accepted as demonstrating the method's utility.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C13",
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "Moran's method is characterized as a rapid, simple segmentation method optimal for variable and high noise conditions. The method's performance is relatively insensitive to exact matrix size within a certain range (Moran's order 3-8), and there is a linear correlation between object size and optimal Moran's order (approximately 0.25 times object size).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the practical utility and robustness of the method. Reviewer 1 notes it is 'user-friendly and accessible, even for researchers with limited computational backgrounds' and that 'Its practical application and ease of use make it a tool that will benefit a wide range of laboratories.' Reviewer 2 states 'The method is exceptionally accessible to biologists and researchers without advanced computational expertise.' The systematic testing of parameters is accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "In threshold-based methods at high noise levels, false positive pixels are homogeneously distributed due to increased background noise, whereas with Moran's method, most false positive pixels are localized around human-based selection areas, largely because Moran's detects out-of-focus pixels that human experts routinely exclude.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This characterization of the differences between methods is implicitly accepted through reviewers' general endorsement of the comparative analysis. Reviewer 3 notes the study 'is able to compare these approaches directly and reveal their relative power in isolating clustered pixels,' and no concerns are raised about the interpretation of false positive distributions shown in Figure 3.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "result": "The authors provide background context on the state of image segmentation, noting that unsupervised segmentation is only partially resolved, current methods require arbitrary thresholds or large teaching datasets, and threshold-based methods have inherent limitations including subjectivity in parameter selection and inability to guarantee exclusion of high-intensity noise.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept this background framing through their endorsement of the work's significance. Reviewer 1 calls it 'an important and innovative non-AI computational method,' and Reviewer 2 notes it 'offers a highly practical alternative to AI-based methods, which often require significant training data and computational resources.' The motivation for the work is not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C4",
+      "C26",
+      "C27",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Local Moran's method was originally developed for geoinformatics and has not been used for image segmentation before, though the global version has been applied to various biomedical image analyses. The method differs from global Moran's in that it segments individual pixels rather than assigning a single value to the entire image.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the novelty of the application. Reviewer 1 describes it as 'innovative,' and Reviewer 2 calls it 'a valuable and innovative non-AI computational method.' The historical context and distinction between local and global versions is accepted without challenge as part of the methodological background.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "Voltage-gated ion channels can be distributed homogeneously, along gradients, or form high-density clusters in neuronal membranes, endowing neurons with unique electrical properties. However, the exact subcellular distribution and logic of Kv4.2/4.3 clustering in thalamic cells was unknown prior to this study.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This background on ion channel distribution is accepted as established knowledge that motivates the biological application. Reviewers do not challenge this framing, and Reviewer 2 notes 'while the findings related to Kv4.2 in the thalamus are noteworthy,' acknowledging the biological significance of addressing this knowledge gap.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C77",
+      "C84",
+      "C85",
+      "C86"
+    ],
+    "result": "The authors speculate that Local Moran's method can be extended to 3D image segmentation and temporal signal analysis, and that the functional relevance of the ion channel-terminal association remains to be determined, though it may participate in sensory integration timing or have non-synaptic roles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these as appropriate speculations and future directions. Reviewer 2 notes the authors 'have provided thorough explanations for their original choices' and that 'These justifications offer a clearer understanding of their approach.' The speculative nature of these claims is appropriate for a discussion section and not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C87",
+      "C88"
+    ],
+    "result": "Six adult male C57Bl/6 mice were used to examine Kv4.2 expression, and vGluT2 is a ubiquitous marker of axon terminals with subcortical origin in the thalamus.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These methodological details are accepted without comment by all reviewers as standard experimental procedures appropriately described in the methods section.",
+    "result_type": "MINOR"
+  }
+]

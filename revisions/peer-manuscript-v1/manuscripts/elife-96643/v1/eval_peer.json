@@ -1,0 +1,140 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C31",
+      "C32",
+      "C69",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "The authors developed PPI-hotspotID, a machine-learning method using four residue features (conservation, amino acid type, SASA, and gas-phase energy) trained on a dataset of 414 experimentally known PPI-hot spots and 504 nonhot spots from 158 nonredundant proteins. This dataset represents an expansion from prior benchmarks (ASEdb and SKEMPI 2.0) and includes mutations curated from UniProtKB.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 challenges the novelty of the approach, stating that 'Chen et al. use a number of usual features in a variety of simple machine-learning methods to identify hot spot residues. This approach has been used in the literature for more than a decade.' The reviewer notes that 'while the web server is a potentially useful contribution, the paper does not provide a fundamentally novel approach.' This indicates that while the dataset may be larger, the methodological contribution is not considered novel or sufficiently distinct from existing methods.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "PPI-hotspotID was compared to FTMap and SPOTONE, showing higher sensitivity (0.67 vs. 0.07 for FTMap and 0.10 for SPOTONE) and F1 scores (0.71 vs. 0.13 for FTMap and 0.17 for SPOTONE). The Venn diagram analysis showed substantial overlap in true positives between methods, with FTMap sharing 23/30 and SPOTONE sharing 34/40 true positives with PPI-hotspotID.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states that 'the comparison to the FTMap program is problematic' and that 'the authors misinterpret the article they refer to.' The reviewer clarifies that 'FTMap identifies hot spots that bind small molecular ligands' and that these hot spots 'tend to interact with hot spot residues on the partner protein in a protein-protein complex (emphasis on \"partner\").' The reviewer concludes that 'the hot spots identified by FTMap are not the hot spots defined by the authors' and 'the comparison of the FTMap is invalid.' This directly challenges the validity of the performance comparison claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C7",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "For 48 'unsolved' complex structures, PPI-hotspotID achieved sensitivity of 0.58 and F1 score of 0.66, outperforming AlphaFold-Multimer-predicted interface residues alone (0.41 and 0.54). Combining both methods yielded improved performance (sensitivity 0.70, F1 0.72), suggesting PPI-hotspotID can identify PPI-hot spots outside the protein-protein interface.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not explicitly critique the AlphaFold-Multimer comparison, the general concern about validation raised by the editor ('the validation is incomplete') and Reviewer 2's methodological concerns about the overall approach cast uncertainty on these results. The claims about identifying noninterface hot spots are not directly addressed by reviewers but are part of the broader methodological framework that reviewers find problematic.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C8",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "PPI-hotspotID predicted F794 as a high-probability PPI-hot spot in eEF2. Experimental validation showed that the F794A mutation abolished binding to CPEB2, did not affect general protein synthesis, but selectively increased HIF-1α levels in HeLa cells, confirming F794 as a critical residue for the eEF2-CPEB2 interaction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the experimental validation of the eEF2 predictions. The experimental data in Figure 2 demonstrating the F794A mutation's effects on CPEB2 binding and HIF-1α translation appear to be accepted. This represents a concrete experimental confirmation of a prediction, which reviewers do not dispute.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C9",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "PPI-hotspotID identified noninterface PPI-hot spots (residues lacking direct hydrogen bonds or vdW contacts with binding partners). Among 243 true PPI-hot spots in 74 proteins with complex structures, 67 (27.6%) were noninterface. PPI-hotspotID predicted 43 of these, while SPOTONE identified 5 and FTMap identified none. Examples include interleukin-4 (K127, Y128) and GCP60 (F19, Y46).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The identification of noninterface hot spots is presented as a key advantage of PPI-hotspotID. However, given Reviewer 2's fundamental challenge to the FTMap comparison methodology, the comparative claims about detecting noninterface hot spots relative to FTMap are undermined. The structural examples (interleukin-4, GCP60) are not directly critiqued, but the broader methodological concerns affect confidence in these findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "PPI-hotspotID predicted G128 in CRADD as a PPI-hot spot, which was not among the 7 experimentally known hot spots for CRADD-PIDD interaction. Structural analysis showed G128's neighbor L127 forms a hydrogen bond with R147 in another CRADD chain. The G128R mutation disrupts CRADD-PIDD binding and is associated with non-syndromic mental retardation, suggesting G128 is a nonobvious PPI-hot spot.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This example of identifying a 'nonobvious' PPI-hot spot is presented as demonstrating PPI-hotspotID's utility. However, reviewers do not explicitly validate this interpretation. The structural rationalization and clinical association are presented but not independently verified in this study. Given the broader methodological concerns raised by reviewers, the confidence in this prediction as a true discovery versus a post-hoc rationalization remains uncertain.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "The study introduced gas-phase energy (ΔGgas) as a novel feature for PPI-hot spot prediction. Feature importance analysis identified it as one of four key features. The authors rationalize this based on thermodynamic principles: PPI-hot spots either enhance favorable enthalpic contributions (making them energetically unstable without binding partner) or counteract entropic loss by maintaining optimal binding scaffolds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the gas-phase energy feature is presented as novel, Reviewer 2's statement that the approach uses 'a number of usual features in a variety of simple machine-learning methods' and has 'been used in the literature for more than a decade' suggests skepticism about the novelty. The thermodynamic rationalization is theoretical and not experimentally validated in this study. Reviewers do not explicitly address this feature's novelty or validity.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31"
+    ],
+    "result": "The authors measured two reproductive traits (early brood and egg-laying onset) in 180 genetically identical C. elegans worms in a shared environment and performed single-individual transcriptomics on each worm. They identified 448 genes strongly associated with early brood and 11 genes associated with ELO using a linear mixed model that accounted for biological replicate but was agnostic to environmental history. The effects were confirmed not to be driven by mutations arising during the experiment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers praised the experimental design as 'clever' and 'carefully performed,' with one reviewer specifically noting it as 'a major strength of the paper.' The reviewers accepted the findings that gene expression differences are associated with reproductive traits, with one stating the authors 'convincingly show that gene expression differences are useful for predicting reproductive trait differences.' No concerns were raised about the methodology or the identification of trait-associated genes.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C32",
+      "C33",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51"
+    ],
+    "result": "The authors distinguished between gene expression variation driven by environmental history (parental age and early-life temperature) versus 'noise' (stochastic or unaccounted variation). They found that early brood was partially driven by parental age but not temperature, while ELO was affected by both. Using path analysis with β1 and β2 coefficients, they showed that some gene expression effects were independent of environmental history (157 'noise' genes for early brood), while 186 genes were differentially expressed due to parental age. Gene Ontology analysis revealed that noise and parental age genes had mutually exclusive enriched terms, suggesting distinct regulatory processes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the experimental design for incorporating environmental perturbations, with one noting 'Instead of neglecting this unknown variation, the authors design the experiment up front to create two differences in the historical environment.' The distinction between noise and environmental effects was highlighted as a strength. However, one reviewer noted as a limitation that 'It is still an open question which role each of these factors plays in controlling the gene expression differences,' indicating the mechanism remains unclear but the findings themselves are accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "The authors demonstrated that aggregate gene expression profiles are highly predictive of reproductive traits using multiple approaches: PCA (explaining R²=0.55 for early brood with 7 PCs and R²=0.56 for ELO with 28 PCs), multiple regression (small gene sets explaining substantial variance), train-test split validation (median R²=0.55 for early brood and R²=0.26 for ELO with 10 genes), and elastic net regression with cross-validation (R²=0.53 for early brood and R²=0.47 for ELO). These results show that gene expression profiles reliably explain about half of reproductive trait variation among genetically identical individuals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the predictive power of gene expression, with one stating the authors 'convincingly show that gene expression differences are useful for predicting reproductive trait differences, predicting ~25-50% of the trait differences depending on the trait.' However, one reviewer noted as a limitation that 'The ability of the authors to use gene expression to predict trait variation was strikingly different between the two traits,' with early brood showing much stronger prediction than ELO, which 'somewhat limits the generalizability of this approach to other traits.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C9",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74"
+    ],
+    "result": "The authors used RNAi to test causality of predictive genes, finding that 5 of 7 tested genes causally affected early brood compared to empty vector. They demonstrated dose-response effects with puf-5 and puf-7, showing that the level of mRNA knockdown corresponded to the effect size on brood, supporting that differences in mRNA levels causally affect reproductive traits.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly accepted the causal evidence, with one stating 'Using RNAi, they also show that the genes they identify play a causal role in trait differences.' Another reviewer noted the study 'provide[s] some evidence that expression variation in some genes might be causally linked to phenotypic variation.' However, one reviewer raised a broader concern that 'it is still not clear how much of the molecular variation is a cause rather than a consequence of phenotypic variation,' suggesting some uncertainty about the directionality of causation more generally.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C92",
+      "C102",
+      "C103",
+      "C106",
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "The authors found that predictive genes for both reproductive traits were strongly enriched for H3K27me3 chromatin marks (regulated domains) compared to randomly selected genes. Regulated somatic genes were negatively associated with brood, while germline genes (predominantly in active domains marked by H3K36me3) were positively associated. Genes with the most unexplained expression variation were more likely to be in regulated domains. The authors propose that chromatin structure, particularly H3K27me3 marks, may underlie the potential for gene expression to vary between individuals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the chromatin enrichment findings, with one stating the authors 'demonstrate an association with trait variation and the H3K27 trimethylation mark, suggesting that chromatin structure can be an important causal determinant of gene expression and trait variation.' The enrichment analysis and its interpretation were not challenged by any reviewer, indicating acceptance of this result as supporting evidence for the role of chromatin structure.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C12",
+      "C19",
+      "C91",
+      "C118",
+      "C119"
+    ],
+    "result": "The authors conclude that individual, non-genetic differences in gene expression are both highly predictive and causal in shaping reproductive traits. They argue that gene expression is a critical intermediate functional layer between genotype and phenotype, and that assaying isogenic individuals for both organismal and molecular phenotypes enables unique understanding of non-genetic variation and provides an avenue for high-throughput phenotyping-by-transcriptomics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor's summary states 'This important study addresses the role of non-genetic factors in individual differences in phenotype' and that it 'supports the use of gene expression data as a key intermediate for understanding complex traits.' Reviewers consistently praised the work, with one stating 'Overall, this work supports the use of gene expression data as an important intermediate for understanding complex traits.' The overall conclusions were accepted as supported by the evidence presented.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95",
+      "C96"
+    ],
+    "result": "The authors acknowledge that the mechanism(s) generating gene expression differences across individuals remains unknown. For 'noise' genes, whether differences are driven by extrinsic factors (like microenvironmental differences in food availability) or intrinsic factors (like stochastic transcription) is unclear. They speculate that both sources likely contribute based on prior literature.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers explicitly highlighted this as a limitation. One stated 'A large remaining question in the field of complex traits remains in splitting the role of non-genetic factors between environmental variation and stochastic noise. It is still an open question which role each of these factors plays.' Another noted 'What drives the molecular variation that impacts phenotypic variation remains unknown.' The authors' acknowledgment of this uncertainty was accepted, but the underlying mechanisms remain unresolved.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C104",
+      "C105"
+    ],
+    "result": "The authors discuss whether gene expression differences arise from cell number variation versus transcriptional differences within cells. They argue that because C. elegans has an invariant somatic cell lineage and somatic genes marked with H3K27me3 are most variable and predictive, cell number differences are unlikely to be the major driver. However, they acknowledge that single-cell RNA-seq at the individual level is not technically feasible in C. elegans.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer explicitly noted as a limitation that 'For technical reasons, this approach was limited to whole worm transcription. The role of tissue and cell-type expression differences is important to the field, so this limitation is relevant.' The authors' inference about cell number not being the major driver is logical but indirect, and the technical limitation prevents direct testing of this hypothesis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117"
+    ],
+    "result": "The authors discuss potential applications to other traits, noting that their approach can be used directly for traits occurring throughout the life cycle but must be used indirectly for time-to-death traits like lifespan. They suggest combining predictive reporters with transcriptomics for such traits.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer engaged with the generalizability question, asking 'whether gene expression levels are predictive of other phenotypes in other organisms' and discussing potential applications. While noting some complexity for multi-tissue organisms like humans, the reviewer concluded 'this is a great paper that really got me thinking about the predictive power of gene expression and where/when it could inform about (health-related) phenotypes,' indicating acceptance of the potential applications discussed by the authors.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C120",
+      "C121"
+    ],
+    "result": "The authors speculate that given the major role of non-genetic factors in human complex traits and diseases, identification of molecular drivers of non-genetic variation may be a powerful next step for advancing precision medicine.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor's summary emphasizes that the study 'supports the use of gene expression data as a key intermediate for understanding complex traits,' and reviewers accepted the broader implications. One reviewer noted the discussion 'is mainly focused on using gene expression to predict health and disease phenotypes in humans' and engaged constructively with this idea, suggesting it could work 'assuming the authors are thinking about targeting specific tissues for RNAseq.' The speculation was not challenged.",
+    "result_type": "MINOR"
+  }
+]

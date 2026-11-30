@@ -1,0 +1,168 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C10",
+      "C16",
+      "C18",
+      "C19",
+      "C52",
+      "C53"
+    ],
+    "result": "The authors constructed FLT3-ITD-specific prior knowledge networks (PKNs) and optimized Boolean models for FLT3ITD-JMD and FLT3ITD-TKD cells. The pre-PKN included 76 nodes and 193 edges, which were expanded to 206/208 nodes and 756/782 edges for the two cell types. The two Boolean models displayed different structures with most interactions being cell-specific, demonstrating profound rewiring of FLT3 downstream signaling based on ITD location.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged the methodology and did not challenge the network construction or structural differences between models. One reviewer noted 'This useful work could potentially represent a step forward towards personalised targeted therapy' and another stated the approach was validated with 'independent, real-world data,' implicitly accepting the model architecture.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C49",
+      "C50",
+      "C75",
+      "C76"
+    ],
+    "result": "Multiparametric analysis of 14 sentinel proteins across 16 experimental conditions showed high reproducibility (Pearson correlation 0.75-1) and stratified cells by FLT3 activation status and cytokine stimulation, but not by ITD insertion site (JMD vs TKD). JNK inhibitor treatment uniquely grouped with FLT3 inhibitor-treated samples in both cell lines.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer raised significant clarity concerns about the experimental design, stating 'there are significant issues with clarity and detail throughout the manuscript' and noting confusion about Figure 2B and the experimental conditions. The reviewer found 'the lack of clarity on what exactly were the experimental conditions makes the interpretation of Fig 2 very challenging,' suggesting the evidence supporting these clustering results is difficult to evaluate.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C17",
+      "C20",
+      "C21",
+      "C81",
+      "C82"
+    ],
+    "result": "The optimized Boolean models showed better fit for FLT3ITD-JMD than FLT3ITD-TKD, were validated against independent phosphoproteomic data, and successfully recapitulated the differential TKI sensitivity between FLT3ITD-JMD and FLT3ITD-TKD cells in silico.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged the validation approach. One stated 'The model predictions have been validated in vitro and using external data' and another noted 'Authors have validated their approach by analysing independent, real-world data.' The validation using Beat AML and phosphoproteomic datasets was not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26"
+    ],
+    "result": "In silico simulations predicted that combined JNK and FLT3 inhibition would restore TKI sensitivity in FLT3ITD-TKD cells. Experimental validation showed that JNK inhibitor (SP600125) alone or combined with Midostaurin significantly increased apoptosis and decreased proliferation in FLT3ITD-TKD cells and patient-derived blasts, while ERK1/2 or p38 inhibition had no effect.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "A reviewer raised a critical concern about synergism, stating 'the proof-of-principle experiment evaluating the combination effects of midostaurin and SP600125 in FLT3-ITD-TKD cell line model does not appear to show any synergism.' The reviewer noted that 'the effects of the midostaurin/SP600125 combination are virtually identical to SP600125 alone, and midostaurin provides no additional benefit' and that 'No p-values are provided to compare midostaurin+SP600125 to SP600125 alone.' This directly challenges the claim of restored TKI sensitivity through combination treatment.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C84"
+    ],
+    "result": "The authors investigated the mechanism by which JNK impacts TKI response through cell cycle regulation. In FLT3ITD-JMD cells, Midostaurin increased dephosphorylated CDK1 and inactivated CDK2, while combined JNK inhibition reversed these effects. In FLT3ITD-TKD cells, Midostaurin triggered formation of inactive CDK1-CyclinB1 complex, while combined JNK inhibition induced CDK1 dephosphorylation on Tyr15. The authors conclude JNK impacts cell cycle architecture by acting as a mediator of CDK1 activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "While reviewers questioned the synergism of the combination treatment, they did not challenge the mechanistic cell cycle data or the role of JNK in CDK1 regulation. The molecular mechanism connecting JNK to cell cycle control was implicitly accepted as the reviewers focused their critique on the interpretation of combination effects rather than the underlying molecular observations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C87",
+      "C88",
+      "C89"
+    ],
+    "result": "Patient-specific Boolean models were generated for 14 FLT3-ITD AML patients by integrating mutational and transcriptomic data with cell-derived models. The models correctly predicted clinical outcomes for 8 of 10 patients with follow-up data (JMD1, JMD2, JMD3, JMD6, JMD7, JMD_TK2, JMD_TKD3, TKD2), but failed for 2 patients (JMD5, TKD1). For the non-responder TKD2 patient, the model predicted JNK inhibition as a promising approach.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer expressed skepticism about the patient-specific models, stating 'I am not sure that I see significant value in the patient-specific logic models because they are not supported by empirical evidence. Treating primary cells from AML patients with relevant drug combinations would be a feasible and convincing way to validate the computational models.' Another reviewer noted 'There are some apparent discrepancies between predicted and observed data that have been seemingly overlooked.' The lack of experimental validation of patient-specific predictions and acknowledged failures for some patients indicate uncertain support.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "The authors speculate that limitations of patient-specific models could be due to small patient subgroup sizes (only 2 FLT3ITD-TKD patients), limited molecular readouts in the training dataset, or need for more heterogeneous experimental data to capture complex genetic backgrounds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge these acknowledged limitations. The authors' transparent discussion of model limitations aligns with reviewer concerns about the need for additional validation, and no reviewer disputed these explanations for model failures.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C9",
+      "C55",
+      "C56",
+      "C83",
+      "C85"
+    ],
+    "result": "The study revealed that JNK plays a crucial role in TKI response through a cell cycle-dependent mechanism, consistent with previous findings that cell cycle controls FLT3ITD-TKD TKI resistance via the WEE1-CDK1 axis and that JNK regulates cell cycle through CDC25C inactivation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge the mechanistic role of JNK in cell cycle regulation or its connection to TKI response. The integration with previous findings was accepted, and the cell cycle mechanism was treated as a valid contribution even though the therapeutic synergism claim was questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C11"
+    ],
+    "result": "The location of FLT3-ITD insertion is a crucial prognostic factor, with Midostaurin showing beneficial effects only in JMD patients and not in TKD patients. This differential sensitivity is related to genotype-specific rewiring of signaling networks, as demonstrated in Ba/F3 cell models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge these established findings from previous work. The differential TKI sensitivity based on ITD location was treated as accepted background knowledge that motivated the current study.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "The authors conclude that integrating cell-based multiparametric data with prior knowledge networks using Boolean formalism enabled generation of optimized mechanistic models of FLT3-ITD resistance. They claim this personalized informatics approach is clinically valid and could be generalized to other cancer types for personalized medicine.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While one reviewer stated 'This important study could potentially represent a step forward towards personalized medicine' and the approach was described as having 'solid' evidence, another reviewer questioned the clinical validity, noting the lack of empirical validation for patient-specific models. The claim of clinical validity is tempered by acknowledged model failures and the need for additional experimental validation with patient samples.",
+    "result_type": "MAJOR"
+  }
+]

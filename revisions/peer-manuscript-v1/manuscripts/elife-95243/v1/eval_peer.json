@@ -1,0 +1,206 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C18",
+      "C33",
+      "C34",
+      "C36",
+      "C106"
+    ],
+    "result": "The authors propose a biologically plausible, local plasticity rule where excitatory synapses minimize the discrepancy between stimulus-evoked and internally predicted activity, while inhibitory synapses maintain excitatory-inhibitory balance. The excitatory rule is mathematically similar to prior work (Pfister et al., 2006; Urbanczik and Senn, 2014).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the approach is 'solid' but note that 'the choice of learning rules and parameters is not always justified, with some unclear aspects to the formal derivation.' One reviewer states 'the derivation of the learning rules...is semi-heuristic' and that 'equation 13 does not appear to be complete/correct,' indicating concerns about the mathematical foundation of the plasticity rules.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C7",
+      "C20",
+      "C21",
+      "C47",
+      "C48",
+      "C54",
+      "C65",
+      "C107"
+    ],
+    "result": "After learning with stochastic external inputs, the trained network exhibits spontaneous stochastic transitions of cell assemblies that follow the transition statistics of the evoked dynamics. Three cell assemblies emerged, each encoding one external stimulus, and their spontaneous reactivation transition probabilities aligned with the stimulus pattern transition probabilities.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this as a core finding. One reviewer states the authors 'demonstrate that their networks can learn to generate stochastic sequential patterns' and that 'this is a well-conducted study providing interesting and novel aspects.' The editor notes this is an 'important study that investigates how neural networks can learn to stochastically replay presented sequences of activity according to learned transition probabilities.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C37",
+      "C64",
+      "C71",
+      "C72",
+      "C73",
+      "C108",
+      "C110",
+      "C111"
+    ],
+    "result": "Inhibitory plasticity is crucial for maintaining excitatory-inhibitory balance and generating structured spontaneous activity. A model without inhibitory plasticity exhibited blurred assembly structures and failed to show clear alignment between replayed and true transition probabilities, even though excitatory weights encoded transitions appropriately.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers highlight this as a strength. One reviewer notes 'the study of the interplay between excitation and inhibition (and their different plasticity rules) is a highlight of the study.' The finding that both plasticity types are necessary is accepted without challenge, and the revised manuscript includes additional simulations addressing this point.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C66",
+      "C67",
+      "C69",
+      "C70",
+      "C121"
+    ],
+    "result": "During training, within-assembly excitatory connections increased and converged to strong values, while between-assembly connections decreased to different stationary values proportional to transition probabilities. The learned synaptic distributions encode the temporal statistics of sequences through inter-assembly excitatory connections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these mechanistic findings about weight structure. One reviewer notes the paper is 'easy-to-follow, well-written' with 'clear and well-explained' experiments, suggesting acceptance of the weight analysis. The relationship between weights and transition probabilities is treated as a demonstrated result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C8",
+      "C23",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C105",
+      "C140"
+    ],
+    "result": "The model replicates experimental results from songbirds (Bouchard and Brainard, 2016) showing that uncertainty of upcoming states modulates neural predictability. In the model, next-state correlations were significantly greater than other-state correlations for highly certain transitions, and correlation differences increased as entropy decreased.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this comparison. One reviewer states 'the study of songbird experimental data is another good feature of this paper; finches are classical model animals for understanding sequence learning in the brain.' The replication of experimental results is accepted without critique, supporting the model's biological relevance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "The model demonstrates task switching capability: when transition probabilities changed mid-learning, between-assembly connections reorganized quickly to encode the new task while within-assembly connections remained stable. Errors showed abrupt increases followed by gradual decreases, with inhibitory error peaks delayed after excitatory ones.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers view this positively. One reviewer notes 'I also liked the study of rapid task-switching, it's a good-to-know type of result that is not very common in sequence learning papers.' The finding is accepted without challenge and treated as a supporting demonstration of the model's flexibility.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C83",
+      "C85",
+      "C86",
+      "C89",
+      "C92",
+      "C94"
+    ],
+    "result": "The model successfully learned complex temporal structures including temporal community structure. The learned network showed spontaneous reactivations governed by learned transition probabilities, with transitions between connected states occurring more frequently than between disconnected states. Low-dimensional representations showed clustering consistent with experimental results, and within-community transitions showed shorter durations than between-community transitions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings on complex structures. One reviewer notes the study is 'well-conducted' with 'comprehensive simulations testing multiple hypotheses.' The extension to complex structures is treated as a successful demonstration of the model's generality.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C32",
+      "C61",
+      "C62",
+      "C63"
+    ],
+    "result": "The model assumes only connections onto excitatory neurons are plastic. When tested with 80%/20% excitatory/inhibitory ratio, the network still showed structured spontaneous activity with appropriate transition statistics. However, when plasticity was applied to all synapses, appropriate replay occurred only under some conditions, and mixed selectivity in inhibitory neurons was required for appropriate transitions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers identify this as a weakness. One reviewer states 'the proposed model assumes that only synapses targeting excitatory neurons are plastic, and uses an equal number of excitatory and inhibitory neurons' as a limitation regarding 'biological realism.' The revised simulations address concerns but show the model works 'only under some conditions' when assumptions are relaxed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44",
+      "C45"
+    ],
+    "result": "During training, excitatory synapses were modified much quicker than inhibitory synapses. This timescale difference follows from the learning rules: excitatory synapses are reorganized by external stimuli while inhibitory synapses only rebalance excitation. This is consistent with experimental results (D'amour and Froemke, 2015).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this finding. The timescale difference is presented as following naturally from the model design and is supported by experimental citations. The revised manuscript includes additional simulations (Figure 2—figure supplement 1) confirming this result even when inhibitory learning rate is doubled.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60"
+    ],
+    "result": "The model shows robustness to various parameter changes: transition probabilities remained consistent when trained with half-duration input states, though assembly size ratios should not be drastically varied. Learning rate affected assembly duration but not transition statistics. Background input strength affected replay rate and transition variance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers requested and the authors provided these robustness tests. One reviewer notes 'The authors have addressed all of the previously raised concerns satisfactorily, by running extra simulations...with varied amounts of constant inputs.' These tests are treated as thorough evaluations of model strengths and limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C122",
+      "C123"
+    ],
+    "result": "The proposed plasticity mechanism could be implemented through somatodendritic interactions, with somatic responses encoding stimulus-evoked states and dendrites encoding predictions based on recurrent dynamics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This is presented as speculation by the authors ('could be implemented,' 'suggests that somatic responses may encode'). Reviewers do not explicitly evaluate this claim, and it remains a theoretical proposal without direct experimental support in the manuscript.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C147",
+      "C148",
+      "C149",
+      "C150"
+    ],
+    "result": "The learning rule has limitations: it cannot learn non-Markovian transitions since it only learns local transitions between states, and it cannot learn transition statistics if states are separated in time. These could potentially be addressed by incorporating working memory mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these limitations. One reviewer notes 'the model also assumes Markovian state dynamics while biological systems can depend more on history. This limitation, however, is acknowledged in the Discussion.' The authors' frank discussion of limitations is accepted, and the limitations are clearly stated.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,253 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C31",
+      "C32"
+    ],
+    "result": "The authors developed and provide an open-source software package (I-Spin) for real-time motor unit decomposition from EMG signals, implemented in MATLAB with a Python alternative, compatible with multiple acquisition systems, and validated on data from five lower limb muscles using surface and intramuscular electrode arrays.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the value and contribution of the software package. Reviewer 1 states the 'package is valuable' and 'validation of the software package is compelling.' Reviewer 2 notes 'the key advance presented here is that the software provides real time identification' and praises 'the clarity of the presentation.' Reviewer 3 (revised) confirms 'the method will be of use to the field and fits well within the purview of eLife's publications on methods development.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30"
+    ],
+    "result": "The software uses a fastICA-based blind-source separation algorithm that iteratively optimizes separation vectors (motor unit filters) for each motor unit, projects EMG signals onto these vectors to generate sparse pulse trains, and classifies peaks as discharge times using k-mean classification, based on methods from Negro et al., 2016 and Barsakcioglu et al., 2021.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 describes the work as 'compiles existing algorithms into an open-source software package,' implicitly accepting the algorithmic approach. Reviewer 2 notes the technique has had 'a truly transformative effect' on understanding motor output, affirming the underlying methodology. No reviewer challenges the algorithmic implementation or its basis in prior work.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "Manual editing of automatically decomposed motor unit discharge times improves accuracy of spike trains, with silhouette values (SIL) improving from 0.82-0.89 to 0.89-0.91 after editing at 20% MVC across different muscles, and a SIL threshold of ~0.9 can be used to automatically remove poor quality pulse trains, though visual inspection is always necessary.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'statistical analyses are excellent,' which encompasses the manual editing validation data. No reviewer questions the manual editing procedure or the reported improvements in SIL values. The necessity of manual editing is implicitly accepted as part of the methodological framework that all reviewers found compelling.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "Validation using synthetic EMG signals from an anatomical model with 150 motor units showed offline decomposition achieved 99-100% rate of agreement, real-time decomposition achieved 96-98% agreement for sinusoidal contractions and 99-100% for force levels below baseline (10% vs 20% MVC), but accuracy decreased to 80-89% when force exceeded baseline (30% vs 20% MVC) due to recruitment of spatially overlapping motor units causing merged pulse trains.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'validation of the software package is compelling, suggesting that it can be successfully applied across a range of muscles and tasks.' Reviewer 2 notes 'Figures are especially effective,' which includes the simulation validation figures. No reviewer questions the simulation methodology or the reported accuracy metrics across different force levels.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "Experimental validation in tibialis anterior (8 participants, 144 motor units) showed real-time decomposition achieved 94-96% rate of agreement when test and baseline forces matched (10% or 20% MVC), but accuracy decreased to 83-88% when force levels differed between baseline and test, with decreased sensitivity but maintained precision when applying higher-force filters to lower forces, and both decreased sensitivity and precision when applying lower-force filters to higher forces due to recruitment of additional motor units.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 affirms 'validation of the software package is compelling, suggesting that it can be successfully applied across a range of muscles and tasks.' The experimental validation data showing force-dependent accuracy is part of this compelling validation. No reviewer challenges these experimental findings or the interpretation regarding force level effects.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "Testing across five lower limb muscles in 21 male participants showed the highest rate of agreement for tibialis anterior (93.6% with surface grid, 97.3% with intramuscular array), with lower rates for vastii (75-82%) and gastrocnemii (81-88%) muscles at both 20% and 40% MVC.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states the validation is 'compelling, suggesting that it can be successfully applied across a range of muscles and tasks.' This directly affirms the multi-muscle validation results. Reviewer 2 notes 'statistical analyses are excellent,' encompassing these cross-muscle comparisons. No reviewer questions the between-muscle differences in accuracy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C106",
+      "C107"
+    ],
+    "result": "The accuracy of real-time biofeedback was validated by showing RMSE between real-time and edited firing rates was consistently below 2 pulses per second across all muscles and conditions, with lowest RMSE for tibialis anterior (0.44-0.64 pps), demonstrating that the visual feedback accurately represents motor unit firing activity for the software's main purpose of providing real-time feedback to participants.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'validation of the software package is compelling,' which includes the biofeedback accuracy validation. Reviewer 2 praises 'Figures are especially effective,' which includes the biofeedback accuracy figures. The low RMSE values and their interpretation are not questioned by any reviewer.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87"
+    ],
+    "result": "The algorithm's accuracy depends on two key assumptions: (1) uniqueness of motor unit action potential distributions across electrodes (with intramuscular arrays providing better spatial selectivity than surface electrodes), and (2) consistency of motor unit filters across time (which can be disrupted by muscle geometry changes during movement), leading to the recommendation to use the approach during isometric contractions with stable force levels.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These algorithmic assumptions and limitations are presented as part of the Discussion and are not challenged by any reviewer. Reviewer 1's statement that validation is 'compelling' across 'a range of muscles and tasks' implicitly accepts the stated limitations and appropriate use cases. No reviewer questions the theoretical basis or practical recommendations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "Lower precision and rates of agreement for vastii and gastrocnemii muscles compared to tibialis anterior may be explained by greater variation in specific muscle activation levels between baseline and test contractions due to muscle redundancy, with decreased activation potentially causing peaks to be classified as noise and increased activation potentially recruiting spatially overlapping motor units causing merged sources.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This interpretation of between-muscle differences is presented in the Discussion as speculation ('it is possible that') but is not challenged by reviewers. Reviewer 1 affirms the validation is compelling 'across a range of muscles,' accepting the reported differences. The mechanistic explanations are consistent with the algorithmic principles that reviewers implicitly accept.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99"
+    ],
+    "result": "The authors propose that challenges with varying activation could be overcome by dynamically updating motor unit filters and centroids during resting periods, though this approach is computationally demanding, and recommend that operators display motor unit pulse trains between contractions to check decomposition accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are methodological recommendations and proposed solutions presented in the Discussion. No reviewer challenges these suggestions. Reviewer 3 (revised) states 'the method will be of use to the field,' implicitly accepting the practical guidance provided for implementation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "Motor unit yield from surface EMG is typically twice as low in females as males (9±12 vs 30±13 in this study), with the cause remaining unclear but potentially related to tissue properties, muscle fiber characteristics, or innervation ratios, though sex-related differences have only been supported by animal data, and new simulation frameworks may help understand these differences in humans.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This sex-related difference in motor unit yield is reported as an observation with acknowledged uncertainty about mechanisms. No reviewer challenges this finding or its discussion. Reviewer 1's statement that validation is 'compelling' encompasses the reported data including sex differences. The acknowledgment of uncertainty is appropriate and not questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125",
+      "C126"
+    ],
+    "result": "Computational performance analysis showed decomposition time averaged 4.9±3.0 ms for surface electrodes (0.37 ms per motor unit, maximum 13.1 ms for 26 units) and 32.0 ms for intramuscular arrays (due to higher sampling frequency), with additional feedback display times of 8.6±5.7 ms (raster) or 11.2±7.6 ms (smoothed rates), resulting in total computational time always shorter than the 125 ms epoch duration, making the only system delay the incompressible 125 ms recording time.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly notes 'the key advance presented here is that the software provides real time identification,' affirming the real-time capability. The computational performance data supporting this real-time capability is not questioned by any reviewer. Reviewer 1 states the package 'enables real-time (and offline) motor unit decomposition,' accepting the reported performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C88",
+      "C89",
+      "C90"
+    ],
+    "result": "Manual editing must always be performed to remove incorrectly selected discharge times and add missing spikes, but this process is highly reliable across operators with a median rate of agreement of 99.6% calculated for 126 motor units across eight operators with various experience levels.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The necessity and reliability of manual editing is presented with supporting citation data and is not challenged by any reviewer. Reviewer 2 notes 'statistical analyses are excellent,' which would include the inter-operator reliability data. The manual editing framework is accepted as part of the validated methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C108",
+      "C109"
+    ],
+    "result": "The smoothing filter duration can be chosen by users according to their needs and applications, and the authors hope this open-source software will enable neuroscientists to design experimental paradigms using online EMG decomposition to study neural control of movements at the motor neuron level.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'the package is valuable given that many motor neuroscience labs are using such algorithms and that there exists a host of potential applications.' Reviewer 2 notes 'the great potential that real-time decoding will provide.' Reviewer 3 (revised) confirms 'the method will be of use to the field.' All reviewers affirm the software's utility and potential impact.",
+    "result_type": "MAJOR"
+  }
+]

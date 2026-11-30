@@ -1,0 +1,132 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C17",
+      "C18",
+      "C22",
+      "C23",
+      "C39"
+    ],
+    "result": "PointTree uses a constrained Gaussian clustering method to partition neuronal images into columnar regions, with each region's centerline belonging to a single neurite. This approach successfully separates densely distributed neurites in 71.4-91.7% of cases, compared to skeleton-based methods which only achieve 25% separation at most.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states the method 'provide[s] compelling evidence that their method is a significant improvement over existing measures in circumstances where the labelling of axons and dendrites is relatively dense.' Reviewer 1 notes 'The new algorithm combines local and global information to make a significant improvement on the state-of-the-art for automatic axonal reconstruction.' No concerns are raised about the dense reconstruction capability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C19",
+      "C20",
+      "C21",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C40"
+    ],
+    "result": "PointTree employs a minimal information flow tree (MIFT) model to suppress cumulative reconstruction errors. Validation shows that for 195/208 neuronal branches, ground-truth information flow values achieve the minimum, supporting the MIFT rule. With MIFT, f1-scores remain above 0.8 after fusion, while without MIFT, scores drop dramatically to below 0.2 after two fusions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 explicitly critiques the MIFT model: 'The minimum information flow tree model the authors use to construct connected axonal trees has the potential to bias data collection. In particular, the assumption that axons should always be as smooth as possible is not always correct... real axons in many systems can take quite sharp turns and this is also seen in the data presented in the paper (Fig 1C).' The reviewer requests 'explicit acknowledgement of this bias' and 'ideally a relaxation of this rule in any later versions.' This indicates the model's validity is questioned despite its demonstrated performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C24",
+      "C25",
+      "C34",
+      "C35"
+    ],
+    "result": "PointTree achieves an average f1-score of 80% for reconstructing single-neuron axonal projections across hundreds of GB images, with precision above 90% and recall/f1-score above 85% in dense regions. In comparison, current skeleton-based methods provide only 30-40% f1-scores on smaller datasets. For long-range projections, PointTree achieves precision above 85%, recall and f1-score above 80% for eight neurons, and above 90% f1-score for 14 HD-fMOST projections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 identifies a critical weakness: 'The best reconstruction accuracy is below 90%, which does not fully solve the problem of needing manual proof-reading.' This indicates that while the improvement over existing methods is acknowledged, the absolute performance level is considered insufficient for fully automated reconstruction. The editor notes it is a 'significant improvement' but does not comment on whether the accuracy level is adequate.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C28"
+    ],
+    "result": "PointTree demonstrates robust performance across different imaging systems with varying signal-to-noise ratios: LSM (SNR=5.01, f1-score=91.0%), fMOST (SNR=8.68, f1-score=90.0%), and HD-fMOST (SNR=11.4, f1-score=93.3%).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 (experimentalist) expresses concern about performance in noisy samples: 'I am interested in how PointTree's performance decrease in noisy samples... the signal to noise ratio is extremely high (also the case in all raw data images in the paper). It would be interesting to see how PointTree's performance change in increasingly noisy samples, and for the author to provide general guidance to the scientific community as to what samples might not be accurately reconstructed with PointTree.' This suggests the reviewer questions whether the tested SNR range adequately represents challenging real-world conditions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38"
+    ],
+    "result": "PointTree demonstrates fast reconstruction speed: approximately 44 minutes for 254 image blocks (512×512×512 voxels) and 60 minutes for 821 blocks. The reconstruction speed is generally faster than the imaging speed.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer raises concerns about the computational efficiency or timing claims. The speed improvement is implicitly accepted as part of the overall methodological advance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C47",
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "PointTree has acknowledged limitations: it generates errors when neurites with weak intensities are not identified, may produce connection errors when relying solely on foreground point information, and the MIFT assumption that axons should be smooth does not always hold—real axons can take sharp turns, leading to erroneous separation of continuous axons into disjoint fibers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly validates these limitations, particularly emphasizing the MIFT smoothness assumption issue: 'real axons in many systems can take quite sharp turns and this is also seen in the data presented in the paper (Fig 1C).' The reviewer requests 'explicit acknowledgement of this bias in the current manuscript,' which the authors have provided in their limitations section. The acknowledgment of limitations is viewed positively as scientific transparency.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C13",
+      "C14"
+    ],
+    "result": "Deep learning is widely used in neuron reconstruction mainly for segmentation and signal enhancement, but even ideal segmentation with all neurite centers identified still exhibits significant reconstruction errors with skeleton-based methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This contextual claim about limitations of existing methods is not challenged by reviewers. It serves as motivation for the PointTree approach and is implicitly accepted through the reviewers' acknowledgment that PointTree represents an improvement over existing methods.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C15",
+      "C16"
+    ],
+    "result": "Background claims establishing the importance and challenges of axonal reconstruction: single-neuron projections are key to understanding brain information flow; current reconstruction requires intensive manual work in terabytes of data; densely distributed axons remain an open problem; reconstruction errors accumulate; and current methods are semi-automatic requiring substantial human intervention.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor characterizes this as 'an important problem' and reviewers do not challenge these background claims. Reviewer 1 states 'This is an important problem as modern high-throughput imaging techniques can produce large amounts of raw data, but identifying neuronal morphologies and connectivities requires large amounts of manual work.' These contextual claims are accepted as accurate framing of the research problem.",
+    "result_type": "MINOR"
+  }
+]

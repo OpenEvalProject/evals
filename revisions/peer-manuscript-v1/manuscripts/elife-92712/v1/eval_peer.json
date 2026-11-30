@@ -1,0 +1,209 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C6",
+      "C75"
+    ],
+    "result": "The model uses a single predictive learning principle applied to all synaptic connections (feedforward W, recurrent M, and inhibitory G) to learn spontaneous replay of probabilistic sensory experiences. The learning rules minimize probability mismatches between stimulus-evoked and internally driven activities, generating stimulus-specific cell assemblies that encode activation probabilities in within-assembly recurrent connections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this core mechanism. The editor states the study 'convincingly shows that assembly formation can emerge from predictive plasticity in excitatory synapses' and one reviewer describes how 'plasticity for the excitatory synapses (the forward projecting and recurrent ones) are predictive.' No concerns are raised about the basic predictive learning framework for excitatory connections.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C62",
+      "C65",
+      "C66",
+      "C67",
+      "C69",
+      "C70",
+      "C76"
+    ],
+    "result": "The model predicts two distinct types of inhibitory plasticity are required for robust learning: inhibitory homeostatic (predictive) plasticity in path 1 that balances excitation within assemblies, and inhibitory competitive (anti-predictive) plasticity in path 2 that mediates between-assembly competition. Both types are crucial for maintaining stable cell assemblies and accurate probability encoding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly support this dual inhibitory mechanism. The editor states the study 'convincingly shows...two types of plasticity in inhibitory synapses are required: inhibitory homeostatic (predictive) plasticity and inhibitory competitive (anti-predictive) plasticity.' One reviewer details how 'plasticity in type 1 inhibition is also predictive...However, plasticity in type 2 inhibition is competitive and has a switched sign' and that 'only if the two types...are present, will the spontaneous replay of the assemblies reflect the statistics of the stimulus presentation.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C28",
+      "C29"
+    ],
+    "result": "After learning, the network self-organizes stimulus-specific cell assemblies where neurons respond selectively to preferred stimuli, feedforward synapses strengthen for preferred stimuli, inhibitory connections grow within assemblies, and recurrent connections form excitatory within-assembly and inhibitory between-assembly patterns. Spontaneous activity is highly correlated within assemblies but uncorrelated between assemblies, driven by within-assembly connections rather than sequential activation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these basic assembly formation results without challenge. One reviewer notes the model shows 'how learned assembly structure and its influence on replay during spontaneous activity can reflect the statistics of stimulus input' and describes how 'stimuli that are more frequent during training elicit stronger wiring and more frequent activation during replay.' The assembly formation mechanism is treated as a foundational result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C35",
+      "C36"
+    ],
+    "result": "The network spontaneously replays learned cell assemblies with frequencies proportional to stimulus occurrence probabilities during learning. The assembly activity ratio (total firing rate of one assembly relative to others) scales accurately with probability ratios, demonstrating that population activities of assemblies, rather than individual neuron firing rates, encode occurrence probabilities.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this probability encoding mechanism. One reviewer states the work 'shows how learned assembly structure and its influence on replay during spontaneous activity can reflect the statistics of stimulus input' and notes 'stimuli that are more frequent during training elicit stronger wiring and more frequent activation during replay.' The editor confirms the study investigates 'how biologically plausible learning mechanisms can support assembly formation that encodes statistics of the environment, by enabling neural sampling that is based on within-assembly connectivity strength.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "Within-assembly recurrent connections encode biases in probabilistic sensory experiences. The normalized excitatory incoming weights within assemblies approximate the empirical probabilities of stimuli in both balanced (50-vs-50) and biased (30-vs-70) cases. Elimination of between-assembly excitatory connections does not significantly affect replay probabilities, confirming that sampling is driven by within-assembly recurrent inputs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this within-assembly encoding mechanism without objection. The editor explicitly states the study shows 'neural sampling that is based on within-assembly connectivity strength.' One reviewer notes the model demonstrates 'assembly wiring does follow stimulus likelihood,' treating this as an established finding rather than questioning it.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "Inhibitory plasticity is crucial for stabilizing spontaneous activity and maintaining learned representations. With fixed inhibitory synapses, only a single highly active assembly self-organizes, whereas plastic inhibitory synapses prevent unstable dynamics. Continuous tuning of within-assembly inhibition through G-plasticity is required to maintain cell-assembly structure and keep prediction errors small after stimulus termination.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the critical role of inhibitory plasticity. One reviewer explicitly states 'inhibitory synaptic plasticity plays a crucial role in learning an accurate internal model by maintaining excitation–inhibition balance and decorrelating cell-assembly activities.' The editor confirms the study 'convincingly shows' that two types of inhibitory plasticity are required, implicitly accepting the necessity demonstrated by these control experiments.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C94",
+      "C95"
+    ],
+    "result": "The model replicates behavioral biases in monkey perceptual decision-making without parameter fine-tuning. Psychometric curves from the model almost perfectly match experimental data from Hanks et al. 2011, with biases emerging from biased spontaneous firing rates of self-organized cell assemblies. The difference in spontaneous firing rates is sufficient to explain behavioral biases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this behavioral replication as a strength. One reviewer lists as a strength that 'the authors link this to experimental work in sensory learning in environments with non-uniform stimulus probabilities.' The close match to experimental data without curve fitting is not challenged, and reviewers treat this as a successful demonstration of the model's explanatory power.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C84",
+      "C85",
+      "C86",
+      "C87"
+    ],
+    "result": "The model predicts a novel intracellular homeostatic process (variable h) that regulates neuronal dynamic range according to membrane potential history. This process avoids trivial solutions by homeostatically regulating intrinsic excitability and cooperates with reverberating synaptic inputs to generate spontaneous replay. Intracellular homeostasis enhances sampling without relying on recurrences among assemblies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express significant concerns about the h mechanism. One reviewer states 'while the manuscript does show that assembly wiring does follow stimulus likelihood, it is not clear how the assembly specific statistics of h reflect these likelihoods. I find this to be a key issue.' Another notes the model 'take[s] advantage of the sigmoidal transfer function, and after learning an assembly is either fully active or near fully silent...This somewhat artificial saturation may be the reason that classic homeostasis is not required.' The mechanism is questioned rather than affirmed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C7",
+      "C19",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "The model differs conceptually from previous models by encoding probabilities in within-assembly connections rather than Markovian transition dynamics among assemblies. Unlike models by Kappel et al. and others that use sequential sampling, this model generates stochastic reactivation solely through within-assembly connections and introduces plasticity at all synaptic connection types.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers challenge the novelty claims. One reviewer states 'there are some claims that are not consistent with the literature. Especially, in lines 767 ff. the authors state that Kappel et al \"assumed plasticity only at recurrent synapses projecting onto the excitatory neurons. In addition, unlike our model, the cell assembly memberships need to be preconfigured...\" This is not correct, as Kappel et al learn both the feed-forward and recurrent connections.' The reviewer notes this 'speaks against the authors claims of novelty (719 ff.), which should be adjusted accordingly.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "The network can learn conditioned prior distributions through different pathways. In a two-subnetwork model, cell assemblies in one subnetwork vary their firing rates approximately in proportion to conditional probabilities when conditioned by inputs to another subnetwork, demonstrating the model can learn hierarchical conditional probability structures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this extension of the model. While not explicitly discussed in reviews, this result is consistent with the accepted core mechanism and represents a straightforward application to hierarchical contexts. The lack of reviewer objection suggests implicit acceptance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C63",
+      "C64"
+    ],
+    "result": "The Dale's law model (DL model) with distinct excitatory and inhibitory populations successfully self-organizes cell assemblies and spontaneously replays them with assembly activity ratios proportional to stimulus occurrence probabilities, demonstrating the mechanism works in a biologically realistic architecture.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the biological realism. One reviewer notes 'The simulations include Dale's law, making them more biologically realistic.' Another lists as a strength that 'the authors consider their mechanism in a variety of models of increasing complexity (simple stimuli, complex stimuli; ignoring Dale's law, incorporating Dale's law).' The successful extension to Dale's law is treated as strengthening the model.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C79"
+    ],
+    "result": "The model is claimed to be the first to perform all necessary steps (stimulus segmentation, cell assembly generation, and probability-proportional spontaneous replay) for encoding an optimal model of the environment into spontaneous network activity using the same learning rules.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers question this novelty claim. One reviewer explicitly challenges the comparison to previous work, stating claims about novelty 'are not consistent with the literature' and that corrections 'speak against the authors claims of novelty (719 ff.), which should be adjusted accordingly.' The comprehensive novelty claim is not fully supported by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C34",
+      "C47"
+    ],
+    "result": "The model handles overlapping input patterns by generating non-overlapping assemblies and does not exhibit stereotyped sequential transitions when trained with fixed sequences, confirming that replay is driven by within-assembly dynamics rather than sequential propagation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these control results. These findings support the core mechanism that probability encoding occurs within assemblies rather than through sequential dynamics, which reviewers accept as a key feature distinguishing this model from previous work.",
+    "result_type": "MINOR"
+  }
+]

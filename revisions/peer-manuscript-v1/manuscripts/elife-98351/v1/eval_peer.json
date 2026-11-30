@@ -1,0 +1,185 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C17",
+      "C18",
+      "C36"
+    ],
+    "result": "The VAM integrates CNNs with EAMs in a unified Bayesian framework where both CNN and EAM parameters are jointly fitted to individual participant data (visual stimuli, RTs, choices), directly constraining both visual representations and EAM parameters with behavioral data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states the study presents 'an original and promising approach to combine convolutional neural networks of visual processing with evidence accumulation models' and Reviewer 1 acknowledges 'the manuscript presents an original approach of fitting an image-computable model to human behavioral data' which is 'sorely needed in the field.' The methodological innovation is explicitly recognized as a strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "VAMs fitted to individual participants captured mean RT, accuracy, and congruency effects (Pearson's r > 0.75), with RT congruency effects attributed to reduced target drift rates and accuracy congruency effects attributed to higher flanker drift rates on incongruent trials.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the editor notes 'the evidence is solid,' Reviewer 3 expresses significant concerns that 'the RT distributions, delta plots, and conditional accuracy function don't appear to be well-matched by the VAM' and that 'these parts of the data don't fit well with the proposed model.' The reviewer states the model captures mean effects but fails on within-individual dynamics, creating uncertainty about the overall quality of behavioral fit.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61"
+    ],
+    "result": "A mismatch was observed between model and participant conditional accuracy functions on incongruent trials, with participants less accurate on faster trials while models showed the opposite trend, potentially explained by lack of dynamic visual processing in the VAM.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly confirms this limitation, noting 'the RT distributions, delta plots, and conditional accuracy function don't appear to be well-matched by the VAM' and that the LBA model with static drift rates 'does not adequately explain the behavioral data.' The authors' acknowledgment of this mismatch and its potential explanation is consistent with reviewer concerns.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C5",
+      "C86",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "The selection of task-relevant information occurs through orthogonalization of target and flanker representations, with target/flanker subspaces becoming increasingly orthogonal in later layers and subspace alignment positively correlating with accuracy congruency effects across models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises fundamental concerns about this mechanistic explanation, stating 'the proposed representational geometry explanation is therefore limited' and questioning whether 'an account that uses a time-varying EAM may not require any orthogonalization mechanism in the first place.' The reviewer suggests 'the orthogonalization mechanism might have arisen because the model does not have the possibility to account for the conflict effect from temporal effects, instead of spatial effects,' indicating the mechanism may be an artifact rather than a true explanation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C85"
+    ],
+    "result": "No significant positive correlation was observed between flanker direction decoding accuracy or mutual information and RT or accuracy congruency effects in most model layers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This negative result is implicitly supported by Reviewer 3's discussion of the limitations of static representations in explaining congruency effects. The finding that traditional suppression metrics don't correlate with congruency effects motivates the alternative orthogonalization account, though the reviewer questions whether this alternative is the correct explanation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C70"
+    ],
+    "result": "Target direction decoding increased from near chance (27%) in layer 1 to near perfect (≥97%) at layer 4, while single-unit information exhibited a hunchback profile, suggesting a transition from specialized neurons to distributed ensemble coding with increased dimensionality in Conv5-Conv6.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges 'the analyses are very technically sophisticated,' implicitly supporting the technical quality of these representation analyses. No reviewer challenges these specific findings about the progression of target representations through the network layers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C97",
+      "C99",
+      "C100",
+      "C104",
+      "C105"
+    ],
+    "result": "Task-optimized models did not exhibit accuracy congruency effects, had higher orthogonalization of target/flanker representations, lower dimensionality expansion in later layers, and maintained simpler directionally-tuned codes compared to VAMs, demonstrating that task optimization alone is insufficient to reproduce human behavioral phenomena.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes this as a strength: 'It's really cool that VAMs are image computable and are also fit to human data,' implicitly contrasting with task-optimized approaches. The comparison demonstrates the value of fitting to behavioral data versus task optimization alone, which aligns with the reviewers' recognition of the methodological contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C47",
+      "C50",
+      "C51"
+    ],
+    "result": "Mean RTs increased with age starting around age 50, with age-dependent reduction in target drift rates but no age-dependence of flanker drift rates observed in the models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges these age-related findings. The editor's statement that 'the evidence is solid' provides general support for empirical results like these demographic effects captured by the models.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "The majority of participants exhibited layout-dependent and position-dependent RT biases, which the fitted models captured with median correlations of r=0.67 for layout, r=0.78 for horizontal position, and r=0.55 for vertical position.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These findings about stimulus feature effects are not challenged by any reviewer. The editor's statement that 'the evidence is solid' and the large sample size (N=75) noted by Reviewer 1 as a strength support these empirical observations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C77",
+      "C79",
+      "C80",
+      "C82"
+    ],
+    "result": "Generalization performance for distracting information increased through network layers, while decoding accuracy for flanker direction and layout exhibited hunchback profiles, and information for irrelevant features showed pronounced hunchback profiles at the single-unit level.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges 'the analyses are very technically sophisticated,' supporting the quality of these representation analyses. No reviewer disputes these specific findings about tolerance and suppression of distracting information.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C2",
+      "C10",
+      "C106",
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "The VAM addresses limitations of both EAMs (which don't explain visual representation extraction) and task-optimized neural networks (which don't account for behavioral results), capturing complex stimulus-behavior dependencies and explaining congruency effects through visual representations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 directly challenges this claim, stating 'VAM is definitely a step in this direction but there's still a gap between the current VAM implementation and sensory systems' because drift rate variability stems from post-sensory noise rather than sensory processing. Reviewer 1 notes 'the main advance here thus appears to be methodological rather than conceptual' and 'what we learn about the mind or brain is perhaps more modest,' tempering claims about addressing fundamental limitations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C58"
+    ],
+    "result": "RT delta plots showed congruency effects increased with longer RTs, a trend captured by the fitted VAMs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 explicitly states 'the RT distributions, delta plots, and conditional accuracy function don't appear to be well-matched by the VAM,' directly contradicting the claim that delta plots were well-captured. This creates uncertainty about whether this aspect of the data was adequately modeled.",
+    "result_type": "MINOR"
+  }
+]

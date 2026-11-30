@@ -1,0 +1,163 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C25",
+      "C26"
+    ],
+    "result": "The new version of qFit-ligand integrates RDKit's ETKDG conformer generator for stochastic conformational sampling, which greatly enriches low-energy conformations of small molecules and macrocycles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge this as a major improvement, with one stating 'the implementation of a different conformer generator algorithm centered around RDKit' yields improvements. The editor notes 'improved capabilities through careful validation against the previous version, particularly in expanding ligand sampling within conformational space.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C27",
+      "C28",
+      "C29",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "result": "The new qFit-ligand improves fit to electron density (RSCC and EDIAm) and reduces torsional strain relative to both deposited single-conformer models and the prior version of qFit-ligand across the development dataset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these improvements, with one noting 'modest improvements in the strain of the proposed conformers (meaning that more physically reasonable conformations are generated)' and 'better explain the experimental data.' The editor confirms 'solid evidence of improved capabilities through careful validation.' However, reviewers characterize the gains as 'modest.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C58",
+      "C59"
+    ],
+    "result": "Based on synthetic dataset analysis, qFit-ligand performs most effectively with map resolutions better than 2.0 Å and has an occupancy detection limit around 30%.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer explicitly raises concerns about these operational bounds, stating 'the procedure presented in this manuscript exhibits limitations in low-resolution electron density maps (lower than 2.0 Å) and low-occupancy scenarios' and notes 'the maps used to establish the operational bounds of qFit-ligand were synthetically generated, it's likely that the resolution cutoff will be even stricter when applied to real-world data.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "result": "In an unbiased dataset of 589 structures, qFit-ligand improved RSCC in 79.8%, EDIAm in 80.6%, and reduced strain in 55.3% of structures compared to modified true positives.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these specific quantitative results from the unbiased dataset. The editor's statement about 'solid evidence of improved capabilities through careful validation' encompasses these findings, and no reviewer questions the unbiased dataset methodology or results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "In a high-strain dataset of 191 structures, qFit-ligand improved RSCC in 53.4%, EDIAm in 81.2%, and reduced strain in 66.5% of structures, even when modeling single conformers in 75.4% of cases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these results. The demonstration that qFit-ligand can reduce strain even in single-conformer outputs aligns with the reviewers' acknowledgment of improved strain metrics. No specific concerns are raised about the high-strain dataset analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "For macrocycles, qFit-ligand improved RSCC in 69.9% of 73 analyzable structures, with 58.3% showing higher EDIAm and 57.5% showing reduced strain, demonstrating capability to model this challenging ligand class.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize this as a strength, with one noting the method 'allows for multi conformer modeling of macrocyclic compounds' and the editor highlighting 'practical utility for challenging applications, including macrocyclic compound modeling.' The substantial data loss (from 150 to 73 structures) is acknowledged by authors but not criticized by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86"
+    ],
+    "result": "For fragment screening with PanDDA event maps, qFit-ligand showed mixed performance: only 9 of 20 structures had RMSD <0.5 Å to deposited 'B' conformers, though 17 structures showed improved RSCC and 13 showed reduced strain.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the extension to fragment screening as valuable (editor notes 'practical utility for...crystallographic drug fragment screening'), the mixed results and acknowledged limitations suggest incomplete success. Authors themselves note the algorithm 'struggles to recapitulate the second deposited conformer' in approximately half of cases.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "For four cryo-EM structures of CDK-activating kinase inhibitors, qFit-ligand identified second conformations in all cases and improved RSCC, EDIAm, and strain compared to single-conformer models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these cryo-EM results. The editor's statement about 'solid evidence of improved capabilities' and one reviewer's acknowledgment that the manuscript 'can therefore has a positive impact on both drug discovery and general biological research' implicitly supports the cryo-EM extension, though the small sample size (n=4) limits generalizability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "qFit-ligand has acknowledged limitations including reliance on initial single-conformer structure introducing bias, best performance with subtle conformational changes, and difficulty with dramatic changes like 180° flips.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer explicitly notes this limitation: 'The accuracy of initial placement may be critical...There remain some questions regarding sensitivity to initial ligand placement, which individual users should check for.' Authors openly acknowledge these limitations in the discussion, and reviewers accept them as inherent to the current approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C95",
+      "C96"
+    ],
+    "result": "Approximately one-third of macrocycle datasets failed in standard preparation or post-refinement pipelines due to ligand parameterization issues, particularly problematic restraint files.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this observation. The high failure rate is presented transparently by authors and reflects broader limitations in current refinement protocols for macrocycles rather than a specific flaw in qFit-ligand. This contextualizes the macrocycle results and is accepted as part of the current state of the field.",
+    "result_type": "MINOR"
+  }
+]

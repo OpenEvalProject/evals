@@ -1,0 +1,218 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C4",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "The authors developed a comprehensive agent-based model using the Cellular-Potts framework in CompuCell3D, incorporating over 100 parameters from more than 100 published studies to simulate muscle regeneration dynamics including multiple cell types (muscle fibers, SSCs, fibroblasts, neutrophils, macrophages, microvessels, lymphatic vessels) and seven diffusing cytokines over 28 days post-injury.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly acknowledge the comprehensive nature of the model. Reviewer 1 states this is 'so-far the most comprehensive, spatially resolved in 2D, dynamical, multicellular model of murine muscle regeneration after injury' and notes it is 'an attempt to combine many contributors to muscle regeneration into one coherent calibrated framework.' Reviewer 2 describes the work as extending previous models 'by incorporating additional agent rules (altogether now based on over 100 published studies).' Reviewer 3 confirms 'The manuscript identified relevant model parameters from a long list of biological studies.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "The model was calibrated using parameter density estimation (CaliPro algorithm) with Latin hypercube sampling of 600 parameter sets run in triplicate, iteratively narrowing the parameter space over eight iterations to fit temporal biological datasets for CSA recovery, SSC counts, and fibroblast counts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'The estimation of 52 unknown parameters against three time courses of tissue-scale observables (muscle cross-sectional area recovery, satellite stem cell count and fibroblast cell count) employs the CaliPro algorithm (Joslyn et al., 2021) and sensitivity analysis.' Reviewer 3 notes 'The mathematical methods used for parameterization and validation are transparent.' No reviewer raises concerns about the calibration methodology.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C57",
+      "C59",
+      "C60"
+    ],
+    "result": "The calibrated model was validated by comparing model outputs for macrophage, neutrophil, and capillary counts to experimental observations, with the model data showing consistency with experimental trends and 95% confidence intervals within standard deviation for all calibration timepoints except SSCs at day 3.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'The model is validated against additional time courses of tissue-scale observables and qualitative perturbation data, which match almost all conditions.' Reviewer 1 notes 'The presented analysis is solid.' No reviewer questions the validation approach or results, though the minor discrepancy at day 3 for SSCs is acknowledged in the manuscript itself.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C7",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "Eight model perturbations (including VEGF-A injection, cell depletions, cytokine knockouts, and hindered angiogenesis) were compared to published experimental studies to validate predictive capabilities, with most perturbations matching experimental findings except for TNF-α knockout and macrophage depletion where discrepancies were explained by model limitations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly notes the model 'is validated against additional time courses of tissue-scale observables and qualitative perturbation data, which match almost all conditions.' Reviewer 2 also states 'This model is here used to predict (also non-monotonic) responses of (combinations of) cytokine perturbations.' The reviewers acknowledge the model's predictive capabilities without raising concerns about the perturbation validation approach or the explained discrepancies.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C8",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "Sensitivity analysis using Latin hypercube sampling and PRCC identified that combined alterations of cytokine decay and diffusion parameters (lower HGF and VEGF-A decay, higher TGF-β, MMP-9, and MCP-1 decay, higher MCP-1 diffusion) resulted in synergistic effects with 13% improvement in CSA recovery at 28 days compared to unaltered regeneration, along with increased SSC and fibroblast proliferation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly acknowledges 'Testable model predictions of (also non-monotonic) emergent behaviors are derived and discussed.' Reviewer 1 states 'The presented analysis is solid and the model has the potential to be a very valuable tool.' The specific quantitative predictions about combined cytokine perturbations are not questioned by any reviewer, and the methodology for deriving these predictions through sensitivity analysis is accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C105",
+      "C106",
+      "C107"
+    ],
+    "result": "The model advances beyond prior muscle regeneration models by incorporating explicit spatial cytokine diffusion and decay dynamics dependent on ECM environment, adding microvessel growth and remodeling, and using parameter density estimation for calibration, enabling investigation of cytokine alterations and angiogenesis impacts that were not possible in previous models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states this work 'extends previous agent-based models of murine muscle regeneration by the authors (especially Westman et al., 2021) and by others (especially Khuu et al, 2023) by incorporating additional agent rules.' Reviewer 1 describes it as 'so-far the most comprehensive, spatially resolved in 2D, dynamical, multicellular model' indicating recognition of advances over prior work. The specific advances in cytokine modeling and microvasculature are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C94",
+      "C101",
+      "C102",
+      "C103"
+    ],
+    "result": "The model provides insights into nonlinear cytokine effects and complex interactions, revealing threshold effects for VEGF-A, cascading impacts of cytokine knockouts, and suggesting that combined cytokine alterations have stronger regenerative effects than individual changes through mechanisms involving increased capillaries, SSC counts, and reduced inflammatory cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'Testable model predictions of (also non-monotonic) emergent behaviors are derived and discussed.' Reviewer 1 notes the model 'has the potential to be a very valuable tool in the areas of tissue morphogenesis, regenerative therapies, quantitative modeling and simulation.' The biological insights about nonlinear effects and synergistic combinations are presented as model predictions and are not challenged by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77"
+    ],
+    "result": "Model simulations of VEGF-A injections at different doses and hindered angiogenesis conditions revealed dose-dependent effects on CSA recovery, capillary counts, and cell dynamics, with optimal effects at high VEGF-A doses and impaired recovery under hindered angiogenesis with elevated HGF, TGF-β, and IL-10 levels.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are specific model predictions that follow from the validated model framework. Reviewer 2 notes the model 'is here used to predict (also non-monotonic) responses of (combinations of) cytokine perturbations' which encompasses these VEGF-A and angiogenesis predictions. No reviewer questions these specific simulation results or their interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "Cytokine knockout simulations revealed complex temporal cross-talk between cytokines, with MCP-1 KO increasing most cytokines except VEGF-A at 12 hours, TNF-α KO showing early TGF-β decrease followed by late increase, and IL-10 KO causing increased TNF-α peaking at 7 days.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These cytokine interaction predictions are part of the model's validated predictive capabilities. Reviewer 2 acknowledges the model predicts 'non-monotonic responses of (combinations of) cytokine perturbations.' The complex temporal dynamics revealed by knockout simulations are consistent with the model's comprehensive framework and are not questioned by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121"
+    ],
+    "result": "The authors acknowledge several model limitations including incomplete representation of all cell types and cytokines, lack of hypertrophy modeling, use of 2D rather than 3D geometry, integration of data from diverse sources, potential parameter non-uniqueness, and calibration to male mice data only without sex-specific differences.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly acknowledges these limitations, stating 'The single-used parameter set is a good starting point for future work that can, as outlined in the discussion section of the paper, analyze model results from the full distribution of matching parameter values and for a spectrum of realistic tissue configurations.' This indicates the reviewer accepts the limitations as reasonable and notes they are appropriately discussed. No reviewer challenges the limitations section or suggests the limitations invalidate the model's contributions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51"
+    ],
+    "result": "The model implements detailed agent behaviors for neutrophils, macrophages, SSCs, fibroblasts, and microvessels based on literature-derived rules including recruitment, chemotaxis, phagocytosis, cytokine secretion, differentiation, and angiogenesis, with specific parameters for each cell type's behavior.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 states 'The manuscript identified relevant model parameters from a long list of biological studies. This collation of a large amount of literature into one framework has the potential to be very useful to other authors.' Reviewer 2 notes the model incorporates 'additional agent rules (altogether now based on over 100 published studies), threshold parameters and interactions with fields of cytokines and growth factors.' The detailed agent behaviors are part of the comprehensive model framework that all reviewers acknowledge.",
+    "result_type": "MINOR"
+  }
+]

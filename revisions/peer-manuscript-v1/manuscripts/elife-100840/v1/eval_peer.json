@@ -1,0 +1,262 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C30",
+      "C31",
+      "C32",
+      "C46",
+      "C47"
+    ],
+    "result": "The study involved a multi-lab collaboration across 10 laboratories using standardized behavioral tasks and experimental apparatus. Experimenters repeatedly targeted Neuropixels probes to the same brain location (2.0 mm AP, -2.24 mm ML, 4.0 mm DV relative to bregma at 15° angle) spanning secondary visual areas, hippocampus, and thalamus in mice performing decision-making tasks, generating 121 experimental replicates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge this as 'an important contribution to the field' and describe it as a 'well-motivated large-scale collaboration' that 'allowed systematic assessment of lab-to-lab reproducibility.' The experimental design and standardization are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C126"
+    ],
+    "result": "The study developed and applied stringent quality control criteria called RIGOR (Recording Inclusion Guidelines for Optimizing Reproducibility), which included 12 exclusion criteria covering behavioral, histological, and electrophysiological metrics. After applying these criteria, 82 of 121 sessions were retained for analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the RIGOR framework as helpful but express concerns about benchmarking. One reviewer states: 'we do think that explicit discussion regarding this point is needed in the text, to remind the readers...the pros and cons of different approaches' and suggests adding discussion about 'a thorough comparison of automated metrics against a careful, large, manually-curated dataset.' Another reviewer notes the paper 'does not need to run any of these competing approaches to helpfully mention ideas' but should discuss 'advantages and disadvantages of these alternative approaches.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C134",
+      "C136",
+      "C137",
+      "C139"
+    ],
+    "result": "Probe targeting showed substantial variability with a mean displacement of 104 µm (targeting variability) and 356 µm (geometrical variability) from planned insertion sites. Angle differences of 7.5 degrees were observed, attributed to misalignment between the Allen CCF and stereotaxic coordinate systems. The resolution of probe targeting was approximately 360 µm.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings as a major source of variability. One reviewer notes that Figure 3-Figure Supplement 1 'is immensely informative for the field, as it implies that there can be substantial variability—sometimes up to 1 mm discrepancy between insertions.' However, one reviewer requests that the paper 'recommend software tools, procedures, or code to do trajectory planning that accounts for this' misalignment between coordinate systems.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C50",
+      "C51",
+      "C86",
+      "C87",
+      "C88",
+      "C89"
+    ],
+    "result": "After applying RIGOR QC measures, basic electrophysiological features (neuronal yield, firing rate, LFP power) were reproducible across laboratories. A two-way ANOVA showed no significant effect of dataset origin (p=0.31) but a significant effect of brain region (p<10⁻¹⁷). Lab identity could not be decoded from electrophysiological features, while brain region could be decoded with high accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly state the work provides 'convincing evidence that basic electrophysiology features...were fairly reproducible across labs with proper preprocessing.' The editor notes these results 'may be of significant interest to investigators carrying out such experiments in their own labs.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C90",
+      "C91",
+      "C92",
+      "C94",
+      "C95"
+    ],
+    "result": "Single-neuron functional properties showed mixed reproducibility. While temporal dynamics of session-averaged neural activity were similar across labs in some regions (VISa/am, CA1, DG), they were more variable in thalamic regions (LP, PO). The proportions of neurons modulated by single decision-making variables were reproducible for many tests and brain regions but sometimes failed to reproduce, with failures driven by outlier labs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these findings as part of the paper's contribution, noting it 'better reflects where reproducibility is affected when using common, simple, and more complex analyses.' The mixed results are accepted as demonstrating vulnerabilities in standard single-neuron tests.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C96",
+      "C97",
+      "C98",
+      "C100",
+      "C101",
+      "C102",
+      "C112",
+      "C113",
+      "C114"
+    ],
+    "result": "Analyses considering a neuron's full response profile were more robust than single-variable tests. Using PCA-based dimensionality reduction, brain region identity was significantly decodable (macro F1=0.35, p<0.0001) while lab identity was not (macro F1=0.14, p=0.325). When restricting to single regions, significant differences were observed for 6/40 lab-region pairs, with fewer differences after controlling for cell numbers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings as demonstrating that 'single-neuron functional properties...were fairly reproducible across labs with proper preprocessing' when using appropriate analytical approaches. The paper is noted to 'better reflect where reproducibility is affected when using...more complex analyses.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C43",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120"
+    ],
+    "result": "A multi-task neural network (MTNN) encoding model showed that within-lab random effects were comparable to between-lab random effects. Lab and session IDs had close to zero effect sizes when conditioning on behavioral and task covariates, indicating that within-lab and between-lab variability are small and comparable.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as part of the 'state-of-the-art analyses' performed on the dataset. The finding that lab identity contributes minimally to neural variance is accepted as supporting the overall reproducibility conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C121",
+      "C122",
+      "C123",
+      "C124"
+    ],
+    "result": "Population-level decoding analyses showed no statistically significant differences in mean decoding scores across labs for any region or variable (one-way ANOVA). Region identity could be accurately determined from decoding scores and unit counts, while lab identity was less decodable with F1 scores near chance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly state the work provides 'convincing evidence that...population-level decoding [was] fairly reproducible across labs with proper preprocessing.' This is accepted as a key finding supporting reproducibility.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C103",
+      "C104",
+      "C105",
+      "C107",
+      "C108",
+      "C109",
+      "C111"
+    ],
+    "result": "Spatial position within brain regions and spike waveform characteristics accounted for minimal variability in neural activity. In LP and PO, these features explained approximately 5% of firing rate variability; in VISa/am, CA1, and DG, they accounted for 2-4%. High-firing neurons showed some spatial clustering and different spike characteristics in some regions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings. They are accepted as part of the comprehensive analysis of sources of variability in the dataset.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C52"
+    ],
+    "result": "The neuron yield of the IBL dataset was comparable to external datasets (Steinmetz et al., 2019; Siegle et al., 2021) when using identical spike sorting and QC metrics. No evidence for systematic quality differences across datasets was found in qualitative assessment by blinded raters.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these validation analyses. The comparison to external datasets is accepted as supporting the quality and representativeness of the IBL data.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "The dentate gyrus (DG) is characterized by high LFP power spectral density, which was used to guide physiology-to-histology alignment of probe positions. This band of elevated LFP power was visible in all recordings at the same depth, with variability due to variable DG thickness and targeting variability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer explicitly notes that Figure 3-Figure Supplement 1 'highlight[s] how much probe depth is adjusted by using electrophysiological features such as LFP power' and states this 'should be a critical step in preprocessing pipelines, and the paper provides solid evidence for this.' The reviewer requests this be 'explicitly reference[d]...with discussions of its implication in the text.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C152",
+      "C153",
+      "C154"
+    ],
+    "result": "The study concludes that standardization of procedures and rigorous QC metrics (including RIGOR) can enhance reproducibility in electrophysiology experiments, and offers recommendations for (1) standardized protocols, (2) methods to account for targeting variability, and (3) rigorous quality metrics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers state the 'suggestions outlined in the paper for streamlining preprocessing pipelines and quality metrics will provide general guidance for the field.' However, they note limitations regarding benchmarking against manual curation and comparison with existing approaches.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C140",
+      "C141",
+      "C142",
+      "C143",
+      "C144",
+      "C145"
+    ],
+    "result": "The study used a centralized histology and registration pipeline to assign recording sites to anatomical locations, differing from previous approaches that relied on stereotaxic coordinates alone. The offset between CCF and stereotaxic coordinate systems has been resolved in a corrected atlas, and the reliance on stereotaxic coordinates without histological registration may explain conflicting results in previous literature.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers accept the histological approach as important, one reviewer requests that 'this paper could recommend software tools, procedures, or code to do trajectory planning that accounts for this' coordinate system misalignment. The speculation about previous literature conflicts is not directly evaluated by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C147",
+      "C148",
+      "C149",
+      "C150"
+    ],
+    "result": "The study shares the full dataset openly and developed significant improvements in data architecture, visualization, spike sorting, histology image analysis, and video analysis. The analyses uncovered major gaps in existing toolsets that required improvements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge 'the new RIGOR notebook is helpful, as are the new analyses' and note the work represents 'a host of state-of-the-art analyses.' The open-source contributions are implicitly accepted as valuable.",
+    "result_type": "MINOR"
+  }
+]

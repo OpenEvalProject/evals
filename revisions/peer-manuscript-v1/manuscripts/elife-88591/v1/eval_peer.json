@@ -1,0 +1,175 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C84",
+      "C85",
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "MotorNet is an open-source Python toolbox built on PyTorch that creates differentiable, biomechanically realistic effectors for training ANNs on motor tasks. The toolbox features a modular architecture with five object classes (Skeleton, Muscle, Effector, Environment, Policy), requires no dependencies outside Python, is compatible with gymnasium API, and can train models on typical motor control tasks (e.g., two-joint, six-muscle planar arm) within minutes on a desktop computer.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly affirm the toolbox's functionality and design. Reviewer 1 states the manuscript 'provides solid evidence that MotorNet is easy to use,' Reviewer 2 notes 'the paper provides a detailed explanation of how the toolbox is structured,' and Reviewer 3 confirms 'the architecture features a conveniently modular design.' The reviewers collectively validate the core technical specifications and usability claims without raising concerns about the software's basic functionality or architecture.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "MotorNet computes geometry-dependent moment arms that vary with effector configuration, as demonstrated through point-mass and two-joint arm models. The moment arm calculations show expected biomechanical properties: mono-articular muscles have null moment arms for joints they don't span, bi-articular muscles show non-zero moment arms for both joints with small interactions, and passive drift from muscle stretch increases toward the edges of joint space.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these biomechanical demonstrations. Reviewer 1 acknowledges the manuscript 'can reproduce past results in the field, both at the neural and behavioural levels,' implicitly accepting the biomechanical accuracy. Reviewer 2 states 'the examples give insight into the potential results users can achieve,' suggesting acceptance of the demonstrated biomechanical properties. No reviewer questions the moment arm calculations or passive force demonstrations shown in Figure 4.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63"
+    ],
+    "result": "ANNs trained with MotorNet learn generalizable control policies that integrate sensorimotor feedback, as demonstrated through reaching and postural control tasks with mechanical perturbations. Networks trained with perturbations show robust control including correction for out-of-distribution perturbations, time-delayed muscle responses, and tri-phasic activation patterns. Networks trained without perturbations can handle simple perturbations but are less capable of stabilization, demonstrating the importance of training procedure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states the manuscript 'provides solid evidence that MotorNet is easy to use and can reproduce past results in the field, both at the neural and behavioural levels.' Reviewer 2 notes 'the examples give insight into the potential results users can achieve,' accepting the demonstrated training capabilities. Reviewer 3 confirms 'MotorNet will prove a highly useful starting point for researchers interested in exploring the challenges of controlling movement with realistic muscle and joint dynamics.' No reviewer challenges the training results or the conclusions about sensorimotor integration.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "MotorNet successfully replicates the Lillicrap and Scott (2013) finding that effector geometry defines neural representation: RNNs controlling an arm26 effector show asymmetrical preferential movement direction (PMD) distributions matching primate motor cortex recordings, while RNNs controlling a point-mass effector show no such bias. The networks display heterogeneous activation patterns including timing preference, directional preference, and mixed encoding, consistent with empirical observations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly confirms the manuscript 'can reproduce past results in the field, both at the neural and behavioural levels,' directly validating this replication study. Reviewer 2 acknowledges 'the examples give insight into the potential results users can achieve,' accepting the demonstrated neural representations. No reviewer questions the replication results or the comparison between arm26 and point-mass models shown in Figure 6.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C106",
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "MotorNet has acknowledged limitations: it does not implement collision physics or complex biomechanical features like multiple joint types and wrap points that are available in other software (e.g., OpenSim). These limitations constrain what types of effectors can be realistically implemented.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes 'validation is limited to planar arm-like plants or point-masses, so future work exploring three-dimensional movements and other types of plants would strengthen the impact of the tool,' acknowledging current scope limitations. Reviewer 3 states 'other state-of-the-art simulation engines offer realistic models of muscles and multi-joint arms and afford more complex object manipulation and contact dynamics than MotorNet,' explicitly confirming these limitations. The reviewers accept these as current constraints rather than fundamental flaws.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C15",
+      "C16",
+      "C18"
+    ],
+    "result": "Current approaches to neural control of movement require integration of ANNs with separate biomechanical simulation software, creating impracticalities: users must rely on two platforms with no built-in communication, and non-differentiable effectors constrain researchers to reinforcement learning despite faster training methods existing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 directly validates this motivation, stating 'MotorNet aims to provide a unified interface where the trained RNN controller exists within the same TensorFlow environment as the end effectors being controlled' and that 'MotorNet's approach allows for direct optimization of the controller network via gradient descent rather than reinforcement learning, which is a compromise currently required when other simulation engines' are used. This confirms the reviewers accept the problem statement that motivated MotorNet's development.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "MotorNet's open-source nature enables sharing of individual contributions, avoiding redundant implementation work, allowing peer-checking to prevent error dissemination, and enabling community-driven incremental improvements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly notes 'the main outcome of the work, a toolbox, is supplemented by a GitHub repository and a documentation webpage. Both the repository and the webpage are well-organized and user-friendly,' confirming the open-source infrastructure is functional. Reviewer 1 states the work 'will be of interest to the motor control community as well as neuroAI researchers,' implicitly accepting the potential for community engagement. No reviewer challenges the open-source benefits claimed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104"
+    ],
+    "result": "MotorNet's design leverages PyTorch for policies and gymnasium API compatibility, ensuring that ML innovations quickly become available to MotorNet users and that reinforcement learning implementations can be used relatively effortlessly.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'the toolbox's latest version, developed in PyTorch, is expected to offer greater benefits to the community' and 'the new API, being compatible with Gymnasium, broadens the toolbox's application scope, enabling the use of Reinforcement Learning for training the ANNs.' Reviewer 3 notes 'the software has been rewritten atop PyTorch which is increasingly popular in ML and computational neuroscience research.' These statements directly validate the strategic design choices and their benefits.",
+    "result_type": "MINOR"
+  }
+]

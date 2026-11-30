@@ -1,0 +1,176 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C80",
+      "C85",
+      "C86",
+      "C94",
+      "C95",
+      "C118"
+    ],
+    "result": "The authors developed a reinforcement learning approach using tabular Q-learning with interpretable olfactory features (moving averages of odor intensity and sparsity) derived from realistic turbulent odor simulations. This approach uses no spatial information other than the ability to orient relative to mean flow, and agents successfully learn to navigate to odor sources by responding solely to their olfactory state.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this as an 'important study' and 'novel approach' that presents 'compelling' evidence. One reviewer states the approach is 'clear and convincing,' and another notes 'the use of numerical simulations to generate realistic turbulent fluid dynamics sets this paper apart.' The interpretable olfactory states based on temporal features are identified as a 'key innovation.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C141",
+      "C235",
+      "C236",
+      "C237",
+      "C238"
+    ],
+    "result": "There exists an optimal memory length that minimizes encounters with the 'void state' (when no odor is detected). This optimal memory scales with the blank time dictated by turbulence and emerges from a trade-off: short blanks typical of turbulent plumes are ignored by responding to detections further in the past, while long blanks promptly trigger recovery strategy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly highlight this finding, stating 'the authors find that there is an optimal memory length over which an agent should ignore blanks in the odor to discriminate whether the agent is still inside the plume or outside of it.' One reviewer notes this 'lends confidence to the conclusions about the existence of an optimal memory duration' and that it 'complements recent studies using recurrent neural networks and finite state controllers.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C145",
+      "C149",
+      "C150",
+      "C151",
+      "C239",
+      "C240"
+    ],
+    "result": "The authors developed an adaptive memory strategy that sets memory equal to the most recent blank experienced along the agent's path. This adaptive memory nears optimal performance despite turbulence-induced fluctuations and enables successful testing in distinct environments without requiring prior information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the adaptive memory as part of the 'key innovation' involving 'a small set of interpretable olfactory states based on moving averages of odor intensity and sparsity, coupled with an adaptive temporal memory.' The generalization capability is noted as demonstrating 'the versatility of the approach.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52",
+      "C160",
+      "C161",
+      "C168",
+      "C214",
+      "C215",
+      "C220"
+    ],
+    "result": "Agents learn to surge upwind in most non-void states and recover by casting crosswind in the absence of detections. When the recovery strategy is learned rather than fixed, it resembles cross-wind casting observed in flying insects and outperforms heuristic recovery strategies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note 'the learned strategies show parallels to observed animal behaviors, such as upwind surging and crosswind casting.' One reviewer explicitly states the authors 'explore several recovery strategies upon losing the plume, including backtracking, circling, and learned strategies, finding that a learned strategy is optimal.' The biological relevance is affirmed through comparison to insect behavior.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C177",
+      "C178"
+    ],
+    "result": "Optimal agents with learned recovery limit encounters with the void state to 26% of agents, confined to a narrow band near the edge of the plume. This suggests that the temporal odor features effectively predict when the agent is exiting the plume, pointing to an intimate connection between temporal predictions and spatial navigation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique this finding and it is presented as part of the comprehensive analysis. One reviewer notes 'the paper provides a thorough analysis of different recovery strategies when an agent loses the odor trail, offering insights into the trade-offs between various approaches,' which implicitly includes this spatial-temporal connection.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C192",
+      "C193",
+      "C194",
+      "C199"
+    ],
+    "result": "The optimal strategy is robust to substantial changes in odor plumes across six distinct environments. Agents trained in one environment can navigate distinct turbulent plumes, with 91% success in the most intermittent environment, suggesting minor parameter tuning may be sufficient for adaptation to different environments.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this through statements that 'the approach generalizes well to different environments' and the authors provide 'a comprehensive performance analysis of their algorithm across a range of environments and recovery strategies, demonstrating the versatility of the approach.' The generalization is treated as a strength of the work.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C167",
+      "C169",
+      "C170"
+    ],
+    "result": "For all recovery strategies, non-void states are mostly encountered within the plume and largely elicit upwind motion, suggesting considerable redundancy that may be leveraged to reduce the number of olfactory states. However, reducing non-empty olfactory states drastically to just 1 shows degraded performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note this as part of the thorough analysis and raise it as a future direction. One reviewer asks 'Does the optimal number of odor and void states depend on the spatial structure of the turbulence?' and suggests 'it would be interesting to identify optimal internal representations of odor for navigation and to compare these to those found in real olfactory systems.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C61",
+      "C204",
+      "C205",
+      "C206"
+    ],
+    "result": "The algorithm assumes agents can orient motion relative to the mean wind direction, which is assumed known. In reality, animals rely on local measures of flow speed using sensory organs, and further work is needed to bridge this gap.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers explicitly raise concerns about spatial encoding requirements. One reviewer notes 'the gridworld navigation algorithm has an implicit allocentric representation, since movement can be in one of four allocentric directions (up, down, left, right), and wind direction is defined in these coordinates.' They suggest 'future studies might ask if an agent can learn the strategy without a known wind direction' and recommend distinguishing algorithms by their spatial requirements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C207",
+      "C208",
+      "C209",
+      "C210"
+    ],
+    "result": "In the stimulus-response algorithm, agents need to start from within the plume. Far from the source, Q-learning agents are mostly in the void state and can only recover if they have previously detected odor or are right outside the plume. In contrast, map-based approaches can navigate from larger distances.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique this limitation, but it is acknowledged as a trade-off of the approach. The contrast with map-based methods is presented as part of the comprehensive discussion of different algorithmic approaches, which reviewers find 'clear and convincing.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C58",
+      "C62",
+      "C63"
+    ],
+    "result": "The problem is formulated as a discrete Markov Decision Process by discretizing space into tiles (gridworld). The goal is to find sequences of actions that lead to the source as fast as possible.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers raise concerns about the discrete action space, noting 'using tabular Q-learning is both a strength and a limitation. It's simple and interpretable, making it easier to analyze the learned strategies, but the discrete action space seems somewhat unnatural. In real-world biological systems, actions (like movement) are continuous rather than discrete.' The ground-frame actions are also noted as potentially not mapping naturally to animal navigation.",
+    "result_type": "MINOR"
+  }
+]

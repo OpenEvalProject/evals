@@ -1,0 +1,105 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C19",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C45",
+      "C46",
+      "C47",
+      "C49",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "The dual-branch neural network recommender system delivers considerably higher performance compared to previous approaches, with Morgan fingerprints and medium-sized spectrum embedders performing best. Species-specific recommenders outperform general recommenders, and both outperform traditional species-drug-specific classifiers on patient-averaged metrics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer states 'the evidence supporting the claims of the authors is convincing,' and the second reviewer notes 'consistent performance of their strategy' and that 'Models trained using different spectrum embedder-antibiotic embedder combinations had remarkably good performance for all tested metrics.' The reviewers explicitly acknowledge the performance achievements without questioning the experimental results or comparisons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C20",
+      "C26",
+      "C27",
+      "C48",
+      "C63",
+      "C64"
+    ],
+    "result": "The dual-branch models can be efficiently fine-tuned to data from other clinical laboratories with limited samples. Pre-trained models from one hospital (DRIAMS-A) outperform models trained from scratch when fine-tuned on small datasets from other hospitals, requiring very few spectra to achieve comparable performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer explicitly highlights this as a strength, stating 'Authors showed that data collected in one location can be leveraged to improve the performance of models generated using a smaller number of samples collected at a different location. This result may encourage researchers to optimize data integration.' No concerns were raised about the transfer learning experiments or their interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C37"
+    ],
+    "result": "UMAP visualization of learned embeddings shows that the model groups spectra primarily by species without explicit instruction, captures hierarchical taxonomic relationships, and clusters samples by resistance status within species. Multidrug-resistant variants form distinct subclusters for certain species.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not explicitly challenge these embedding visualizations, the second reviewer identifies a critical weakness: 'Authors do not offer information about the model features associated with resistance... authors should at least identify mass spectra peaks highly associated with resistance profiles.' This indicates that the embedding analysis, while presented, does not provide the mechanistic insights reviewers consider essential for AMR applications.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "The model lacks interpretable features linking mass spectra peaks to resistance mechanisms. While embeddings show clustering patterns, the study does not identify specific mass spectra peaks associated with resistance profiles or assess their consistency across species.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "The second reviewer explicitly states this as a weakness: 'Authors do not offer information about the model features associated with resistance. While reviewers understand that it is difficult to map mass spectra to specific pathways or metabolites, mechanistic insights are much more important in the context of AMR than in the context of bacterial identification... authors should at least identify mass spectra peaks highly associated with resistance profiles.' The reviewer cites prior work (Hrabak et al. 2013, Torres-Sangiao et al. 2022) as examples of what should be included.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C50",
+      "C72",
+      "C73"
+    ],
+    "result": "This work demonstrates the potential of AMR recommenders to greatly extend the value of MALDI-TOF MS for clinical diagnostics, serving as the first proof of concept for large-scale MALDI-TOF-based antimicrobial drug recommenders with appropriate per-patient evaluation metrics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer characterizes this as 'a valuable study' that 'will be of interest to computational biologists, microbiologists, and clinicians,' and states 'the evidence supporting the claims of the authors is convincing.' The second reviewer notes the approach 'could potentially facilitate the adoption of MALDI-TOF based antibiotic susceptibility profiling into clinical practices.' Both reviewers affirm the study's contribution and potential impact.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "Patient-averaged metrics are more representative of AMR models' utility in clinical diagnostics than species-drug-specific metrics. Performance above the 'simulated expert' baseline indicates real-world information gain for clinical laboratories.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the authors' methodological choice of evaluation metrics or the interpretation of performance relative to baselines. The second reviewer implicitly accepts this framework by discussing model performance in terms of the metrics presented without questioning their appropriateness or the baseline comparisons.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C82"
+    ],
+    "result": "The authors optimized the Whitfeld reaction for charge tRNA-Seq by testing periodate oxidation at low temperature (complete in 5 min on ice, 10 min chosen as optimal), lysine-induced cleavage at pH 8 instead of pH 9.5 (improving RNA integrity), and using ethylene glycol as quencher to enable a one-pot reaction. The optimized protocol was validated using spike-in controls and deacylated controls, showing near-complete conversion, complete deacylation, and intact CCA-ends. Baseline charge measurements in H1299 cells showed excellent repeatability and high charge for most codons.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the quality of the optimization work. The editor states 'improved methods for discrimination of aminoacyl-tRNAs from non-acylated tRNAs' and one reviewer notes 'the authors carefully test different conditions to optimize their protocol using a set of well-designed controls.' Another reviewer confirms 'The revised manuscript...has addressed my concerns...This is exactly what I meant.' No concerns are raised about the Whitfeld reaction optimization or validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C78"
+    ],
+    "result": "The authors found that blunt-end ligation produced highly variable charge measurements between replicates with unacceptable barcode bias. They hypothesized this was due to ligation bias and attempted to improve efficiency but never achieved more than ~50% ligation. In contrast, splint-assisted ligation achieved near-complete ligation between all nine barcoded adapters and both CCA- and CC-ending tRNAs, with full specificity dependent on tRNA-splint complementarity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor highlights 'more efficient splint-assisted ligation to modify the tRNAs' ends' as a key improvement. One reviewer states the protocol includes 'using a splint-assisted ligation to modify the tRNAs' ends for the following RT-PCR reaction' as one of the improvements. No reviewer challenges the ligation efficiency data or the superiority of splint-assisted over blunt-end ligation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "The authors implemented Smith-Waterman alignment (guaranteed best alignment) combined with reference masking to improve read mapping. Through grid search optimization, they masked 533 positions in the reference, reducing reads with multiple codon alignments from 11.71% to 5.09% with no trade-off in mapping percentage. The effect on charge measurements was low as expected.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes 'the use of an error-tolerating mapping algorithm to map the tRNA sequencing reads' as a key contribution. One reviewer describes 'using an error-tolerating mapping algorithm to map the tRNA sequencing reads that contain mismatches at modified nucleotides' as an improvement. No concerns are raised about the alignment methodology or masking approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "Barcode replicate testing showed high precision for charge measurements with a standard deviation of 1.7 percentage points at the codon level. Adapter l4Sp consistently overestimated charge by ~3 percentage points. RPM measurements showed a standard deviation of 5.1 percentage points, which the authors consider precise.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer explicitly states 'I agree with the authors that precision/reproducibility is essential when developing a new protocol.' The editor describes the results as 'solid, with well-designed tests to optimize the protocol under different conditions.' No reviewer challenges the precision measurements or the identification of barcode bias.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "Charge titration experiments mixing intact and deacylated RNA showed excellent proportionality between predicted and measured charge across the full range, indicating high accuracy. The experiment confirmed barcode bias was limited to adapter l4Sp. A 50% charge spike-in control showed mean charge of 50.36% with standard deviation of 1.11 percentage points.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer notes 'The conclusions of the manuscript appear to be well supported by the data presented.' Another states the work is 'a strong methodological improvement of the tRNA quantification protocols!' The accuracy validation through charge titration is not questioned by any reviewer.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Using the optimized method, the authors measured aminoacylation half-lives of native tRNAs, confirming that half-lives are determined mostly by amino acid identity and span a 37-fold range. Their estimates are highly correlated with Peacock et al. 2014 but approximately fourfold higher. They observed that the discriminator base influences half-life, with purine bases promoting longer half-lives than uracil.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states 'The results and conclusions are solid, with well-designed tests to optimize the protocol under different conditions.' One reviewer confirms 'The conclusions of the manuscript appear to be well supported by the data presented.' No concerns are raised about the aminoacylation half-life measurements or their interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C3",
+      "C40",
+      "C41"
+    ],
+    "result": "The method supports measurements of relative tRNA expression levels (RPM). Expression level measurements are highly sensitive to the choice of RT polymerase, but charge measurements are not sensitive to polymerase choice.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer states 'The reported protocol can not only be used for quantification of tRNA aminoacylation but it can also be used for tRNA quantification and analysis of tRNA modifications. It will increase the impact of this study if the authors benchmark the outcomes of their protocol with other tRNA sequencing protocols.' This suggests the expression measurement capability is acknowledged but not fully validated against other methods.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C4",
+      "C60",
+      "C61",
+      "C62",
+      "C63"
+    ],
+    "result": "The method can infer tRNA modifications through RT misincorporations. The authors demonstrated that periodate oxidation of mcm5s2U modification causes large changes in misincorporation signatures, with the signature depending on the polymerase used. Maxima RT shows better readthrough and increased mutation/gap frequency on mcm5s2U compared to TGIRT.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer notes the protocol 'can also be used for...analysis of tRNA modifications' and suggests benchmarking would increase impact, but does not challenge the modification detection capability itself. The editor describes the results as solid with well-designed tests.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C46",
+      "C47"
+    ],
+    "result": "Charge measurements for H1299 cells at baseline are generally a few percentage points higher than those by Evans et al. 2017 for 293T cells. Low baseline charge was observed for tRNASer codons and a tRNAGlu codon, validating a similar observation by Evans et al. 2017.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer states 'The main point that remains unsatisfactory is a better benchmarking of such aminoacylation measurements against the state of the art...it is not possible to estimate how much the results of this new protocol differ from alternative methods.' Another reviewer notes 'The lack of benchmarking relative to other methods remains as a key criticism' and requests 'experiments with samples similar to those (like HEK cells or yeast cells) used in the mim-tRNAseq study and not with H1299 cells.'",
+    "result_type": "MINOR"
+  }
+]

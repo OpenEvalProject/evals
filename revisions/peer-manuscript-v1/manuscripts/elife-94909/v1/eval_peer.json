@@ -1,0 +1,241 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C42",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C94"
+    ],
+    "result": "Pubget is a command-line tool written in Python that downloads full-text articles from PubMed Central Open Access, extracts metadata and content including brain coordinates, and outputs data in CSV and other standard formats. The tool uses E-utilities API, respects rate limits, handles errors robustly, and supports plugins for extensibility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge the tool's functionality and value. Reviewer 1 states 'solid evidence presented for these tools suggests they could streamline the analysis and annotation of scientific literature.' Reviewer 2 notes 'The tools developed here are really valuable for the future of large-scale analyses of the biomedical literature.' No concerns were raised about the technical implementation or capabilities described.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78"
+    ],
+    "result": "Labelbuddy is a desktop annotation application that runs on Linux, Windows, and MacOS without setup, stores annotations in SQLite format, exports to JSON, and can handle large datasets. It integrates with pubget for seamless annotation workflows.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the tool's value without questioning its technical capabilities. Reviewer 1 describes 'solid evidence presented for these tools' including labelbuddy. Reviewer 2 states the tools are 'really valuable' and notes 'All the tools and repositories are public and can be accessed or installed without difficulty.' The technical claims about the tool are not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "Using pubget with a neuroimaging query yielded over 10,000 articles with stereotactic coordinates. Comparison of meta-analysis methods shows pubget-NeuroSynth has higher statistical power for rare terms than original NeuroSynth, while original NeuroQuery (trained on 13,000 full-text articles) performs better than pubget-NeuroQuery. Different methods are optimal for different use cases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these comparative results without challenge. Reviewer 1 notes the study 'showcasing a methodological framework' with 'solid evidence.' Reviewer 2 states 'The presentation of the use of the tools through several examples corresponding to different scientific questions really helps the readers to foresee the potential application.' The meta-analysis comparison results are treated as valid demonstrations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "For participant demographics extraction from 4,230 fMRI articles, a heuristic approach and GPT-3.5 were compared. GPT-3.5 found exact sample sizes in 50% of papers vs 36% for the heuristic, with similar error rates when making guesses (median 0% vs 0.9% error). GPT-3.5 had better recall (100% vs 54%). Validation used 291 manually annotated papers, with 10% mean absolute percentage error for the heuristic method.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 explicitly questions validation: 'the results from the litmining ecosystem were not validated and the efficiency of using litmining was not quantified. To validate the results, it would be better to directly compare the results of litmining with recognized ground truth in each of the examples.' While the authors report validation metrics, the reviewer indicates these are insufficient, suggesting the validation approach and accuracy claims need strengthening.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C112"
+    ],
+    "result": "Analysis of participant age distributions shows a large peak around university student age for healthy participants, while patients tend to be older with a long tail likely due to aging/neurodegenerative disease studies. The median sample size from new data appears slightly smaller in 2015 than NeuroSynth abstracts, possibly due to extraction errors or reporting bias.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these demographic findings. Reviewer 2 states 'The data were collected and analyzed using solid and validated methodology' and the results are 'compelling that the ecosystem is relatively mature.' The demographic patterns and their interpretations are accepted as valid observations from the extracted data.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120"
+    ],
+    "result": "For dynamic functional connectivity methods, 385 papers were downloaded and 70 annotated. Analysis shows Clustering was both highly cited and applied, Time-Frequency was highly cited but not highly applied, Sliding Window was highly applied but less cited, while Co-Activation Patterns and Window-less were not highly applied despite some citations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this use case demonstration without questioning the findings. Reviewer 2 notes 'The presentation of the use of the tools through several examples corresponding to different scientific questions really helps the readers to foresee the potential application of these tools.' The dFC analysis is treated as a valid illustration of the ecosystem's capabilities.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "Pubget is limited to PMC Open Access subset, which excludes a large portion of biomedical literature. However, all articles have Creative Commons licenses suitable for text mining, and there is a trend toward more open-access papers that may improve coverage in the future.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge this limitation. Reviewer 2 states 'the outcomes of the tools are constrained by inherent limitations in the scientific literature, in particular, here the fact that only a small portion of the publications have full text openly available.' Reviewer 4 notes 'More developments are needed for different resources of literature.' The limitation is recognized and accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C47",
+      "C48",
+      "C49",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "The litmining ecosystem is designed for high scalability, reproducibility, and medium accessibility. Tools are local applications storing output in standard formats (CSV, JSON, SQLite), contrasting with existing approaches that have various limitations in these dimensions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 notes 'The tools are command-based and store outcomes locally. So users who prefer to work only with GUI and web-based apps may have some difficulties,' questioning the accessibility claim. Reviewer 3 states 'the efficiency of using litmining was not quantified' and requests 'quantitative indices for comparing the litmining and the other two approaches (in terms of time and/or other costs).' The design goals are stated but not fully validated.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81",
+      "C39",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "The labelbuddy-annotations repository contains annotations from multiple projects totaling 930 documents, 102 labels, 14 annotators, and 6,180 annotations. It includes a Jupyter book for documentation and a Python package for analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the repository as a valuable resource. Reviewer 2 states 'All the tools and repositories are public and can be accessed or installed without difficulty. The results reported in the manuscript are also compelling that the ecosystem is relatively mature.' The annotation repository data are not questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C110",
+      "C111"
+    ],
+    "result": "The litmining tools are being used by Neurosynth-compose, a large funded project providing an online platform for PRISMA-compliant neuroimaging meta-analyses. Pubget is used for data collection while both tools support prototyping and validation of new features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these adoption claims. Reviewer 2 notes the ecosystem is 'of great value to the community' and 'relatively mature,' consistent with real-world usage. The integration with Neurosynth-compose demonstrates practical application and is accepted without question.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C64",
+      "C65"
+    ],
+    "result": "Background context on literature growth, existing tools (NeuroSynth, NeuroQuery, NiMARE), and the need for literature mining due to reproducibility concerns and the volume of publications. Individual neuroimaging studies lack power, making meta-analysis important.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background claims are standard contextual statements supported by citations. Reviewers do not question this framing. Reviewer 1 acknowledges the study addresses 'an important ecosystem designed to support literature mining in biomedical research,' accepting the motivating context.",
+    "result_type": "MINOR"
+  }
+]

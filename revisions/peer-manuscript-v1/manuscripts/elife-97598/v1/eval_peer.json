@@ -1,0 +1,217 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C22",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "The study used two complementary recording methods: volumetric two-photon calcium imaging (sTeFo-2P) recording ~700 cells simultaneously at low temporal resolution (4 Hz), and high-density neuropixels recordings capturing ~20 cells at high temporal resolution. The imaging method has inherent limitations including low temporal resolution, spatial resolution insufficient to unequivocally identify cell bodies, and indirect measurement of neural activity via calcium signals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged the methodological achievements and noted that 'the corroborative electrophysiology data largely alleviates these concerns' about imaging limitations. One reviewer stated the study presents 'State-of-the-art data collection' and another noted 'the authors successfully overcame these challenges and present an impressive volumetric calcium imaging dataset.' The complementary validation with electrophysiology was viewed as a strength that ameliorates concerns about calcium imaging alone.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C41",
+      "C53",
+      "C61",
+      "C62",
+      "C63",
+      "C68",
+      "C69",
+      "C76",
+      "C77",
+      "C115"
+    ],
+    "result": "DCIC single-unit responses showed high trial-to-trial variability (neuronal noise) with relatively low signal-to-noise ratios (nS/N < 1 for most units), though significantly larger than ongoing activity. This noisy response pattern was observed independently of recording methodology or stimulus type.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly confirmed this finding. One reviewer stated 'The authors' data clearly shows this' regarding high trial-to-trial variability. Another noted 'sound-evoked responses are exquisitely noisy, with only a small portion of neurons (units) exhibiting spatial sensitivity.' The consistency across both imaging and electrophysiology methods strengthened this conclusion.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C78"
+    ],
+    "result": "Approximately 32-40% of DCIC units showed significant response dependency to stimulus azimuth using chi-squared tests, though only 8% showed significant median response tuning using Kruskal-Wallis tests (not significantly different from false positive rate).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer raised concerns about the statistical approach, noting 'the use of a chi-squared test is questionable because it is meant to be used between two categorical variables, and neural response had to be binned before applying the test.' The reviewer also noted that 'low numbers of azimuth-sensitive units resulting from the statistical analysis may be due to the combination of high neural noise and a relatively low number of trials, which would reduce the statistical power of the test,' highlighting a weakness in experimental design.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C70",
+      "C71",
+      "C86"
+    ],
+    "result": "Decoding from complete population responses failed to perform better than chance, attributed to overfitting. However, decoding based on principal components or top-ranked units (7 units for imaging, 4 for electrophysiology) produced prediction errors significantly better than chance and matching mouse discrimination thresholds (31°).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers expressed significant concerns about decoder performance. One noted 'What is troubling is the performance of the decoder when using only a handful of \"top-ranked\" neurons... Decoder performance seems to increase when going from one to two neurons, then decreases when going from two to three neurons.' The reviewer concluded 'it seems likely that decoder performance is underestimating the ability of the DCIC population to encode sound source azimuth' due to too few trials. Another reviewer noted 'the decoder performed better than chance when certain principal components or top ranked units contributed but did not saturate with the addition of components or top ranked units.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C6",
+      "C24",
+      "C72",
+      "C102",
+      "C126"
+    ],
+    "result": "Single-trial population responses from DCIC effectively encode sound location with errors matching the discrimination ability of mice (31° minimum audible angle), despite high neuronal noise.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer raised a critical concern about the comparison to behavioral performance: 'this comparison is inappropriate because the decoder and the mice were performing different perceptual tasks. The decoder is classifying sound sources to 1 of 13 locations from left to right, whereas the mice were discriminating between left or right sources centered around zero degrees. The errors in these two tasks represent different things.' This fundamentally challenges the claim that decoding errors 'match' discrimination ability. Another reviewer noted the work 'largely accomplish this goal' but cautioned 'it remains difficult to interpret if/how this azimuthal information is used in localization behaviors of engaged mice.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C8",
+      "C27",
+      "C104"
+    ],
+    "result": "DCIC encodes sound location in a similar format to what has been proposed for CNIC, following a comparable population coding mechanism.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "One reviewer directly challenged this claim: 'It is unclear what exactly the authors mean by this statement in the Abstract. There are major differences in the encoding of azimuth between the two neighboring brain areas: a large majority of neurons in the CNIC are sensitive to azimuth (and strongly so), whereas the present study shows a minority of azimuth-sensitive neurons in the DCIC. Furthermore, CNIC neurons fire reliably to sound stimuli (low neural noise), whereas the present study shows that DCIC neurons fire more erratically (high neural noise).' This directly contradicts the claim of similarity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C116"
+    ],
+    "result": "Pairs of DCIC top-ranked units display positive noise correlations with likelihood higher than chance, though no clear clusters of highly correlated units were observed. The shift toward positive correlations was smaller for ipsilateral and central azimuths in neuropixels data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed this finding. One stated 'The authors' data and analyses seem appropriate and sufficient to justify this claim' regarding noise correlation evidence. Another noted the authors 'found that positive noise correlations between units with similar azimuthal preferences facilitate this decoding - which is unusual given that this is typically thought to limit information.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C7",
+      "C25",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "Detected noise correlations contributed to reducing the error of the DCIC population code for sound azimuth. Decorrelated datasets showed significantly higher decoding errors, and in imaging datasets were not significantly different from chance level.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer provided strong support: 'The authors show convincing analysis that performance of their decoder increased when simultaneously measured responses were tested (which include noise correlation) than when scrambled-trial responses were tested (eliminating noise correlation). This makes it seem likely that noise correlation in the responses improved decoder performance.' The reviewer also noted the logic of using a naive Bayesian classifier (which assumes independence) was appropriate for testing this hypothesis, though suggested 'The logic of using this decoder could be more clearly spelled out to the reader.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C123"
+    ],
+    "result": "Top-ranked units (~32% of imaged populations) are scattered across the imaged DCIC volume with no specificity in their location across anatomical axes, following the same distributions as complete imaged populations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise concerns about this spatial distribution finding. One reviewer noted 'Units with the most azimuthal tuning were distributed throughout the DCIC' as part of the study's findings without criticism.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C111"
+    ],
+    "result": "Overall average DCIC population activity showed significant correlation to facial movements (specifically snout region), though correlation between individual units and face movements was generally low. This suggests non-auditory processes likely influence recorded responses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer noted 'Some of this variably was explained by ongoing head movements' and raised the concern that 'snout and ear movements correlate with the population response in the DCIC (the ear movements are particularly peculiar given they seem to predict sound presentation).' Another reviewer commented that 'sound azimuth appears to be a small aspect of the DCIC response' and suggested 'Other movements may be of particular interest to control for (e.g. eye movements are known to interact with IC responses in the primate).'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "Signal-to-noise distributions for DCIC units in response to pure tone stimuli were similar to those for broadband azimuth stimuli. Not all azimuth-dependent units are frequency-sensitive and vice versa (19±6% showed both), with most dual-sensitive units having best frequencies >10 kHz where main mouse sound location cues are carried.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise specific concerns about these frequency tuning findings. The characterization of dual sensitivity and frequency preferences was presented as supporting data without criticism.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C114"
+    ],
+    "result": "The small number of top-ranked units necessary for effective decoding suggests redundant distribution of azimuth information. The relationship between decoding error and psychophysical performance remains to be determined, and DCIC may not represent a primary sensory representation given its involvement in higher-order functions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged these as appropriate interpretations and limitations. One noted 'it remains difficult to interpret if/how this azimuthal information is used in localization behaviors of engaged mice' and that 'engagement in a sound localization task may push azimuthal signals to the forefront of DCIC response, but azimuthal information could also easily be overtaken by other signals.' The speculative nature of these claims was appropriately qualified by the authors.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C17",
+      "C78"
+    ],
+    "result": "CRF_ID 2.0 extends the original CRF_ID method to multi-cell imaging by incorporating multi-cell-specific modifications, including an improved axes prediction method that accurately predicts coordinate axes regardless of the number of cells expressed.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the success of the method. Reviewer 1 states the method 'succeeds to identify cells with high precision.' Reviewer 2 notes the method 'successfully identifies individual neurons with a fairly high accuracy.' Reviewer 3 explicitly states 'The authors succeed in generalizing the pre-alignment procedure for their cell identification method to allow it to work effectively on data with only small subsets of cells labeled.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C28",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "The new two-step axes correction method (incorporating autofluorescence signals and searching for bilateral symmetry) significantly improves axes prediction accuracy compared to PCA alone, with >90% of corrected axes within 10° of ground truth and resulting in significantly improved neuron ID accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'They convincingly show that their extension accurately identifies head angle, based on finding auto florescent tissue and looking for a symmetric l/r axis.' The reviewers do not question the axes correction results or methodology, implicitly accepting the demonstrated improvements shown in Figure 2.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C40",
+      "C42",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "Atlas performance in neuron identification depends critically on strain specificity and imaging conditions, with the data-driven glr-1 atlas outperforming both OpenWorm and NeuroPAL atlases. Performance saturates at 5-10 datasets, and strain/imaging match is more important than dataset number alone.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises significant concerns about the interpretation, noting 'Some insights seem less clear as available data do not allow for experiments that cleanly decouple: (1) the number of examples in the atlas; (2) the completeness of the atlas; and (3) the match in strain and imaging modality.' The reviewer points out that 'given the inexact nature of assigning ground truth identities I think it is difficult from results to tease out if this is due to strain, imaging conditions or systematically different identifications of cells from different sources.' While the data are not disputed, the causal interpretation is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "CRF_ID 2.0 achieves ~85% accuracy in best single prediction mode and up to 96% in top-3 predictions, which is comparable to human annotator performance. Neurons difficult for the algorithm are also difficult for human annotators, showing good correlation between automated and manual accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'the method succeeds to identify cells with high precision' and Reviewer 2 notes the method 'successfully identifies individual neurons with a fairly high accuracy.' No reviewer challenges the accuracy benchmarking against human annotators or questions the reported performance metrics. The comparison to human performance is implicitly accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77"
+    ],
+    "result": "Gene expression analysis using CRF_ID 2.0 reveals that extrachromosomal and integrated transgene expressions show similar relative trends with linear correlation, though both show high inter-individual variability and poor correlation with CeNGEN mRNA profiling data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "None of the reviewers comment on or challenge the gene expression analysis results. Reviewer 2 acknowledges the method 'can become instrumental for a variety of research directions such as in-vivo single-cell gene expression analysis,' implicitly accepting the demonstration. The lack of critique suggests acceptance of these findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "Ground truth was established by consensus of three annotators with at least 80% inter-annotator agreement, and accuracy evaluations used leave-one-out cross-validation with the test sample excluded from training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 acknowledges 'given the inexact nature of assigning ground truth identities' but does not challenge the consensus approach itself. The methodological approach to establishing ground truth and validation is not questioned by any reviewer, suggesting acceptance of this framework.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84"
+    ],
+    "result": "CRF_ID 2.0 maintains the modular, interpretable architecture of the original method, allowing flexible feature selection and rapid atlas building (seconds vs. hours for deep learning), with potential applicability beyond C. elegans.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 describes the method as 'valuable' and states it 'will be of interest to the C. elegans research community.' Reviewer 2 notes the method uses 'advanced statistical approaches and several heuristics tailored for C. elegans anatomy.' Reviewer 3 states 'the ideas might be useful elsewhere,' supporting the broader applicability claim. The architectural advantages are not challenged.",
+    "result_type": "MINOR"
+  }
+]

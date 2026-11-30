@@ -1,0 +1,168 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C63",
+      "C64",
+      "C65",
+      "C67"
+    ],
+    "result": "The authors constructed a circuit model by inserting two virtual nodes (VNs) between each pair of cells connected by gap junctions, setting all edges to identical length, excluding spontaneous signal attenuation, and ensuring conservation of transmission and reflection coefficients. This resulted in a 3335×3335 tight-binding Anderson Hamiltonian matrix.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Multiple reviewers fundamentally challenged the methodological approach. One reviewer stated the authors 'give little to no motivation' for adding virtual nodes and noted 'these nodes are not present in the C elegans connectome,' requesting explanation of their consequences on transmission properties. Another reviewer explicitly questioned 'Equally spaced two virtual nodes were added between cells connected by a gap junction. Why?' and noted in revised comments that 'the authors have not tested' the alternative resistor-based approach they recommended. The editor summarized 'substantial methodological issues are present, including altering the original network structure of the connectome without a clear justification.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C58",
+      "C20"
+    ],
+    "result": "The authors used a tight-binding Anderson Hamiltonian approach from condensed matter physics to model wave signal transmission on the electrical synapse network, hypothesizing that larger gap junction weights correspond to stronger connections and better wave signal transmission.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewers fundamentally questioned the choice of theoretical framework. One reviewer asked 'Instead of representing electrical coupling via resistors that connect neurons, the authors use a quantum formalism and introduce the tight-binding Anderson Hamiltonian. Why?' and noted in revised comments 'I recommended that the authors should represent electrical coupling via resistors that connect neurons instead of via the quantum formalism. The authors have not tested this direction.' Another reviewer stated 'it is unclear to me if this approximation is justified in the current system.' The editor concluded the 'approach is flawed' with 'little motivation for the choice of numerical parameters values that were used.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C3",
+      "C25"
+    ],
+    "result": "The model predicts a threshold wavenumber (signal mobility edge at E=±5.650) beyond which transmission of all cell-pairs disappears, with all cells becoming isolated without exchanging wave signals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer noted 'the presence of two \"mobility edges\" in the transmission coefficient calculated in this work is unmistakably due to the discrete nature of the system, coming from the tight-binding approximation,' expressing doubt about whether this approximation is justified. This suggests the mobility edge finding may be an artifact of the modeling approach rather than a biological phenomenon. The editor's statement that the 'approach is flawed' further undermines confidence in this result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C27",
+      "C24",
+      "C29",
+      "C30"
+    ],
+    "result": "The authors identified wavenumber-dependent transmission maps (WDTMs) showing that the region of cell-pairs with strong transmission changes depending on wavenumber, with most strong transmissions found in body-wall muscle cell-pairs, and different patterns (intra-strand vs. inter-strand) appearing at different E value ranges.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers did not directly critique these specific findings, the fundamental methodological concerns cast doubt on all results. One reviewer stated 'it is possible that the wavenumber-dependent transmission observed depends strongly on the addition of a large number of virtual nodes (VNs) in the network,' suggesting the WDTM patterns may be artifacts. The editor's assessment that 'the strength of the evidence presented in favor of interference effects being a major component in subthreshold wave dynamics is inadequate' directly questions the validity of these wavenumber-dependent findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C4",
+      "C32",
+      "C33",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+    ],
+    "result": "The model revealed long-distance and regular patterned transmission in body-wall muscles, with the head mesodermal cell (hmc) playing an important bridging role between inter-strand cell-pairs. Most cell-pairs showed short distances (1-3), while long-distance pairs (4-17) were mainly between hmc and body-wall muscles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "These structural observations about the network are not directly challenged by reviewers, but their functional interpretation depends on the validity of the transmission calculations. Since reviewers questioned whether the wavenumber-dependent transmission 'depends strongly on the addition of a large number of virtual nodes,' and the editor stated the 'approach is flawed,' the significance of these long-distance transmission patterns remains uncertain. The anatomical observations about hmc connectivity may be valid, but their functional implications are questionable.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C5",
+      "C40",
+      "C41",
+      "C42",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C49"
+    ],
+    "result": "Major hub cell-pairs (appearing in ≥10% of WDTMs) were identified, primarily consisting of intra-strand body-wall muscle pairs from neck to tail. The authors explain this by noting these connections are simple/regular, reducing transmissible paths and suppressing destructive interference. Cell-pairs between hmc and neck muscles, and among sensory neurons PVDL/PVDR and organ cells CANL/CANR/exc_cell were also identified as major hubs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The identification of hub cell-pairs depends entirely on the validity of the transmission coefficient calculations across multiple wavenumbers. Since reviewers fundamentally questioned the modeling approach and one noted 'it is possible that the wavenumber-dependent transmission observed depends strongly on the addition of a large number of virtual nodes,' the hub cell-pair identification is uncertain. The mechanistic explanation about simple connections reducing destructive interference is an inference that relies on the flawed modeling framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "Comparing models with and without interference effects, the authors found that inter neurons show high effective conductance without interference (due to parallel resistor-like connections), but with interference, many transmissible paths cause destructive interference. Wave signals were effectively delivered only within strongly connected small cell groups or regularly connected large groups (body-wall muscle strands).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "This comparison is central to the authors' argument about interference effects, but reviewers fundamentally challenged this framework. The editor stated 'the strength of the evidence presented in favor of interference effects being a major component in subthreshold wave dynamics is inadequate.' One reviewer noted the authors should have 'represent[ed] electrical coupling via resistors that connect neurons instead of via the quantum formalism' and that 'the authors have not tested this direction.' The comparison between models is undermined by the flawed tight-binding approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C16",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "The authors acknowledge that no subthreshold oscillations have been confirmed in C. elegans, but speculate that their model may explain synchronized rhythmic activity in the mammalian inferior olive nucleus through constructive interference of subthreshold waves at specific wavenumbers in strongly or regularly connected networks.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewers explicitly challenged the relevance and extrapolation of findings. One reviewer stated 'the implications of this work for C elegans neuroscience remain unclear' and 'the authors should also give more evidence for the claim that their study may give a mechanism for synchronized rhythmic activity in the mammalian inferior olive nucleus, or refrain from making this conclusion.' Another reviewer noted 'the authors study an architecture of the C-elegans instead of that of the inferior olive of mammals' and 'No subthreshold oscillations were identified in the C-elegans.' The editor concluded the work 'would only have a very limited impact on the understanding of subthreshold oscillations in the rat or in C elegans' and 'falls short of relating its numerical results to any phenomena which could be observed in the lab.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C19"
+    ],
+    "result": "Background claims about electrical synapses, subthreshold oscillations in inferior olive, C. elegans connectome data, wave interference phenomena, and Anderson localization from physics literature.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are primarily citation-based background claims establishing context. Reviewers did not challenge these established facts from the literature. One reviewer even acknowledged 'the primary strength of the work is in trying to use theoretical tools from a far-away corner of fundamental physics to shed light on the properties of a real neural system,' implicitly accepting the background about Anderson localization. The C. elegans connectome data is well-established and not disputed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C43",
+      "C70"
+    ],
+    "result": "General principles about network complexity increasing destructive interference, and a methodological note that calculation errors occurred in 0.006% of results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The general principle about network complexity and interference (C43) is a standard physics concept not challenged by reviewers. The error report (C70) is a transparent methodological disclosure that reviewers did not dispute. These are minor supporting details rather than central findings.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C83",
+      "C84",
+      "C85",
+      "C86"
+    ],
+    "result": "The chunk-augmented PBWM model outperforms no-chunk control models across various set sizes (2, 3, and 4), showing reduced guessing and more precise recall when set size exceeds allocated capacity. The performance advantage persists even when control models have allocated capacity equal to or exceeding set size.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the model's superior performance. The editor states the simulations provide 'convincing evidence for the superiority of the model in improving effective capacity, optimizing resource management, and reducing error rates.' Reviewer 1 notes 'improvements are evident in enhanced effective capacity, optimized resource management, and reduced error rates.' Reviewer 2 confirms 'the effectiveness of the model has been validated through computational simulation experiments.' No concerns were raised about these core performance findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C106",
+      "C107",
+      "C131"
+    ],
+    "result": "The performance advantage of chunking stems from mitigating a credit assignment problem that arises when networks must learn to store and access multiple items in WM. Chunking allows repeated reuse and reinforcement of the same stripes, limiting the number of solutions explored and providing a lossy compression strategy that renders credit assignment easier.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly affirms this mechanism, stating 'working memory limitations are due to a combination of factors, including the efficient credit assignment that are learned flexibly through reinforcement learning.' The editor and Reviewer 2 do not challenge this interpretation. The mechanistic explanation for chunking advantages is accepted as part of the model's contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C89",
+      "C90"
+    ],
+    "result": "When other items in a set are chunkable (low out-of-cluster variance), the chunking network exhibits significantly smaller errors than the control network on the probed item. This advantage disappears as variance increases and both networks show increasing errors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This specific prediction about chunking behavior is not explicitly discussed by reviewers, but it is part of the broader performance advantages that all reviewers affirm. The finding is presented as supporting evidence for the chunking mechanism and is consistent with the reviewers' acceptance of the model's overall superior performance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "The chunk model manages resources more effectively than no-chunk models when set size exceeds allocated capacity. As set size increases, no-chunk models show decreased stripe usage and empty stripes (a 'giving up' strategy), while chunk models maintain effective stripe usage by adapting their gating policies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly notes the model demonstrates 'optimized resource management,' and the editor confirms 'optimizing resource management' as a key finding. The resource management analysis is accepted as part of the model's demonstration of superior performance and adaptive behavior.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "Chunking advantages persist even when comparing chunk models with fewer stripes to no-chunk models with more stripes (e.g., 2-stripe chunk vs. 8-stripe no-chunk). The 8-stripe model shows more moderate errors due to reading out from multiple stripes in parallel, while 2-stripe models appropriately read from single stripes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is part of the broader demonstration of chunking advantages that reviewers affirm. Reviewer 1 notes 'the retention of these benefits, even with increased capacity allocation, suggests that working memory limitations are due to a combination of factors.' The comparison with over-allocated capacity is accepted as supporting the computational rather than anatomical nature of WM limits.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C137"
+    ],
+    "result": "A healthy balance of dopaminergic burst and dip signals is critical for learning optimized gating strategies. At set size 2, best performance occurs with symmetrical DA burst and dip gains, but as set size increases, best performance requires somewhat greater burst than dip gain. Networks require larger DA burst than dip to succeed with increasing task demands.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly affirms this finding: 'Assessing the impact of a healthy balance of dopaminergic RPE signals on information manipulation holds implications for patients with altered striatal dopaminergic signaling.' The dopamine balance findings are accepted as part of the model's contribution to understanding WM mechanisms and clinical implications.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "The model reproduces recency effects observed in humans, with average error monotonically increasing with the number of intervening trials. This results from increased propensity to update earlier items and chunking of earlier items, consistent with human literature and inconsistent with passive decay models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly notes this addition: 'Reviewer 2 made a very constructive suggestion: Can related cognitive functions or phenomena emerge from the model? The newly added analysis and results highlighting the recency effect directly address this question and significantly strengthen the paper.' The recency effect analysis is affirmed as strengthening the model's human-like performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C124",
+      "C125",
+      "C126",
+      "C127",
+      "C128"
+    ],
+    "result": "The work synthesizes theories of visual WM across multiple levels. The augmented PBWM comprises a hybrid between slots and resources with resource-like constraints within stripes. Through reinforcement learning, adaptive gating policies adjust behavior to mimic slots-like or resource-like patterns as a function of task demands, addressing key limitations in previous neural models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirm this synthesis. Reviewer 1 states 'The integration of mechanistic flexibility, reconciling two theories for WM capacity into a single unified model, results in a neural network that is both more adaptive and human-like.' Reviewer 2 notes 'The neural network model utilized in this paper effectively integrates perspectives from both slot models and resource models.' The theoretical synthesis is accepted as a major contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C37"
+    ],
+    "result": "The simulations suggest WM capacity limitations result from properly utilizing and managing resources to optimize performance rather than limits in the number of neurons or stripes available. The limitation is not simply about number of slots but the complexity of learning, suggesting a computational rather than anatomical limit.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This theoretical interpretation is accepted by reviewers as part of the model's contribution. Reviewer 2 states 'it suggests that the limited capacity of working memory arises from the computational characteristics of the neural system, rather than anatomical constraints.' The computational account of WM limits is affirmed as a key insight.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C141",
+      "C142",
+      "C143"
+    ],
+    "result": "The need for a healthy balanced dynamic range of DA signals for adaptive performance provides a potential mechanism to explain deficits in patient populations with altered striatal DA signaling (Parkinson's disease, ADHD, schizophrenia). Altered DA signaling could influence chunking and efficient use of resources, and adaptively learned gating policies may have implications for repetitive negative thinking.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states the work 'has implications for conditions such as Parkinson's disease, ADHD and schizophrenia.' Reviewer 1 affirms 'Assessing the impact of a healthy balance of dopaminergic RPE signals on information manipulation holds implications for patients with altered striatal dopaminergic signaling.' Reviewer 2 notes the model 'provides new explanations for the working memory difficulties observed in patients with Parkinson's disease and other disorders.' The clinical implications are accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C44",
+      "C47",
+      "C48",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "The authors modified PBWM to accommodate continuous representations throughout the network using population codes (Gaussian bumps over neurons) and implemented a chunking layer that receives both bottom-up sensory input and top-down PFC input. The chunking layer can represent either the original stimulus or a combined representation depending on overlap with PFC representations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes 'The addition of the chunking mechanism tailors the original model for continuous visual stimuli' and 'Chunk-stripe mechanisms contribute to the 'resource' aspect, while input-stripes contribute to the 'slot' aspect.' The model architecture and implementation are accepted without challenge. Reviewer 1 also states 'In the revised version, the authors have thoroughly addressed all the questions raised in my previous review. They have clarified the model architecture.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "Successful performance requires learning both proper input and output gating strategies via reinforcement learning mediated by dopaminergic signals. DA bursts and dips modulate synaptic plasticity in Go and NoGo units, with eligibility traces flagging previous gating decisions. Networks were trained for 500 epochs with 100 trials per epoch.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 affirms 'The implementation of a dopaminergic reinforcement learning protocol, as opposed to a hard-wired design, leads to the emergence of strategic gating mechanisms' and notes 'In the revised version, the authors have thoroughly addressed all the questions raised in my previous review... provided detailed explanations of the training process, and elaborated on the convergence of the optimization.' The learning mechanisms and training procedures are accepted.",
+    "result_type": "MINOR"
+  }
+]

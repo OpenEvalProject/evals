@@ -1,0 +1,236 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C26",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "The movement-based control system (Own ANN) trained on participants' own natural movements enabled 10 intact-limb participants in Exp1 to achieve near-perfect success rates (99.7%) and movement times (1.25 s) comparable to natural arm movements (1.17 s) in a virtual reality pick-and-place task across a wide workspace.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the high success rates and comparable movement times but raise concerns about the virtual environment's limitations. One reviewer questions whether movement time distributions are truly comparable to natural movements, noting that 'the ANN appears to have already selected the position of the five joints it controls, leaving the user to position the upper arm such that the end effector reaches the target.' Another reviewer requests 'individual participant data showing distributions of movement times' to support the claims. The instantaneous nature of ANN predictions in VR may not translate to real-world performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C36",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "The Generic ANN trained on data from 10 participants and remapped to new users' morphology enabled 12 new participants (Exp2) to achieve high success rates (>99%) and movement times below 1.4 s, comparable to both their Own ANN and natural arm performance, though with moderately increased compensatory shoulder movements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express interest in the Generic ANN approach but question the methodology. One reviewer states 'I am intrigued by how the Generic ANN model has been trained, i.e. with the use of the forward kinematics to remap the measurement' and suggests 'an easier approach would have been to create an Own model with the native arm of the person with the limb loss' or use 'few shot calibration methods.' The increased shoulder volume (0.43 dm³ vs 0.14 dm³ for natural) suggests compensatory movements, though reviewers note these remain 'contained, never exceeding 1 liter.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C116"
+    ],
+    "result": "Seven participants with transhumeral limb loss (Exp3) achieved success rates above 99% and movement times (1.16-1.27 s) comparable to or faster than their valid arm (1.40 s) using the Generic ANN without prior training, with participants reporting the control as intuitive and expressing enthusiasm for its potential use.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as a strength of the work. One reviewer notes 'The work was also tested with a reasonable number of subjects, including those with limb-loss' and that 'the approach worked well without requiring user calibration.' The qualitative feedback from participants is viewed positively, though one reviewer notes Participant 6's comment that 'The movement doesn't feel like a natural movement to me' suggests some limitations in naturalness during movement execution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86"
+    ],
+    "result": "A physical proof-of-concept with a robotic arm demonstrated that 15 participants (including 3 with limb differences) achieved 93% success rate with the Generic ANN control versus 100% with natural control, with comparable movement times (~6 s), despite the robotic platform preventing compensatory trunk movements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express concerns about the physical proof-of-concept's limitations. One reviewer notes 'while very elegant, the teleoperation proof of concept of movement based control does not seem to feature a similar range of object distance from the user as the virtual environment.' Another reviewer emphasizes that 'real world prosthesis control introduces numerous challenges which do not exist in virtual spaces or in teleoperation robotics' and that 'The weight of a device attached to a user will impact the shoulder movements that can be reliably generated.' The significant drop in success rate (93% vs 100%) is noted as concerning.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "Critical methodological improvements over prior work included: (1) incorporating movement goal as ANN input, (2) expanding workspace using self-organizing networks, (3) using entire movement trajectories for training with target artificially placed in hand, (4) making humeral rotation an ANN output rather than input, and (5) creating morphology-tuned generic models with mirror symmetry for bilateral applicability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these as important methodological contributions. One reviewer states 'Using a simple neural network to estimate the arm position is an interesting approach' and notes the work 'proposes a method of control for people with transhumeral limb loss which does not rely upon additional surgical intervention.' However, concerns are raised about the reliance on target information, with one reviewer noting 'The reliance on target position is a complicating factor in deploying this technology.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "The authors acknowledge that determining movement goals in real-life settings could be challenging but argue that advances in computer vision and AI (object detection, 6D pose estimation, gaze tracking) make this feasible, though generalizing to multiple tasks and constrained reaches requires future work.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers identify this as a significant limitation. One reviewer states 'it can be argued that a great many problems in upper limb prosthesis control can be solved given precise knowledge of the object to be grasped, its relative position in 3D space and its orientation' and notes that 'scaling this approach to work robustly in a real world environment will necessitate solving a number of challenges in machine learning and in particular computer vision which are not trivial in nature.' Another reviewer asks how the method 'could be expanded to enable a grasp command beyond the proximity between the end-point and the target.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C101",
+      "C102"
+    ],
+    "result": "The current implementation produces instantaneous jumps in distal joint positions at each target change rather than smooth trajectories, requiring further development for real-world applications.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly note this limitation. One reviewer observes 'In Supplementary Videos 3 and 4, how would the authors explain the jerky movement of the virtual arm while the stump is stationary?' Another reviewer comments that 'In a real world application, movement of a distal end-effector via the shoulder is not to be as graceful and a speed accuracy trade off would be necessary to ensure objects are grasped, rather than knocked or moved.' The authors acknowledge this limitation in the manuscript.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C103",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "Implementation requires actuated wrist joints (flexion-extension and radial-ulnar deviation), which are not available in most commercial prostheses, though exceptions like the LUKE/DEKA and RIC arms exist.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as a practical limitation. One reviewer notes 'the availability of prosthetic hardware that offers such functionality' as a challenge. The authors clearly state this requirement and cite it as essential for hand orientation in space, which reviewers do not dispute.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "The proposed control is suitable for arm positioning and orientation but not for fine hand/grasp control, making it complementary to invasive neural interfaces focused on hand function, with potential integration with osseointegration and semi-autonomous grasp control.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this scope limitation and complementary nature. One reviewer notes 'the approach could be used to help complete meaningful functional activities of daily living that require semi-consistent movements, such as feeding and grooming.' Another asks how 'these methods can be generalise to more than one grasp,' indicating acceptance of the current limitation but interest in future extensions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115"
+    ],
+    "result": "The control could be used in virtual reality for phantom limb pain management, overcoming limitations of mirror therapy (ineffective for telescoped phantoms, inapplicable to bilateral loss) by enabling natural coordination from residual limb motion alone.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this proposed application. The editor's summary notes the work 'could be used for phantom limb pain management in virtual reality,' indicating acceptance of this potential use case. No reviewer raises concerns about this claim.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "result": "The experimental design used 300 'plausible' targets spanning the full range of motion for training, then generated 200 'possible' targets using self-organizing networks to represent actually achievable postures, with typical movement times of ~1.3 s.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the workspace design. One reviewer states 'The authors did a nice job spanning the workspace' though notes 'the unconstrained nature of reaches could make restoring additional activities problematic.' The methodology for generating targets is not directly challenged, though concerns are raised about generalization to more constrained tasks.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124"
+    ],
+    "result": "The study included appropriate participant demographics across experiments (Exp1: 10 intact-limb right-handed; Exp2: 12 intact-limb including 6 left-handed; Exp3: 7 with transhumeral amputation; POC: 15 including 3 with limb differences) with proper ethical approval.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the participant demographics or ethical compliance. One reviewer notes 'The work was also tested with a reasonable number of subjects, including those with limb-loss' as a strength. The sample sizes and diversity are implicitly accepted.",
+    "result_type": "MINOR"
+  }
+]

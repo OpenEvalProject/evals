@@ -1,0 +1,340 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C5"
+    ],
+    "result": "The mutagenesis library comprised 245,639 unique daughter sequences with a mean mutational coverage of 93% across the 25 template sequences.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the high-throughput approach and pooling strategy, noting it allows characterization of expression in many different backgrounds in both directions. One reviewer stated 'their pooling strategy allows them to characterize expression of many different backgrounds in both directions in extremely high-throughput which is impressive!' No concerns were raised about the library size or coverage.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+    ],
+    "result": "10 out of 50 parent sequences encode promoter activity before mutagenesis, including three on the top strand (P19-GFP, P20-GFP, P22-GFP), seven on the bottom strand (P6-RFP, P12-RFP, P13-RFP, P18-RFP, P19-RFP, P20-RFP, P21-RFP), with two harboring bidirectional promoters (P19 and P20). The remaining 40 parent sequences are non-promoters with an average fluorescence score of 1.39 a.u.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the characterization of parent sequences. One reviewer noted 'While I don't think the fluorescence threshold of 1.5 a.u. for promoter activity is justified, the authors do acknowledge this shortcoming, and even empirically-derived thresholds are still technically arbitrary.' This indicates acceptance of the classification despite acknowledging the threshold is somewhat arbitrary.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C121"
+    ],
+    "result": "The probability that mutations create an active promoter (Pnew) varies dramatically among non-promoter parents, with a median of 0.046 (±0.078), ranging from 0.002 (P25-GFP) to 0.41 (P8-RFP), representing a 205-fold difference.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirmed this finding. One stated 'they show convincingly that different sequence backgrounds have different probabilities for gaining or losing promoter activity. This overarching conclusion is supported by trend and mechanistic data which show differences in probabilities of evolving promoters.' No concerns were raised about these measurements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C15",
+      "C104"
+    ],
+    "result": "The inflection point of the fitted sigmoid curve relating Pnew to parent fluorescence is at 1.51 a.u., suggesting that promoter emergence is best predicted by the level of background transcription (pervasive transcription) each non-promoter parent produces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer specifically praised this analysis: 'I particularly enjoyed Figure 1E, thank you for entertaining my analysis request!' This indicates the reviewer requested this analysis and was satisfied with the result. The sigmoid relationship between parent fluorescence and Pnew was accepted as evidence for the role of background transcription.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C122"
+    ],
+    "result": "Pnew does not significantly correlate with simple sequence features including the number of daughter sequences (p=0.529), GC-content (p=0.930), -10 box counts (p=0.515), or -35 box counts (p=0.652).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings without challenge. One reviewer noted 'The authors express a key finding that the specific landscape of promoter motifs in a sequence affect the likelihood that local mutations create or destroy regulatory elements' but did not dispute the lack of correlation with simple motif counts. The finding that motif counts don't predict Pnew was treated as an important negative result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "A total of 68 hotspots were identified across all 50 parent sequences using mutual information analysis. In promoter parents (34 hotspots), ~15% overlap exclusively with -10 boxes, ~32% with -35 boxes, ~18% with both, and ~35% with neither. In non-promoter parents (34 hotspots), ~26% overlap with -10 boxes, ~26% with -35 boxes, ~15% with both, and ~32% with neither. Hotspots in biological sequences overlap significantly more with -10 and -35 boxes than scrambled sequences (promoters: χ²=46.1, p=5.34×10⁻¹⁰; non-promoters: χ²=21.4, p=8.75×10⁻⁵), but there is no significant difference between promoters and non-promoters (χ²=2.51, p=0.473).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the mutual information approach. One stated 'the method of identifying key mutations using mutual information in this paper is well done and should be a standard in future studies for identifying regions of interest.' The statistical comparisons with scrambled sequences were accepted as demonstrating that hotspot-motif overlap is not due to chance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38"
+    ],
+    "result": "Only ~14% (37/266) of -10 boxes and ~12% (43/352) of -35 boxes overlap with hotspots, indicating that only ~13% of all -10 and -35 boxes in the parents contribute to promoter activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this finding as an important insight into promoter complexity. One reviewer noted 'they are able to identify a variety of anecdotal examples of gain/loss of promoter activity and propose several mechanisms for how these mutations are interacting within the local motif landscape.' This finding was treated as a key result showing that most predicted motifs are not functional.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C123",
+      "C124"
+    ],
+    "result": "Mutations created 1,562 new -10 boxes and 1,576 new -35 boxes at unique positions across all daughter sequences (average 39.5 and 39.4 per parent), with ~22% appropriately spaced and ~7.3% of -10 boxes having the TGn motif. However, only 5 new -10 boxes and 4 new -35 boxes significantly increased fluorescence by more than +0.5 a.u., meaning only ~0.3% of all new -10 and -35 boxes actually create new promoter activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this finding as a major result. One stated 'they show how different sequences have different probabilities of gaining/losing promoter activity and may do so through a variety of mechanisms.' The low percentage of functional new motifs was treated as an important discovery about promoter complexity. No concerns were raised about the statistical analysis or thresholds used.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "Specific examples of de novo promoter emergence were validated: P16-RFP gains promoter activity when mutations create a -10 box 17 bp downstream of a preexisting -35 box (TAAACA→TAAACt), increasing fluorescence by +1.99 a.u. (q=7.64×10⁻³²) and ~11.2-fold in validation. P1-RFP gains promoter activity when mutations create a -35 box 18 bp upstream of a preexisting -10 box (ATGAGT→tTGAGT), increasing fluorescence by +0.74 a.u. (q=4.25×10⁻⁴²) and ~2.0-fold in validation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the validation experiments. One stated 'The validation of mutations on a clean background is well-executed, and the results are convincing. I appreciate the effort put into validating their results.' Another noted 'They have supported these with validations in more controlled backgrounds which convincingly support their proposed mechanisms for promoter evolution.' The experimental validations were seen as strengthening the computational predictions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C51"
+    ],
+    "result": "Mutations do not create de novo promoter activity by destroying -10 and -35 boxes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this finding as part of the overall conclusion that -10 and -35 boxes do not repress promoter activity. One reviewer noted the work 'demonstrates how promoter motifs influence promoter emergence and evolution' without raising concerns about this specific claim. The finding was treated as supporting the broader conclusion about motif function.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "In promoter parents, 5 hotspots were identified where losing a -10 box decreases expression and 3 where losing a -35 box decreases expression. For P12-RFP, losing the -35 box decreases fluorescence by -1.57 a.u. (q=6.28×10⁻⁶⁷) and scrambling it lowers fluorescence 62.6-fold; losing the -10 box decreases fluorescence by -1.41 a.u. (q=6.28×10⁻⁹¹) and scrambling it lowers fluorescence 49.7-fold. No hotspots were found where destroying a -10 or -35 box increases expression by more than 0.5 a.u.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as demonstrating which motifs are functional in existing promoters. The validation experiments with scrambled motifs were praised as 'well-executed, and the results are convincing.' The lack of repression by motif destruction was treated as supporting the conclusion that -10 and -35 boxes do not repress promoter activity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "In the 10 parents with promoter activity, 329 new -10 boxes and 332 new -35 boxes were created at unique positions, but only 4 new -10 boxes and 1 new -35 box further increased expression. More surprisingly, for 4 new -10 boxes and 6 new -35 boxes, gaining the box decreased expression. Of the 15 hotspots showing increased or decreased expression, 6 (40%) show homo-motif gains and 3 (20%) show hetero-motif gains.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as demonstrating how new motifs modulate existing promoters. One stated 'these mutations are well described and presented, showing the strength of emergent promoter motifs and their specific spacings from existing motifs within the sequence.' The finding that new motifs can decrease expression was treated as an important discovery about promoter regulation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C65",
+      "C66",
+      "C67",
+      "C68"
+    ],
+    "result": "Specific examples of promoter modulation were validated: In P12-RFP, a point mutation creates a new -10 box +1 bp from the -35 box and improves the original -10 box (TACAAT→TAtAAT), increasing expression by +0.78 a.u. (q=5.85×10⁻¹³) and 0.3-fold in validation. In P22-GFP, mutations change the -35 box into a -10 box, decreasing expression by -0.90 a.u. (q=7.29×10⁻⁷) and 13-fold in validation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the validation experiments and the clarity of presentation. One noted 'I very much like the change in figures to incorporate the sequence information. It is great to see clear representations of the emergent sigma70 motifs and their spacing relative to existing motifs. This addition significantly improves the clarity of the findings.' The experimental validations were seen as convincingly supporting the computational predictions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Six parent sequences were identified as H-NS target candidates (P2-GFP, P19-GFP, P20-GFP, P22-GFP, P12-RFP, P20-RFP) based on fluorescence changes in the Δhns background. P22-GFP shows the largest GFP change (~1.6-fold increase, p=1.16×10⁻⁸) and P12-RFP shows the largest RFP change (~0.5-fold increase, p=4.33×10⁻¹⁰). For bidirectional promoter P20, GFP expression increases ~2.6-fold (p=1.59×10⁻⁶) while RFP expression decreases ~0.42-fold (p=4.77×10⁻⁴) in the Δhns background, suggesting H-NS modulates directionality through cis- or trans-effects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the H-NS analysis as a valuable addition. One stated 'Also, the H-NS story is a nice addition showing how transcription factors influence this evolution.' The experimental approach of comparing wild-type and Δhns backgrounds was accepted without challenge, and the findings were treated as demonstrating an important regulatory mechanism.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82"
+    ],
+    "result": "Two candidate H-NS motifs in P12-RFP and one in P22-GFP were identified whose destruction is associated with fluorescence increases >0.5 a.u. For P22-GFP, a H-NS motif 77 bp upstream of the promoter increases fluorescence by +0.52 a.u. when destroyed (q=1.07×10⁻³). For P12-RFP, H-NS motifs upstream of the -35 and -10 boxes increase fluorescence by +0.53 a.u. (q=3.28×10⁻⁴⁰) and +0.51 a.u. (q=4.42×10⁻⁵⁰) when destroyed, demonstrating that H-NS can suppress promoter emergence in certain contexts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as demonstrating H-NS repression. The statistical analysis identifying H-NS motifs through mutual information was consistent with the approach praised for identifying -10 and -35 box hotspots. The conclusion that H-NS suppresses promoter emergence was treated as well-supported by the data.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "In P12-RFP, H-NS sites overlap with 2 hotspots where gaining new -35 (TTTTTT→TTTwwT) or -10 boxes (TAAATC→TAAATt) significantly decreases fluorescence by -1.1 a.u. (q=3.35×10⁻⁵) and -0.61 a.u. (q=4.36×10⁻⁴). Validation experiments show these constructs have significantly lower fluorescence in wild-type (p=5.95×10⁻⁷ and p=0.0075) but significantly higher fluorescence in Δhns background (p=0.0036 and p=0.0096), with no significant difference from wild-type P12-RFP in Δhns (p=0.276 and p=0.310). This demonstrates that expression lowers because mutations modulate H-NS binding, not by gaining the motifs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as demonstrating a sophisticated regulatory mechanism. The experimental design comparing wild-type and Δhns backgrounds was seen as effectively distinguishing between direct motif effects and H-NS-mediated effects. One reviewer praised the validation experiments as 'well-executed, and the results are convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C97",
+      "C98"
+    ],
+    "result": "H-NS represses both P22-GFP and P12-RFP in cis, with the strongest H-NS motif in P22-GFP lying upstream of the promoter and the strongest H-NS motifs in P12-RFP lying upstream of the -10 and -35 boxes. H-NS also modulates the bidirectionality of P20-GFP/RFP in cis or trans.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these conclusions as well-supported by the experimental data. The combination of Δhns experiments, motif analysis, and validation experiments was seen as providing convincing evidence for H-NS regulation. The H-NS findings were treated as an important contribution showing how transcription factors influence promoter evolution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R18",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C103"
+    ],
+    "result": "Using a less stringent PWM threshold (4.8 bits), 74 'UP-like' elements were identified that are created or destroyed at unique positions, with 23 significantly changing fluorescence. However, none increase fluorescence by more than 0.5 a.u. when gained or decrease by more than 0.5 a.u. when lost, suggesting the UP element plays a negligible role in promoter emergence within the dataset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the analysis of UP elements and TGn motifs. One stated 'The additional analyses that include TGn and UP-element motifs are also well done and highly relevant, as these elements are known to compensate for weaker or absent -35 sequences.' The finding that UP elements play a negligible role was accepted as an important negative result.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R19",
+    "claim_ids": [
+      "C106",
+      "C126"
+    ],
+    "result": "-10 and -35 boxes are not likely to repress promoter activity and do not repress promoter activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this conclusion as supported by the data. The lack of evidence for repression by -10 and -35 boxes was treated as an important finding that challenges previous interpretations. One reviewer noted the work 'demonstrates how promoter motifs influence promoter emergence and evolution' without raising concerns about this conclusion.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R20",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "Mutations can readily create promoters with a wide dynamic range of activity, facilitating natural selection's fine-tuning of promoter expression levels within a small sequence search space accessible by few DNA mutations. This supports the conclusion that true promoters in sequences enriched with promoter motifs typically overlap with multiple -10 and -35 boxes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these interpretations as reasonable conclusions from the data. One stated 'This study enhances our understanding of the diverse mechanisms by which promoters can evolve or devolve, potentially improving models that predict mutational outcomes.' The evolutionary implications were treated as well-supported by the experimental findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R21",
+    "claim_ids": [
+      "C110",
+      "C111",
+      "C112",
+      "C113"
+    ],
+    "result": "The findings suggest we are still underestimating the complexity of promoters. The -10 and -35 boxes, extended -10, and UP-element may be one of many components underlying promoter architecture. Other components may include flanking sequences (which play important roles in eukaryotic regulation) and there may be much more transcriptional repression in the genome than anticipated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these speculative conclusions as reasonable interpretations of the findings. One noted 'While this study reveals complex mutational patterns, modeling them could significantly advance our ability to predict bacterial evolutionary trajectories and interpret genomes, bringing us closer to that goal.' The acknowledgment of complexity was seen as an important contribution to understanding promoter architecture.",
+    "result_type": "MAJOR"
+  }
+]

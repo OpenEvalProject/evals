@@ -1,0 +1,294 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C33",
+      "C34",
+      "C38",
+      "C39",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87"
+    ],
+    "result": "OpenNucleome is a comprehensive computational tool that models the human nucleus at 100 KB resolution, incorporating chromosomes, nuclear lamina, nucleoli, and speckles with particle-based representations. The software is implemented in OpenMM with GPU acceleration, features a modular Python-based architecture, and includes capabilities for dynamic simulations of condensate formation and nuclear envelope deformation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge OpenNucleome as 'a comprehensive open-source tool' (Reviewer 3) and 'extremely well executed' (Reviewer 2). The editor states it 'significantly advances the field of computational modeling of genome organization.' The model's comprehensiveness, resolution, and technical implementation are consistently praised across reviews with no substantive critiques of these core capabilities.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "GPU acceleration provides 150-fold performance improvement over 4 CPU cores, with limited scaling when increasing CPU cores (32 cores less than 2× faster than 4 cores), potentially due to heterogeneous particle distribution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the GPU acceleration as a strength. Reviewer 4 notes 'Utilizing GPU acceleration with OpenMM may offer potential performance improvements,' and Reviewer 3 describes the model as 'GPU-accelerated.' The performance data and limited CPU scaling are presented but not challenged by any reviewer.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C40",
+      "C95",
+      "C96",
+      "C97",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111"
+    ],
+    "result": "The simulated nuclear structures faithfully reproduce multiple experimental datasets including Hi-C (r=0.89), Lamin B DamID, TSA-Seq, and DNA-MERFISH data. The MERFISH predictions are de novo (not used for parameterization) and their agreement with experiment supports the coupled assembly mechanism.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states 'The evidence supporting the tool's effectiveness is compelling as the authors compare their predictions with experimental data.' Reviewer 2 notes 'they capture many experimental observations accurately,' and Reviewer 3 states the model 'predict[s] several static quantities' that match experiments. The validation against diverse experimental data is consistently recognized as a strength with no reviewer questioning the accuracy of these comparisons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C112",
+      "C113"
+    ],
+    "result": "The model successfully reproduces the subdiffusive behavior of telomeres with anomalous exponent α~0.59, matching experimental observations and previous research.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly notes that authors 'predict several...time-dependent quantities like the mean-square displacement of important genomic regions.' The telomere dynamics results are presented as validation of the model's dynamical predictions and are not questioned by any reviewer.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C116",
+      "C117",
+      "C141",
+      "C142",
+      "C143",
+      "C144"
+    ],
+    "result": "Chromosomes exhibit arrested dynamics with no significant positional changes over cell cycle timescales, predicting that large-scale chromosome movements are unlikely during G1 phase. This slow dynamics is consistent with theoretical predictions and recent observations of solid-like chromatin behavior in vivo.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledges the model's success in capturing dynamics, stating 'Interestingly they capture many experimental observations accurately.' The arrested chromosome dynamics and its consistency with prior theoretical and experimental work is presented but not challenged. No reviewer questions this prediction or its biological interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123"
+    ],
+    "result": "Simulations reveal inherent heterogeneity in chromosome contacts and radial positions across individual cells, with weak correlations in interchromosomal contacts (average r=0.06) and Lamin B DamID profiles (r=0.53) between trajectories. This heterogeneity matches variations observed in DNA-MERFISH data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The heterogeneity findings are implicitly accepted by reviewers who praise the model's ability to capture experimental observations. Reviewer 3 notes the model accounts for 'several important factors' and the comparison with single-cell MERFISH data supports biological relevance. No reviewer challenges the heterogeneity results or their interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C124",
+      "C125",
+      "C126",
+      "C146",
+      "C147",
+      "C148",
+      "C149",
+      "C150",
+      "C151",
+      "C152"
+    ],
+    "result": "Despite heterogeneity in chromosome positions, robust contacts between chromosomes and nuclear bodies (speckles) are established through a coupled self-assembly mechanism, with high correlation of TSA-Seq signals across trajectories (r=0.72). This supports a nuclear zoning model where specific genomic loci function as 'fixed points' anchored to nuclear bodies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor highlights this as a key finding, stating the work 'uncover[s] the mechanisms driving the emergence of 'fixed points' within the nucleus.' Reviewers do not challenge the robust contact findings or the nuclear zoning interpretation. The mechanistic explanation through coupled self-assembly and nucleation is presented without reviewer objection.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C136"
+    ],
+    "result": "Nuclear deformation simulations show that while chromosome positions and interchromosomal contacts are significantly affected by nuclear shape changes, TSA-Seq signals remain highly correlated with spherical nucleus results. This suggests nuclear condensates dynamically reorganize to maintain contacts with genomic loci despite shape variations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The nuclear deformation capability is acknowledged as part of the model's features. Reviewer 3 notes the model can 'study several aspects of the nucleus' and no reviewer questions the deformation results or their interpretation regarding the robustness of nuclear body contacts.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C145"
+    ],
+    "result": "The heterogeneity of chromosome radial positions raises doubts about whether radial positioning provides robust mechanisms for gene regulation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This interpretation follows logically from the accepted heterogeneity results and is not challenged by reviewers. The conclusion is presented as part of the support for the nuclear zoning model, which reviewers implicitly accept through their positive overall assessment.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C4"
+    ],
+    "result": "The field lacks standardized, well-documented modeling tools with easy-to-follow tutorials. Many groups develop independent software, complicating cross-validation and hindering establishment of best practices. Comprehensive high-resolution models of the entire nucleus remain scarce.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This motivation for the work is implicitly accepted by all reviewers. The editor states the work 'significantly advances the field' and Reviewer 2 notes 'The resulting software will be most useful to the community,' acknowledging the gap OpenNucleome fills. No reviewer disputes the characterization of the field's needs.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C137",
+      "C138",
+      "C139",
+      "C140"
+    ],
+    "result": "OpenNucleome enhances capabilities of existing tools (Open-MiChroM, Alber lab software, Fujishiro-Sasai model) by combining open-source accessibility, high-resolution whole-nucleus modeling, faithful reproduction of diverse experimental data, and dynamic simulations with explicit nuclear condensate representations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers consistently acknowledge OpenNucleome's advantages. Reviewer 2 states it is 'extremely well executed' and 'most useful to the community.' Reviewer 3 calls it 'comprehensive' and notes it advances beyond prior tools. The comparisons with existing software are not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Model parameters are determined from experimental data via maximum entropy optimization using an iterative procedure: MD simulations generate structures, which are transformed to contact maps, compared with Hi-C/TSA-Seq/DamID data, and parameters updated using Adam optimization. Nuclear body parameters were tuned to produce 2-3 nucleoli and ~30 speckles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises concern: 'The number of parameters in the energy function is very large. Any justification?' Reviewer 3 similarly notes 'One weakness of the model is that it has several parameters. Some of them are constrained by the experiments. However, the role of every parameter is not clear in the manuscript.' While the optimization procedure is described, reviewers express uncertainty about parameter justification and interpretability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C92",
+      "C93"
+    ],
+    "result": "Simulations used 50 different initial configurations to build structural ensembles, which is essential for reproducing interchromosomal contacts probed in Hi-C.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The simulation protocol is described in detail and not challenged by reviewers. The necessity of diverse initial configurations for capturing heterogeneity is consistent with the accepted heterogeneity findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C157",
+      "C160",
+      "C161",
+      "C162"
+    ],
+    "result": "Two integration schemes were used: Langevin integrator (γ⁻¹=10.0) for ensemble generation and Brownian dynamics (γ⁻¹=0.01) for realistic dynamics. Semi-grand Monte Carlo simulates speckle particle phosphorylation/dephosphorylation transitions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 requests clarification: 'They should state that the extracted physical values are scale dependent. Example, viscosity.' This suggests concern about the mapping between simulation and physical units, and whether the damping coefficients and their rationale are adequately justified. The methods are described but their physical interpretation is questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C153",
+      "C154",
+      "C155",
+      "C156"
+    ],
+    "result": "Despite heterogeneity, the ensemble exhibits conserved features: certain chromosomes remain closer to the nuclear envelope on average, and average contact frequencies between chromosome pairs show preferences, though these can be violated in individual cells. How these features arise from mitosis remains unclear.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These observations about ensemble properties are presented as part of the heterogeneity analysis and are not challenged by reviewers. The acknowledgment of open questions is appropriate and not criticized.",
+    "result_type": "MINOR"
+  }
+]

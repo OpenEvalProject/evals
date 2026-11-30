@@ -1,0 +1,262 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C11",
+      "C12",
+      "C32",
+      "C95",
+      "C100",
+      "C102"
+    ],
+    "result": "Pynapple is a lightweight, object-oriented Python package designed around five versatile core objects (Ts, Tsd, TsGroup, TsdFrame, IntervalSet) that can represent diverse neuroscience data types including timestamps, time series, and time intervals. The package was developed to be simple, stable, and centered around manipulation of abstract objects common to most neurophysiological and behavioral datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirmed this core contribution, stating that 'Pynapple provides a set of data objects and methods that have the potential to simplify data analysis for neural and behavioral data types' and that this 'represents a valuable contribution to the field.' The object-oriented architecture and its advantages were recognized as a strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C41",
+      "C116"
+    ],
+    "result": "Pynapple is built on top of the Pandas library, with core objects inheriting from Pandas Series, DataFrame, and Python's UserDict. This implementation leverages Pandas' highly optimized methods for computational efficiency.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise concerns about the technical implementation or the use of Pandas as the underlying framework. The revised version was noted to address previous concerns effectively, implicitly accepting the technical architecture.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "Object-oriented programming in Pynapple reduces coding errors by enforcing internal consistency, ensuring synchronized time bases across data streams, and allowing most data manipulations to be achieved with a small number of methods. This design manages complexity and reduces the need for users to track properties like sampling frequency.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers recognized that the authors 'identified a key need in the community' and that 'their object-oriented architecture takes advantage of those commonalities to simplify the overall analysis process.' The design benefits were implicitly accepted through approval of the overall approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C19",
+      "C20",
+      "C60"
+    ],
+    "result": "All Pynapple objects have a time_support property that tracks valid time intervals, and all units are indexed in seconds across the package. This is crucial for knowing whether data gaps represent unobserved events or excluded periods, and limits the need for users to handle indexing across different sampling rates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not question these design features and accepted the overall framework. The emphasis on 'well written analysis routines' and simplified analysis process suggests acceptance of these foundational design decisions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C77",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C106",
+      "C108"
+    ],
+    "result": "Pynapple includes a customizable I/O layer using NWB format that can load data from popular preprocessing pipelines (CNMF-E, Phy, NeuroSuite, Suite2P) and allows users to develop custom loaders. The inheritance-based design ensures long-term stability and that users can apply analyses to new data types by only developing new I/O classes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the package's ability to 'import data from multiple formats' as a key strength. One reviewer noted that 'NWB still has a steep learning curve and Pynapple offers a user-friendly toolset that can also serve as a wrapper for NWB,' affirming the I/O layer's value.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C28",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C80",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C96"
+    ],
+    "result": "Pynapple includes foundational analyses (tuning curves, auto/cross-correlograms, peri-event alignment, Bayesian decoding) that are easy to use, require minimal parameters, and work with diverse data types. These analyses were demonstrated by reanalyzing five openly available datasets from different experimental paradigms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed that the package provides 'well written analysis routines that carry out a core set of functions' and that 'with more examples and as a live coding notebook, the evidence was judged to be compelling.' The demonstration across multiple datasets was implicitly accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C67",
+      "C68",
+      "C90",
+      "C92",
+      "C93",
+      "C94",
+      "C110"
+    ],
+    "result": "Pynacollada is a separate collaborative repository for higher-level, specialized analyses (manifold analysis, oscillation detection, etc.) that are more prone to customization. Libraries take the form of Jupyter notebooks with step-by-step guidance, and this separation keeps the core Pynapple package stable while allowing community-driven development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognized the value of separating 'a core set of applications and another with more advanced applications, with the goal of both providing a streamlined base for analyses and allowing for implementations/inclusion of more experimental approaches.' This architectural decision was viewed as a strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C81",
+      "C103",
+      "C117"
+    ],
+    "result": "Pynapple was designed with minimal, stable dependencies to ensure long-term backward compatibility. The main objects and properties will remain stable even if backend implementation changes, and future speed improvements will be transparent to users without changing package organization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer noted it would be 'slightly more accurate' to say 'A lightweight and standalone package facilitating long-term backward compatibility' but called this 'a very minor issue,' indicating general acceptance of the stability claims. The design for long-term stability was not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C37",
+      "C104",
+      "C105"
+    ],
+    "result": "Pynapple is built around preprocessed data and enables interoperability across analysis pipelines following FAIR principles. Once data are loaded into the framework, the same code can analyze different datasets, and the package can be used independently of the I/O layer for on-the-fly analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not question these design assumptions and implicitly accepted them by approving the overall framework. The emphasis on versatility and ability to handle multiple data types aligns with acceptance of these interoperability claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C38",
+      "C111",
+      "C112"
+    ],
+    "result": "Compared to other neuroscience software with rigidly defined objects and data structures, Pynapple offers a more flexible working environment that can accommodate new data types and task designs while remaining accessible as user requirements change.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accepted these comparative claims by emphasizing Pynapple's flexibility and versatility as strengths. The recognition that the package addresses 'a key need in the community' and provides advantages over existing approaches suggests acceptance of these comparisons.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C42",
+      "C113",
+      "C114",
+      "C115"
+    ],
+    "result": "Pynapple has limitations including being Python-only (requiring transition for MATLAB/Julia users), potential challenges for users unfamiliar with object-oriented programming, and Python's inherent speed limitations. These are addressed through detailed documentation with examples, and speed improvements are under development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged these limitations implicitly by not raising additional concerns and noting that 'the revised version of the paper does a very good job of addressing previous concerns.' The authors' acknowledgment of limitations and mitigation strategies was accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C43",
+      "C118",
+      "C119"
+    ],
+    "result": "Future plugin libraries will include an automated datalogger, online visualizer, and parallel computing package to address current limitations while maintaining Pynapple's stability by developing these as standalone packages.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge these future development plans. The acceptance of the overall framework and recognition of its 'potential to become very valuable and foundational tools' suggests implicit acceptance of the development roadmap.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "Pynapple can handle diverse experimental paradigms including intracellular recordings, extracellular recordings in freely moving animals, calcium imaging in head-fixed animals, and recordings in non-human primates. This versatility was demonstrated using openly available datasets from multiple sources.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed the evidence was 'compelling' with the examples provided and recognized the package's ability to handle 'neural and behavioral data types.' The demonstration across diverse datasets was implicitly accepted as evidence of versatility.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C72",
+      "C73",
+      "C74",
+      "C97",
+      "C99",
+      "C101"
+    ],
+    "result": "Pynapple provides a common framework for neuroscience data analysis that supports open and reproducible code, enables community collaboration, and is accessible to most systems neuroscientists. The framework supports the complete path from exploratory analysis to pipeline development and result replication.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly stated this 'represents a valuable contribution to the field' and that 'Pynapple and Pynacollada have the potential to become very valuable and foundational tools for the analysis of neurophysiological data.' The community value and accessibility were recognized as key strengths.",
+    "result_type": "MAJOR"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C83",
+      "C19",
+      "C49",
+      "C50"
+    ],
+    "result": "The authors developed a 2D Newtonian rigid body chain model (ElegansBot) of C. elegans locomotion using damped torsional springs to represent muscles and anisotropic Stokes friction, with body angles from experiments as input.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the model's simplicity and utility but raise concerns about its novelty and justification. One reviewer notes 'the overall novelty of the approach is questionable' and cites a functionally similar 2012 model (Majmudar) not discussed by the authors. Another reviewer questions modeling '3-dimensional turning behavior with a 2-dimensional model without sufficient justification.' The editor states the model 'provides a compromise and starting point' but notes claims of improvement over existing models are 'incomplete.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "ElegansBot simulations of crawling and swimming reproduce experimentally observed velocities (0.208 mm/s crawling, 0.223 mm/s swimming) and force distribution patterns, showing diagonal body parts generate thrust during crawling and C-shaped bending generates momentum during swimming.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these basic locomotion results. One reviewer states 'The model reproduces experimental movement data using realistic physical parameters (e.g. drags, forces, etc)' and notes 'The matching of speeds (though requiring adjusted drag coefficients) is a strength.' The crawling and swimming simulations are treated as validation of the model's basic functionality rather than questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C71",
+      "C72"
+    ],
+    "result": "ElegansBot reproduces complex behaviors including omega-turns and delta-turns from experimental videos, accurately replicating trajectories and revealing that worms gain significant propulsion from deep bend regions during turns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on the turning behavior results. One reviewer identifies 'applying a biomechanical model to omega-turn behaviors' as a strength and notes 'the increase in power during omega turns is one of the more novel results.' However, the editor critiques 'modeling a 3-dimensional turning behavior with a 2-dimensional model without sufficient justification,' and another reviewer notes 'the worm touches itself during such turns, and even crosses over itself in delta turns, and so the estimated drag coefficients and the resultant mechanical forces are likely incorrect.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C40"
+    ],
+    "result": "Power calculations during escaping behavior and delta-turns show the worm produces 2.62-7.85 times more power during backward locomotion and turning compared to initial forward locomotion, with deep bend regions experiencing 2-4 times greater frictional forces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the power analysis as novel but question its predictive value and validation. One reviewer states 'the increase in power during omega turns is one of the more novel results' but also notes 'the forces calculated and the variation of parameters could be of interest, but other methods derived from kinematics could provide similar results. It is unclear what the predictive power of the model is.' Another reviewer states the paper 'lacks evidence of numerical validation or comparison with the results and tools in the literature' and questions whether 'the breakdown of drag forces and torque distributions' can be validated against empirical measurements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C58"
+    ],
+    "result": "Unlike previous models that eliminated inertia, ElegansBot includes inertial effects, allowing calculations in low-friction environments where inertia is significant.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer explicitly affirms this as a strength, stating 'The model is predictive (semi?) as shown in the liquid to solid gait transition' and noting the model's ability to handle various friction coefficients. The inclusion of inertia is treated as a methodological improvement that enables broader applicability of the model.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C68"
+    ],
+    "result": "The model required friction coefficients reduced by a factor of 100 from previously published values to accurately reproduce experimental trajectories for omega-turns and delta-turns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "A reviewer directly challenges this finding, stating 'a justification of why the drag coefficients had to be changed by a factor of 100 should be explored' and questions whether 'changes in hydration level likely to produce a 100-fold change in drag? or something more interesting/subtle within the model producing the discrepancy?' This suggests the reviewer views the large adjustment as potentially indicating a problem with the model rather than a validated finding about experimental conditions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "The authors propose ElegansBot could be used for kinetic analysis of behaviors, calculating energy expenditure, recovering trajectories from body angles alone, connecting neural circuit models to behavior, and analyzing motion of other rod-shaped animals or robots.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge potential utility but question the model's predictive power and novelty. One reviewer states 'The model itself may be a useful implementation to other researchers, particularly owing to its simplicity' and notes it is 'likely adaptable to modification and addition of control circuits.' However, the editor concludes 'the results of the application of the model to previously unstudied behaviors are primarily qualitative and do not produce new predictions,' suggesting the proposed applications lack demonstrated predictive value.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C80"
+    ],
+    "result": "The authors claim that to their knowledge, no prior kinetic model reproduced complex C. elegans locomotion including all modes (forward, backward, turning) from experimental observations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "A reviewer directly challenges this claim, stating 'the overall novelty of the approach is questionable. A functionally similar approach was developed in 2012 to describe worm locomotion in lattices (Majmudar, 2012, Roy. Soc. Int.), which is not discussed and would provide an interesting comparison and needed context.' The reviewer also notes 'Other modeling approaches do take experimental body kinematics as inputs and use them to produce force fields, however, they are not cited or discussed,' indicating the literature review is incomplete.",
+    "result_type": "MAJOR"
+  }
+]

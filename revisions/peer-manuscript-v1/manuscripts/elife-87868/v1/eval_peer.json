@@ -1,0 +1,178 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "result": "SCA-seq is a novel method that uses methyltransferase labeling (EcoGII or M.CviPI) to mark accessible chromatin, preserves this information as methylation marks, and captures high-cardinality genome conformation through proximity ligation, providing more multi-omics information than comparable techniques like Trac-loop, Hi-CAR, and NicE-C.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Both reviewers explicitly acknowledge the development of SCA-seq as a valuable multi-omics method. The first reviewer states 'Most of the conclusions are supported by convincing data' and that 'SCA-seq has the potential to become a useful tool.' The second reviewer confirms that 'as a combination of NanoNome/SMAC-seq/Fiber-seq and Pore-C/MC-3C, SCA-seq is one step forward' and that it is 'a valuable addition to the toolsets of multi-OMIC long-read sequencing mapping.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "result": "The manuscript reports technical optimization findings showing that m6A modifications from EcoGII impair restriction enzyme activity, while M.CviPI with DpnII provides unbiased digestion, making M.CviPI the preferred choice for SCA-seq.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique these methodological optimization claims. The second reviewer acknowledges the method uses 'M.CviPI DNA methyltransferase to treat chromatin' without raising concerns about the enzyme choice or the technical rationale provided. The absence of criticism combined with overall positive assessment suggests acceptance of these technical details.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "result": "SCA-seq generated high-quality sequencing data (129.94 Gb, 36.9× coverage) with accurate methylation calling validated by WGBS, achieving AUC values of 0.908 for CpG and 0.984 for GpC, with low background GpC methylation (1.8%) and significant enrichment in treated samples.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer explicitly states 'The QC metrics appear to be good,' directly affirming the quality of the sequencing data and validation approaches. The first reviewer notes that 'Most of the conclusions are supported by convincing data,' which encompasses these technical validation results. No concerns are raised about data quality or methylation calling accuracy.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "result": "SCA-seq demonstrates comparable chromatin accessibility detection to gold-standard methods (ATAC-seq/DNase-seq), with 80% peak overlap, sensitivity of 0.73, specificity of 0.91, and expected patterns around CTCF binding sites and TSSs correlating with gene expression.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer explicitly confirms the validation, stating the authors 'performed benchmark analyses testing the performance of SCA-seq in generating each data module (open chromatin and 3D genome)' and that 'The QC metrics appear to be good.' The first reviewer's statement that 'Most of the conclusions are supported by convincing data' encompasses these chromatin accessibility validation results. No specific concerns are raised about the accessibility measurements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "result": "SCA-seq captures multiplex chromatin interactions with median segment length of ~700 bp, showing that 75.1% of contacts are >200 kb, with 14.7% of reads containing 2 segments and 5.4% containing >5 segments, resolving more high-cardinality and distal interactions than Trac-loop and HiCAR.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer explicitly acknowledges that SCA-seq is 'highly relevant to a few previously reported long read sequencing technologies' including 'Pore-C and MC-3C have been reported to use long read sequencing to map multiplex chromatin interactions.' The reviewer confirms the method can 'obtain chromatin accessibility, methylation, and 3D genome information at the same time' without raising concerns about the multiplex interaction data. The first reviewer's positive overall assessment supports these findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "SCA-seq shows comparable performance to Hi-C and pore-C in genome organization analysis, with similar false positive rates, reproducibility (correlation ~0.94 between replicates), and moderate correlations with Hi-C for eigenvector (0.91) and insulation scores (0.84), successfully identifying over 105 million ligation junctions and 492 million virtual pairwise contacts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer explicitly states that the authors 'performed benchmark analyses testing the performance of SCA-seq in generating each data module (open chromatin and 3D genome)' and concludes 'The QC metrics appear to be good.' The first reviewer affirms that 'Most of the conclusions are supported by convincing data.' Neither reviewer raises concerns about the comparison with Hi-C or the correlation values reported, suggesting acceptance of these validation results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "result": "SCA-seq resolves CTCF binding footprints (~50 bp inaccessible regions) and demonstrates that CTCF binding results in higher cardinality and more distal interactions than non-CTCF binding regions, with enzyme labeling efficiency of 79-88%.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique these findings about CTCF binding patterns. The second reviewer's acknowledgment that SCA-seq successfully generates '3D genome information' and the first reviewer's statement that 'Most of the conclusions are supported by convincing data' implicitly support these specific biological findings. The absence of criticism regarding these technically sophisticated observations suggests acceptance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+    ],
+    "result": "SCA-seq reveals heterogeneous chromatin accessibility in spatial interactions, showing that 62.2% of concatemers are hybrid (containing both accessible and inaccessible segments), with hybrid concatemers accumulating at TAD boundaries, containing more distal connections, and enriched for enhancer/promoter elements compared to inaccessible concatemers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer states 'Most of the conclusions are supported by convincing data' and that 'SCA-seq has the potential to become a useful tool to the scientific communities to interrogate genome structure-function relationships,' which directly encompasses these novel findings about spatial heterogeneity. The second reviewer confirms SCA-seq is 'a valuable addition to the toolsets' without raising concerns about these biological interpretations. These findings represent key novel insights enabled by the method.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C42"
+    ],
+    "result": "Analysis of enhancer-promoter contacts shows that 30.3% are accessible-accessible, 18.5% are accessible-inaccessible, and 51.2% are inaccessible-inaccessible, with accessible enhancer/promoter contact frequency highly correlated with gene expression, though 51.2% of interactions are independent of accessibility status.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer's statement that 'SCA-seq has the potential to become a useful tool to the scientific communities to interrogate genome structure-function relationships' directly supports these findings linking chromatin structure to gene regulation. The second reviewer's confirmation that this is 'a valuable addition to the toolsets of multi-OMIC long-read sequencing mapping' encompasses acceptance of these regulatory insights. No concerns are raised about these biological interpretations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "SCA-seq analysis of orphan CpG islands (oCGIs) reveals that 60% tether regulatory elements (enhancers, CTCFs, promoters), with oCGIs preferentially interacting with CTCF and promoters (p < 2.6×10⁻¹⁶), showing lower CpG methylation and higher accessibility, though CpG methylation on oCGIs is only weakly correlated with promoter accessibility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer's statement that 'Most of the conclusions are supported by convincing data' and that SCA-seq can help 'interrogate genome structure-function relationships' encompasses these novel findings about oCGI function. The second reviewer's confirmation that this is 'a valuable addition to the toolsets' without raising specific concerns about these biological interpretations suggests acceptance. These represent novel biological insights enabled by the multi-omics capabilities of SCA-seq.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "The manuscript discusses technical limitations and considerations of SCA-seq, including cost (~$1300 per 40× sample), requirement for R9.4.1 chip, moderate correlation with Hi-C (0.91 and 0.84 for eigenvector and insulation scores), and resolution differences (700 bp for conformation vs 200 bp for accessibility).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these technical specifications and limitations. The second reviewer's statement that 'The QC metrics appear to be good' and acknowledgment of the method as 'a valuable addition' despite these stated limitations suggests acceptance. The first reviewer's overall positive assessment ('Most of the conclusions are supported by convincing data') indicates these limitations do not undermine the method's value.",
+    "result_type": "MINOR"
+  }
+]

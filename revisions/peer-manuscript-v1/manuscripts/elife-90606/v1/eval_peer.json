@@ -1,0 +1,166 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C17",
+      "C29",
+      "C30",
+      "C31",
+      "C47"
+    ],
+    "result": "qFit is an automated computational strategy that improves model quality, as demonstrated by superior Rfree and R-gap metrics. The qFit model has lower Rfree values for 76% of structures (109/144), with an average absolute decrease of 0.6% (median deposited: 18.1%, median qFit: 17.5%). qFit models have similar R-gap values compared to deposited models (mean: 3.0% for both), indicating no overfitting.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge qFit's performance improvements. Reviewer 1 notes 'careful and extensive analysis of qFit's performance over a variety of metrics,' Reviewer 2 states 'qFit improves the quality of refined structures at resolutions better than 2.0 Å,' and Reviewer 3 acknowledges the results support the authors' conclusions. The Rfree improvements and lack of overfitting (similar R-gap) are accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C71",
+      "C72"
+    ],
+    "result": "qFit substantially increases the number of multiconformer residues compared to deposited models. Only 2.9% of residues in deposited models were multiconformers versus 40.7% in qFit models. The vast majority (92.5%) of multiconformer residues in qFit models have only two alternative conformations. qFit identifies new rotamers and potential coupled motions, as exemplified by the Pyrococcus horikoshii fibrillarin structure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept that qFit detects more alternative conformations than deposited models. Reviewer 2 notes 'the algorithm is well designed and does not introduce spurious or unnecessary conformational heterogeneity,' and Reviewer 3 acknowledges this addresses 'automation of construction of multiple conformations.' The specific examples and quantification are not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "qFit models show improved geometry metrics compared to deposited models, including better MolProbity scores (1.27 median deposited vs. 1.09 median qFit, p=0.006), bond lengths (0.010 Å vs. 0.007 Å, p=0.021), bond angles (1.30° vs. 0.91°, p=3.79e-16), and clashscores (2.50 vs. 1.80, p=0.0028).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the geometry improvements. Reviewer 2 explicitly states 'qFit improves the quality of refined structures...in terms of...geometry,' and Reviewer 3 notes 'Improvement of the model geometry is a good choice' as validation. The statistical significance and specific metrics are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C48"
+    ],
+    "result": "Using synthetic data from the ultra-high-resolution SARS-CoV-2 Nsp3 macrodomain structure (PDB: 7KR0), qFit demonstrates consistent performance in capturing single-conformer residues across resolutions but shows a drop-off in detecting alternative conformations beyond ~1.8–2.0 Å resolution. qFit can reliably recapitulate manually modeled alternative conformations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the resolution dependence findings. Reviewer 1 notes the 'global and case-by-case assessment of qFit performance at different data resolution cutoffs,' and Reviewer 2 states 'the authors observe a gradual loss of ability to correctly infer alternate conformations as resolution degrades past 2 Å.' The validation approach and conclusions are not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C18",
+      "C45",
+      "C46",
+      "C62",
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "result": "qFit has been updated to handle cryo-EM data with new features including electron scattering factors, removal of bulk solvent values, and adjusted occupancy thresholds. In eight high-resolution cryo-EM structures, qFit increased multiconformer residues from 8.21% (deposited) to 39.6%, and correctly modeled 77% of residues in the apoferritin structure (PDB: 7A4M).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the cryo-EM application, they express concerns about validation. Reviewer 2 notes 'the analysis of its performance is more limited due to a limited number of high-resolution test cases and less standardization,' and Reviewer 3 states there is 'insufficient validation of the models when no discrete alternative conformations are visible.' The small sample size (8 structures) and lack of standardization limit confidence in these results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "qFit requires both high-resolution maps (generally better than ~2 Å) and well-refined input structures (generally Rfree below 20%) to perform optimally. 24% of qFit models had worse Rfree than deposited models, with the majority of these having deposited Rfree over 20%, suggesting qFit is best employed at a late stage of modeling.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these limitations. Reviewer 1 notes 'the careful discussion of the limitations of qFit' and that the manuscript 'serves as a very useful guide for users in evaluating if and when qFit should be applied.' The resolution and input quality requirements are acknowledged as appropriate constraints.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C52"
+    ],
+    "result": "The lack of consistent map handling, validation, and metrics with cryo-EM structures is a major impediment to further development of qFit for cryo-EM. Only 8 out of 22 structures with depositor-provided resolution better than 2 Å have EMDB-calculated resolution better than 2 Å. Disparities exist in how cryo-EM maps are sharpened and masked.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge these cryo-EM challenges. Reviewer 2 states 'I found the section on cryo-EM particularly enlightening...because it clearly explains the hurdles towards this becoming common practice, including lack of uniformity in reporting resolution, and differences in map and solvent treatment.' This discussion of limitations is viewed as a strength rather than weakness.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C7",
+      "C55",
+      "C66",
+      "C67",
+      "C68"
+    ],
+    "result": "qFit produces multiconformer models compatible with standard software and refinement pipelines. Models can be manually modified in major model building software (e.g., Coot) and further refined using standard pipelines (e.g., Phenix, Refmac, Buster). qFit has switched to open-source CVXPY solver and outputs restraint files for group occupancy refinement.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 explicitly requests clarification: 'It would be helpful to add some guidance on how/whether qFit models can be further refined afterwards in Coot, Phenix, ..., or whether these models are strictly intended as the terminal step in refinement.' While the manuscript states compatibility, the reviewer's request suggests this was not sufficiently clear or demonstrated.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27"
+    ],
+    "result": "The qFit algorithm samples backbone conformations, side-chain dihedral angles, and B-factors for each residue, using mixed quadratic programming (MIQP) and Bayesian information criteria (BIC) to select parsimonious multiconformer models. The algorithm includes specific sampling procedures for backbone translation, aromatic angle sampling, and dihedral angle sampling.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the algorithm description, Reviewer 2 notes a weakness: 'the paper does not provide a comparison to previous iterations of the software or quantitation of the effects of these specific improvements, such as whether scoring is improved by the BIC...whether sampling of B factors helps.' Reviewer 3 states 'there is no information about how sharply [BIC] identifies the best model, how much it changes between the initial and final models.' The algorithmic improvements are described but not sufficiently validated.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C58",
+      "C59",
+      "C60",
+      "C61"
+    ],
+    "result": "The test dataset consisted of 144 high-resolution (1.2–1.5 Å) X-ray crystallography structures from the PDB, representing single-chain proteins with no ligands or mutations, maximum 30% sequence identity, and 72 different folds based on CATH classification.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 questions the dataset selection: 'The exclusion of structures containing ligands and multichain protein models in the validation of qFit was puzzling since both are very common in the PDB. This may convey the impression that qFit cannot handle such use cases.' The reviewer requests explanation of 'why these would be excluded from analysis here.' This suggests the dataset may not be representative of typical use cases.",
+    "result_type": "MINOR"
+  }
+]

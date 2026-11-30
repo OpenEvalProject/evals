@@ -1,0 +1,125 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C38",
+      "C39",
+      "C40",
+      "C73"
+    ],
+    "result": "The neural network emulator achieved high accuracy in the forward problem for normal action potentials on synthetic data (dataset #2), with an average RMSE of 0.47 mV and maximum RMSE of 1.5 mV across 104 emulated APs completed in 0.6 seconds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirmed this finding. The editor noted 'evidence supporting the conclusions is convincing' and Reviewer 2 stated 'the authors demonstrate that their neural network emulator can be used to accelerate pharmacological studies' and praised the 'large and high-quality dataset' used for training. No concerns were raised about the forward problem accuracy on normal APs.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C57",
+      "C74"
+    ],
+    "result": "The emulator demonstrated capability to handle discontinuities by emulating abnormal action potentials with early afterdepolarizations (EADs), achieving 72.5% sensitivity, 94.9% specificity, and 90.8% overall accuracy in EAD classification, with an average RMSE of 14.5 mV for EAD APs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this as a key strength. Reviewer 1 noted this addresses 'an area that many in the cardiac simulation community will be interested in' and acknowledged the emulator's ability to handle EADs. The editor emphasized this as evidence the conclusions are 'convincing.' The capability to account for discontinuities was recognized as 'a major advantage over existing emulation strategies' without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C61",
+      "C72"
+    ],
+    "result": "The neural network emulator achieved a massive computational speed-up of more than 1000-fold compared to the traditional simulator, with single AP emulation taking 1.2 ms on GPU versus 293 seconds (or 30 seconds with adaptive solvers) for simulation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raised significant concerns about the context-dependent nature of the speed-up, noting 'the reported speedup critically depends on the number of beats in the simulation' and that 'the speedup appears to be relatively marginal when a single beat is simulated versus emulated.' While acknowledging the authors 'addressed well' the speedup communication in revision, the reviewer concluded 'the range of tasks where the emulator provides a major advance is relatively narrow, particularly given the relatively limited need for further speedup compared to simulations.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C46",
+      "C47",
+      "C50",
+      "C51",
+      "C75"
+    ],
+    "result": "The inverse problem on synthetic data achieved high accuracy with control and drugged APs fitted at average RMSE of 0.8 mV, and pharmacological parameters estimated with RMSE ≤0.22, though accuracy varied across parameters with smallest errors for GKr and largest for GKs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these synthetic inverse problem results without challenge. Reviewer 2 noted the emulator 'can be used to quickly and accurately predict the effects of drugs on the AP' and the editor stated the evidence is 'convincing.' The variation in accuracy across parameters was acknowledged as related to parameter identifiability without disputing the overall high accuracy claim.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C56",
+      "C58",
+      "C59",
+      "C60"
+    ],
+    "result": "The inverse problem on experimental data showed limited success with only 50% of pharmacological parameters successfully estimated when compared to CiPA distributions, with all GKs parameters successful but all GK1 parameters unsuccessful. The authors attribute inaccuracies to the mismatch between training on single cardiomyocyte data while testing on small tissue preparations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers expressed mixed views on these results. Reviewer 1 'particularly enjoyed the discussion of the not always amazing results' and commended the authors' transparency, but questioned whether 'the difference between small tissue preps and single cells...will be that vast beyond the AP peak potential.' Reviewer 2 noted this as a weakness, stating 'the estimation of pharmacological parameters very challenging and led to particularly large inaccuracies' and called for 'further validation.' The editor also identified this as an area for improvement through 'validating the neural network emulators against extensive experimental data.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C62",
+      "C63"
+    ],
+    "result": "The continuous nature of the emulator enables flexible features including emulation at any desired temporal resolution and accounting for timing offsets without retraining.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These technical capabilities were not questioned by reviewers. Reviewer 1 praised the 'well-designed study' and 'transparency of methods description' without raising concerns about these claimed features. The capabilities follow logically from the emulator architecture described.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "The study has several acknowledged limitations: the emulator uses only maximum conductances as inputs (though these explain much AP variability), drug-target interactions are simplified through conductance scaling, only single stimulation protocol data were used, and the number of drugs/concentrations in experimental validation was limited.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed these as legitimate limitations. Reviewer 1 noted 'the scope for acceleration of single cell simulations is not vast' and 'the range of tasks where the emulator provides a major advance is relatively narrow.' The editor called for improvement through 'validating the neural network emulators against extensive experimental data,' implicitly supporting the limitation about limited experimental validation. The authors' transparent acknowledgment of limitations was praised.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C76"
+    ],
+    "result": "The findings collectively underscore the potential of neural network emulators to improve efficiency in future quantitative systems pharmacology studies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers supported this overall conclusion with qualifications. The editor stated the work 'will be of broad interest to scientists working in cardiac simulation and quantitative system pharmacology.' Reviewer 1 concluded the study 'is likely to stimulate further development in the direction of computationally efficient emulation' despite noting limitations. Reviewer 2 stated 'the potential benefits of neural network emulation for pharmacological studies are significant' and the work 'has the potential to revolutionize the way that pharmacological studies are conducted.'",
+    "result_type": "MAJOR"
+  }
+]

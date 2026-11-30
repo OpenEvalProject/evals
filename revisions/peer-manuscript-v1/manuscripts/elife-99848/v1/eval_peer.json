@@ -1,0 +1,182 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C22",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74"
+    ],
+    "result": "The authors created a fully human-annotated mesoSPIM dataset containing 2,632 neurons from mouse neocortex, claimed to be the first human-annotated ground truth 3D data from mesoSPIM samples. The dataset was derived from CLARITY-cleared TPH2-tdTomato mouse tissue acquired with mesoSPIM at 0.63X zoom with 561 nm excitation, cropped to somatosensory and visual cortex regions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states this is 'an important work' that is 'tested on an annotated dataset,' affirming the dataset's value. No reviewer challenges the dataset creation, quality, or the claim that it is the first of its kind. The work is described as offering value 'to a wide variety of laboratories,' implicitly accepting the dataset contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C4",
+      "C23",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C77",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C104",
+      "C105"
+    ],
+    "result": "The authors developed WNet3D, a novel 3D self-supervised learning method inspired by WNet, with modifications including full 3D architecture, SoftNCuts loss, weighted loss summation, and reduced parameters. They also developed supervised models (SwinUNetR transformer and SegResNet CNN) and packaged everything in CellSeg3D, a Python package with napari plugin and Jupyter notebook support.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor describes the work as presenting 'a self-supervised method for the segmentation of 3D cells' that is 'conveniently packaged as a Napari plugin,' directly affirming the method development and software contribution. The segmentation method is characterized as 'solid,' indicating acceptance of the technical approach. No reviewer challenges the method development or software implementation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C9",
+      "C34",
+      "C35",
+      "C36",
+      "C41",
+      "C43",
+      "C44",
+      "C47",
+      "C56",
+      "C57"
+    ],
+    "result": "WNet3D trained without ground truth labels achieves performance on par with state-of-the-art supervised methods. The pretrained WNet3D achieved 0.81±0.004 F1-Score with artifact filtering and 0.74±0.12 without filtering. In low data regimes (10% training data), WNet3D (0.74±0.02) performed on par with top supervised model SwinUNetR (0.78±0.07) and showed no significant difference from best supervised models statistically.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the editor states the method 'compares favorably to other learning-based methods,' Reviewer 2 raises significant concerns: 'CellPose and StarDist perform poorly in all the experiments performed by the authors. In almost all cases they underperform Otsu thresholding.' The reviewer notes this 'contradicts the collective expertise of the community' and suggests 'these methods were not trained in an optimal way,' questioning whether the comparison fairly demonstrates WNet3D's superiority. The reviewer emphasizes 'the reported results should by no means be taken as a fair assessment of the capabilities of StarDist or CellPose.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C42",
+      "C45",
+      "C46"
+    ],
+    "result": "Supervised models (SwinUNetR and SegResNet) showed comparable instance segmentation performance to Cellpose and StarDist on held-out test data, with SwinUNetR performing best. With 80% training data, SwinUNetR achieved 0.83±0.01 F1-Score. Statistical tests showed significant differences in model performance (Kruskal-Wallis H=49.21, p=2.06e-08).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The editor acknowledges the method 'compares favorably to other learning-based methods,' but Reviewer 2 challenges the validity of these comparisons, stating that Cellpose and StarDist 'perform poorly in all the experiments' and 'underperform Otsu thresholding,' which 'contradicts the collective expertise of the community.' The reviewer suggests the supervised baselines may not have been optimally trained, casting doubt on whether the reported superior performance of the authors' models reflects true capabilities.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C58"
+    ],
+    "result": "WNet3D was benchmarked on three additional 3D datasets (Platynereis-ISH-Nuclei, Platynereis-Nuclei, and Mouse-Skull-Nuclei) with varying cell sizes, densities, and imaging modalities. The pretrained WNet3D model (trained only on mesoSPIM) was tested zero-shot on these datasets, showing strong performance especially on the challenging Mouse Skull dataset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The editor states the method is 'tested on an annotated dataset' (plural implied by 'four datasets' mentioned elsewhere), but Reviewer 2's concerns about poor Cellpose/StarDist performance extend to these benchmarks: 'In almost all cases they underperform Otsu thresholding, which is in most cases on par with the WNet results (except for \"Mouse Skull Nuclei CBG\").' This suggests the generalization claims may be overstated if baseline comparisons are problematic.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C63"
+    ],
+    "result": "WNet3D can be used for active learning by generating 3D labels that can be corrected and used to train supervised models. A SwinUNetR trained using WNet3D-generated labels achieved performance nearly as good as a fully supervised model (no significant difference, Kruskal-Wallis H=4.91, p=0.085).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes the work offers 'the possibility of eliminating time-consuming data labeling to speed up quantitative analysis,' which aligns with the active learning workflow. No reviewer challenges this specific finding about using WNet3D for pseudo-labeling and subsequent supervised training.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C48",
+      "C61",
+      "C62"
+    ],
+    "result": "WNet3D has limitations: as a self-supervised method, it cannot inherently discriminate cells from artifacts (having no notion of a 'cell'), requires fine-tuning of threshold parameters, and excels in samples with sufficient signal-to-noise separation (clearly visible nuclei).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 requests clarification about whether 'Otsu thresholding baseline was given the same post-processing as the WNet3D,' noting that 'post-processing (or artifact removal) seems to have a substantial impact on accuracy.' This implicitly acknowledges the artifact limitation discussed by the authors. No reviewer disputes these stated limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "The Voronoi-Otsu method was used for instance segmentation in benchmarks. StarDist was retrained using default parameters, and Cellpose was retrained without pretrained weights (no suitable pretrained model was found), with optimal parameters determined through tuning (cell probability threshold of -9 for Cellpose).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 directly challenges the training approach: 'Perhaps these methods were not trained in an optimal way. Seems unlikely that it is not possible to get much better CellPose or StarDist models for these tasks (current versions are on par or much worse than Otsu!).' The reviewer notes having 'applied both of these models successfully in similar settings' and suggests 'it seems unlikely that the developers of CellPose or StarDist would obtain similarly poor scores on the same data.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C8"
+    ],
+    "result": "Model performance was benchmarked across four diverse datasets: the mesoSPIM dataset, Platynereis-ISH-Nuclei confocal, Platynereis-Nuclei light-sheet, and Mouse-Skull-Nuclei confocal datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly states the method is 'tested on an annotated dataset' and mentions 'four datasets' in the review summary. Reviewer 1 confirms 'The manuscript now compares the WNet3D quantitatively against other methods on all four datasets,' listing them specifically. This comprehensive benchmarking is accepted by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C97",
+      "C98"
+    ],
+    "result": "As a demonstration, the authors used BrainReg to align a c-FOS mouse brain sample to the Allen Brain Atlas, then selected brain regions using CellSeg3D and ran model inference.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This application demonstration is not challenged by any reviewer. It serves as a practical example of the workflow and is consistent with the editor's statement that the work will be 'of interest to a wide variety of laboratories analysing fluorescently labeled images.'",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,320 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C67",
+      "C85",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "The study utilized the UK Biobank dataset comprising ~500,000 participants and over 3000 phenotypes spanning multiple organ systems. The authors acknowledge the dataset has limitations including non-random participant selection and missing data points (~15% of participants missing at least one measurement), which required exclusion of individuals missing >15 data points.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge 'the Biobank data used here are not designed for this current study, so there are many limitations for model development using these data, e.g., missing data points' but note 'this is a common caveat for human studies and has been discussed by the authors.' The transparent discussion of limitations was viewed positively.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C89",
+      "C90",
+      "C101",
+      "C106",
+      "C107",
+      "C108"
+    ],
+    "result": "The mathematical model predicts chronological age most accurately when incorporating physiological traits from multiple organ systems (requiring only 9-11 PLS components), with the most valuable phenotypes being FVC and blood pressure. Phenotypes clustered by organ system (e.g., kidney markers, cardiovascular markers), demonstrating the systemic nature of aging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised this finding, stating 'this mathematical model can best predict age when all different organ and physiological systems are sampled. This finding makes sense in general, but can be, and have been, neglected when people use molecular markers to predict age.' They viewed this as providing 'valuable guidelines for future experimental design.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "The ΔAge metric (difference between predicted biological age and chronological age) predicts mortality risk equivalently to chronological age, with one year of ΔAge carrying the same mortality risk as one chronological year. Individuals predicted to be biologically younger had lower subsequent mortality and longer-lived parents, despite mortality data not being used in model development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the results 'convincing, utilizing comprehensive data-driven approaches.' The validation through mortality prediction and parental lifespan correlation, without using mortality data in training, strengthens confidence in the model. No specific concerns were raised about these mortality findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "result": "ΔAge shows robust correlation with parental age at death (p<10⁻³¹ to 10⁻⁶⁸), with biologically younger individuals having longer-lived parents, consistent with previous research showing parent-offspring lifespan correlations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as part of the 'convincing' results. The correlation with parental lifespan provides independent validation of the biological age metric, and reviewers raised no concerns about this analysis.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "Environmental factors correlate with ΔAge in expected directions: wealth positively correlates with youthfulness, smoking correlates with older biological age, and education level shows the strongest association (p<10⁻²⁰⁰) with effect size (-1.51) exceeding wealth (-0.81) or birthplace (-0.13). Specific alcohol types (beer/cider vs. champagne/wine) show differential associations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the comprehensive environmental factor analysis convincing and noted the study 'reveals new factors potentially affecting aging.' The confirmation of expected associations (wealth, smoking) alongside novel findings strengthens the model's validity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C63",
+      "C97"
+    ],
+    "result": "Computer gaming frequency was the second strongest behavioral trait associated with ΔAge (effect size -2.2, p=4×10⁻⁸), with the association remaining significant when controlling for age and across all cluster-dropout models, suggesting it reflects whole-body biological age rather than specific cognitive phenotypes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly noted the study 'reveals new factors potentially affecting aging' and found the results convincing. The computer gaming association represents a novel finding that survived multiple sensitivity analyses, though reviewers did not specifically comment on this particular finding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C95",
+      "C96"
+    ],
+    "result": "GWAS identified 9 loci in males and 25 in females associated with ΔAge (threshold 10⁻⁹), with four loci shared between sexes including HLA, APOE/TOMM40/APOC, CST3, and a locus containing NRBF2/JMJD1C/TATDN1P1. Two loci (APOE and HLA) were previously associated with longevity, validating the approach.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the genetic analysis convincing and noted it identified 'known as well as new factors that may influence human aging.' The replication of known longevity loci (APOE, HLA) alongside novel findings was viewed positively as validation of the method.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C53",
+      "C54"
+    ],
+    "result": "Genetic heritability of ΔAge was ~11% for females and ~10% for males, similar to previously estimated heritability of human longevity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these heritability estimates as part of the comprehensive genetic analysis. The consistency with previous longevity heritability estimates supports the validity of ΔAge as an aging measure.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "GWAS signatures of ΔAge correlate with GWAS of some physiological parameters (e.g., FVC correlation 0.49±0.02, p=5×10⁻⁶⁵) but not others (e.g., creatinine 0.1±0.07, p=0.1), suggesting traits with correlated GWAS signatures may be drivers rather than mere biomarkers of aging. Genetic correlation with parental mortality GWAS was 0.39±0.03 (females) and 0.2±0.05 (males).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the comprehensive genetic correlation analysis convincing. The differential correlation patterns provide insight into which traits may causally influence aging versus serving as biomarkers, though reviewers did not specifically discuss this distinction.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C58",
+      "C59"
+    ],
+    "result": "Gene ontology analysis revealed the top enriched category was modulation of excitatory postsynaptic potential (~18-fold enrichment, adjusted p=0.046), suggesting the nervous system plays a particularly important role in systemic aging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers noted the study identified 'genes involved in synapse biology' as potentially influencing aging, viewing this as a novel finding. The strong enrichment of synaptic function genes was accepted as part of the convincing results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114"
+    ],
+    "result": "CST3 (encoding cystatin-C) showed the strongest association with ΔAge in the full model (effect size >0.4, p<10⁻⁸⁰), but this association disappeared when kidney function clusters were omitted or when cystatin-C levels were excluded from the model, suggesting cystatin-C is a marker rather than a driver of aging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the cluster-dropout analysis approach convincing for distinguishing markers from drivers. The CST3 example demonstrates the utility of this method, and reviewers raised no concerns about this interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "Particulate air pollution (PM10) associates with older biological age (p=1.6×10⁻⁹ for females), but this correlation drops below significance when lung function parameters are omitted (p=5×10⁻³), suggesting PM10 primarily affects pulmonary health rather than global aging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the cluster-dropout analysis as a valid method for distinguishing organ-specific from systemic effects. This example demonstrates the approach's utility, though reviewers did not specifically comment on the air pollution finding.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C15"
+    ],
+    "result": "Longitudinal validation in ~13,000 participants assessed twice (4-12 year intervals) showed significant correlation of ΔAge between assessments (R²~0.6, p<10⁻²⁵⁵), supporting the robustness of the biological age measure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged the authors 'improved the manuscript by adding discussion' of validation, though they noted 'there is no validation dataset to verify the proposed model' in an independent cohort. The longitudinal internal validation was accepted but external validation was identified as a limitation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C71",
+      "C72",
+      "C115"
+    ],
+    "result": "APOE genotype influences ΔAge at all ages including as young as 40 years, possibly due to effects on lipid homeostasis or inflammation rather than solely through Alzheimer's disease risk.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the APOE findings as part of the convincing genetic analysis. The age-stratified analysis showing effects even in young individuals provides insight into APOE's mechanism beyond disease susceptibility.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77"
+    ],
+    "result": "Comparison with other aging clocks revealed no overlap between GWAS results for clocks built via different modalities (retina, DNA methylation, physiological functions), but significant genetic overlap exists between phenotypic clocks. Five loci (APOB, PIK3CG, TRIB1, SMARCA4, APOE) were shared between the UKBB ΔAge model and NHANES biological age clock (p<10⁻⁸).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers found the overall results convincing, they specifically noted 'there is no validation dataset to verify the proposed model' and suggested 'it will be super useful and convincing if another biobank dataset containing those 12 traits can be applied to the current model.' The NHANES comparison provides some cross-cohort validation, but reviewers wanted more comprehensive external validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C82",
+      "C83",
+      "C102",
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "Three modeling approaches (PLS, GBM, linear regression) yielded similar results, with PLS and linear regression nearly identical (R²=0.99) and GBM slightly lower correlation (R²=0.87) likely due to imputation requirements. Top genetic loci (CST3, APOE, HLA, CPS1, PIK3CG, IGF1) were significant across all models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the comprehensive data-driven approaches convincing. The consistency across multiple modeling methods strengthens confidence in the findings, though reviewers did not specifically comment on this methodological comparison.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C84"
+    ],
+    "result": "A simplified model using 12 readily measured physiological traits captures ~87% of the full ΔAge model's performance, suggesting practical clinical and actuarial applications.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers specifically noted 'the authors suggested that human biological age can be predicted with a high accuracy using 12 simple physiological measurements. It will be super useful and convincing if another biobank dataset containing those 12 traits can be applied to the current model.' They view this as promising but requiring external validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R18",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "Several GWAS loci are associated with age-related diseases: HNF1A with diabetes and cancer, APOE with Alzheimer's disease and coronary heart disease.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these disease associations as part of the comprehensive genetic analysis. The identification of disease-associated loci validates the biological relevance of ΔAge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R19",
+    "claim_ids": [
+      "C68",
+      "C67"
+    ],
+    "result": "The study acknowledges important limitations: use of cross-sectional data (different ages represented by people born at different times) and assumption of constant aging rate for each individual.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the revision, stating 'the authors improved the manuscript by adding discussion of two main weaknesses about human data limitation and model validation.' The transparent acknowledgment of limitations was viewed positively.",
+    "result_type": "MINOR"
+  }
+]

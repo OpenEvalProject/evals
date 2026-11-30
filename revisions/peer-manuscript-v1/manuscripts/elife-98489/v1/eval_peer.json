@@ -1,0 +1,147 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C18",
+      "C19",
+      "C30",
+      "C31",
+      "C35",
+      "C36",
+      "C40",
+      "C41"
+    ],
+    "result": "The RTRBM successfully retrieves artificial neural assemblies and their temporal connections from simulated data, outperforming the RBM in terms of generalization error, pairwise moments, and time-shifted pairwise moments. The RBM recovers a non-diagonal weight matrix with spurious off-diagonal weights and cannot accurately capture time-shifted moments, while the RTRBM correctly identifies the diagonal structure and provides more accurate temporal predictions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises a critical concern about the comparison framework, noting that 'when considering synthetic data, they actually seem to compare with a \"standard\" RBM model' rather than the cRBM, which 'seems odd considering the overall narrative.' This inconsistency in the comparison strategy undermines the strength of the claims about RTRBM superiority on simulated data. While the data appears solid, the methodological choice is questioned as not aligning with the stated goals.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22",
+      "C49",
+      "C57",
+      "C59",
+      "C61",
+      "C79"
+    ],
+    "result": "Using transfer learning by initializing RTRBM weights with cRBM counterparts, the RTRBM successfully models temporal connections in whole-brain zebrafish data while maintaining localized neural assemblies with sparse weight distributions. The RTRBM improves reconstructive power compared to cRBM in terms of estimated moments and provides additional temporal information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 notes that 'the performance improvement by RTRBM compared to their cRBM is marginal' and questions the biological insights gained. Reviewer 3 explicitly challenges the performance claims, stating 'the performance comparison for the temporal dynamics of the hidden units actually suggests that the RTRBM (significantly) underperforms where the text says (Line 235f) it outperforms the cRBM model.' This direct contradiction between the manuscript claims and reviewer interpretation indicates significant uncertainty about the actual performance gains.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C52",
+      "C70",
+      "C80"
+    ],
+    "result": "The RTRBM identifies spatially localized clusters of neurons corresponding to hidden unit assemblies, providing a compact description of neural dynamics that decomposes into dynamical networks spanning brain areas.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 directly challenges this claim, stating 'whether the clusters shown in Figure 3E can indeed be described as \"spatially localized\" is debatable. Especially in view of clusters 3 and 4, this seems a stretch.' The reviewer argues that truly localized receptive fields should be 'contained in some small (compared to the overall size of the brain) or specific anatomical brain region,' which is 'clearly not the case here.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C29",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "The RTRBM did not reach the compositional phase in this study, and the use of dReLU hidden unit potentials was not analytically tractable. The cRBM-estimated assembly structure may contain an amalgam of static and dynamic connectivities.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 acknowledges this limitation, noting that 'the RTRBM model was initialised with the cRBM weight matrix to overcome the fact that RTRBM alone does not seem to converge to a compositional phase.' The authors transparently report this limitation, and reviewers accept it as a known constraint of the current approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C4",
+      "C67",
+      "C91"
+    ],
+    "result": "The original time-scale of assembly dynamics can be identified by estimating multiple RTRBMs at different temporal resolutions. Analysis on zebrafish data showed that Spearman correlation of important moments was highest at the natural sampling rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this methodological contribution. The down-sampling analysis in Figure 4 is presented as a technical validation, and no concerns are raised about this aspect of the work.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C68",
+      "C69"
+    ],
+    "result": "The RTRBM captures temporal dependencies between neural assemblies through temporal weights on hidden units, outperforming the stochastic-only cRBM in terms of generalization error and achieving more accurate representation of moments in time on both simulated and experimental data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 states the authors 'show solid evidence that the new model outperforms their earlier model,' but Reviewer 2 counters that 'the performance improvement by RTRBM compared to their cRBM is marginal.' Reviewer 3 identifies a specific contradiction in the performance claims. The mixed assessments and identified discrepancies indicate uncertainty about the magnitude and consistency of performance improvements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C26",
+      "C28",
+      "C24"
+    ],
+    "result": "The RTRBM maintains the interpretable and probabilistic features of the RBM while extending it to realize a combination of temporal sequences and stochastic exploration through recurrent connections that incorporate temporal dynamics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 affirms that 'this work introduces a new model for neural assembly activity' and that 'being able to capture temporal assembly dynamics is an interesting feature that goes beyond many existing models.' The conceptual framework and model architecture are accepted by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C71",
+      "C83",
+      "C84"
+    ],
+    "result": "Training of an RTRBM model can be completed in a few hours on current hardware, and the model introduces temporal dependencies in a constrained way that limits additional parameters to avoid overfitting.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these practical and methodological claims about computational efficiency and parameter constraints. These are treated as accepted features of the implementation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13"
+    ],
+    "result": "Background claims about cRBM capabilities, neural assemblies as computational units, light-sheet microscopy enabling whole-brain recordings, and the limitations of cRBM in capturing temporal dependencies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are background and contextual claims based on prior work and established knowledge. Reviewers do not challenge these foundational statements, treating them as accepted context for the study.",
+    "result_type": "MINOR"
+  }
+]

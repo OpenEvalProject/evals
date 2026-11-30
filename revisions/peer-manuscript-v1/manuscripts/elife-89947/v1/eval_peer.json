@@ -1,0 +1,127 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "The authors claim that DPP-based imputation methods (DPP-MICE and DPP-MissForest) and their deterministic variants (detDPP-MICE and detDPP-MissForest) improve downstream classification accuracy compared to baseline methods (MICE and MissForest) across 12 dataset experiments, with detDPP variants providing deterministic imputations that outperform both baseline and stochastic DPP methods in most cases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer states that 'the methods presented in this work provide modest yet consistent accuracy improvements for data classification tasks where certain data are missing' and notes that 'the methodology and results for the classical (non-quantum) case are solid.' The second reviewer acknowledges 'the sampling method for imputing missing values that account for the variability of the data seems to be accurate' as a strength. Neither reviewer challenges the experimental results or the claim of improved accuracy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C18",
+      "C19",
+      "C38"
+    ],
+    "result": "The authors claim that deterministic DPP-based methods (detDPP-MICE and detDPP-MissForest) provide deterministic and reliable imputations that remove variance from classification results, addressing the inherent randomness in standard Random Forest and stochastic DPP sampling algorithms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The second reviewer raises a critical concern: 'it seems to be, that they measure the variation in the classification task, instead' of measuring variation in the imputation itself, and questions whether 'there could be some spurious interaction between the imputation and the classification methods, that could bias the data in the sense of having a better classification, but not imputing the real values; in particular when the deterministic DPP is used.' This suggests uncertainty about whether the deterministic methods truly provide reliable imputations or merely optimize for classification performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C20",
+      "C21",
+      "C37",
+      "C66",
+      "C71",
+      "C72"
+    ],
+    "result": "The authors claim that quantum algorithms for DPP sampling provide a computational advantage over classical methods, with running time scaling linearly with the number of features compared to cubic time for classical algorithms, achieving a quadratic to cubic speedup in the sampling step.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The first reviewer explicitly states that 'evidence for the practical quantum advantage via their approach in \"next generation\" quantum computers remains incomplete.' While the theoretical speedup is based on cited work (Kerenidis and Prakash, 2022), the practical demonstration of this advantage is not established by the current experiments, which are limited to small-scale tasks with up to 10 qubits.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C7",
+      "C30",
+      "C31",
+      "C32",
+      "C34"
+    ],
+    "result": "The authors claim that quantum hardware implementation of DPP-MissForest on IBM's 27-qubit processor demonstrates competitive results with up to 10 qubits for small-scale imputation tasks, with simulated quantum versions showing increased AUC compared to MissForest and hardware results being competitive with standard methods and close to simulation values in many cases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The first reviewer acknowledges that 'the results are valuable and should interest data scientists, life scientists and anyone working in quantum computing,' implicitly accepting the quantum hardware results as presented. Neither reviewer challenges the quantum hardware experimental data in Tables 5 and 6, though the first reviewer notes the evidence for practical quantum advantage remains incomplete for future applications.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C33",
+      "C39",
+      "C40",
+      "C41"
+    ],
+    "result": "The authors claim that variance observed in quantum hardware results is due to noise in the hardware rather than being inherent to the algorithm, with the output being a sample from a noisy version of the determinantal distribution, and that this variance is expected to reduce with better quality quantum computers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Neither reviewer challenges this explanation for the variance in quantum hardware results. The first reviewer's comment that evidence for practical quantum advantage in 'next generation' quantum computers remains incomplete is consistent with the authors' claim that current hardware noise is the limiting factor, not the algorithm itself.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C15",
+      "C16",
+      "C17",
+      "C51"
+    ],
+    "result": "The authors claim that determinantal point processing methods increase the diversity of data picked to train models by sampling according to the volume encapsulated by data points, which is particularly important for unbalanced datasets like clinical data and can improve overall prediction accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The second reviewer acknowledges as a strength that 'the sampling method for imputing missing values that account for the variability of the data seems to be accurate.' Neither reviewer challenges the theoretical basis or the diversity-promoting properties of DPP sampling as described by the authors.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "The authors claim that DPP-based imputation methods are computationally intensive and hard to parallelize classically, becoming less efficient for larger datasets, but that quantum DPP algorithms could provide a way to speed up imputation using next-generation quantum computers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The first reviewer states that 'evidence for the practical quantum advantage via their approach in \"next generation\" quantum computers remains incomplete,' directly addressing the claim about future quantum speedup. While the computational limitations of classical DPP methods are not disputed, the potential for quantum computers to address these limitations remains unproven.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C47"
+    ],
+    "result": "The authors claim that their algorithms can have impact on reliability of models in high-precision settings such as pharmaceutical drug trials by providing higher confidence in predictions through eradicating stochastic variance due to multiple imputations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The second reviewer's concern about potential 'spurious interaction between the imputation and the classification methods, that could bias the data in the sense of having a better classification, but not imputing the real values' directly challenges the reliability claim for high-precision applications. The reviewer questions whether the methods truly improve imputation quality or merely optimize for classification performance, which is critical for pharmaceutical applications.",
+    "result_type": "MAJOR"
+  }
+]

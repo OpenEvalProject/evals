@@ -1,0 +1,240 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "result": "The authors performed unsupervised clustering on 34 ICD-related genes in TCGA-BLCA patients, identifying ICD-high and ICD-low subtypes. The ICD-high group showed significantly longer survival (p=0.039), higher tumor mutational burden (TMB), and differential gene expression (4321 DEGs) associated with immune microenvironment activation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged the establishment of ICD-related gene risk model based on publicly available datasets (TCGA and GEO) as a major strength. The integration of multi-dimensional data including gene expression, mutation burden, and immune infiltration was noted to strengthen clinical applicability. No specific concerns were raised about the clustering methodology or survival associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "The ICD-high group exhibited higher immune infiltration (elevated ESTIMATE, immune, and stromal scores; increased CD8+ T cells, CD4+ memory activated T cells, and follicular helper T cells) but with signs of immune exhaustion (elevated immune checkpoint expression including PD-1, CTLA4, LAG3). The ICD-high group responded better to PD1-targeted therapy, with significantly worse outcomes without immunotherapy treatment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers noted that immune infiltration analyses based primarily on bulk RNA-Seq data have inherent methodological limitations, such as inability to distinguish cell subsets accurately. The reviewer stated that 'incorporation of robust single-cell sequencing would significantly enhance the reliability of these findings.' Additionally, conclusions regarding immunotherapy response rates 'remain based on retrospective database analyses with relatively limited demographic and clinical detail,' requiring prospective studies for robust confirmation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C101"
+    ],
+    "result": "A four-gene risk-scoring model (CALR, IFNB1, IFNG, IL1R1) was constructed using Cox and LASSO regression analyses. The model was validated across TCGA-BLCA and GSE13507 datasets, showing that high-risk patients had significantly shorter survival times (p<0.05 in both datasets), with differential gene expression patterns between risk groups.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledged the model establishment as providing 'potential but weak clinical guidance.' The editor's summary noted that 'the strength of evidence is incomplete, as some claims lack sufficient experimental or mechanistic validation.' The reviewer emphasized that 'further refinement and validation of the predictive models would enhance the impact and generalizability of the conclusions.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "Individual gene expression patterns showed that low CALR and IL1R1 expression, and high IFNB1 and IFNG expression correlated with better prognosis. The risk score served as an independent prognostic factor (p<0.001) with moderate predictive performance (AUC values 0.630-0.651 for 1-, 3-, and 5-year survival). Higher risk scores were associated with advanced disease stages and shorter survival, particularly in advanced stages.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise specific concerns about the prognostic associations or the Cox regression analyses. The integration of multi-dimensional data was noted as a strength. However, the overall assessment that the model provides 'useful information' rather than definitive guidance suggests acceptance of these findings within the context of the study's limitations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C94",
+      "C99",
+      "C102"
+    ],
+    "result": "The high-risk group showed significantly lower immune scores and ESTIMATE scores, reduced infiltration of anti-tumor immune cells (CD8+ T cells, CD4+ memory activated, M1 macrophages, NK cells), and increased infiltration of immunosuppressive cells (M2 macrophages, cancer-associated fibroblasts). Risk scores correlated negatively with anti-tumor immune cells and positively with immune inhibitory cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers specifically noted that 'immune infiltration analyses based primarily on bulk RNA-Seq data have inherent methodological limitations, such as inability to distinguish cell subsets accurately.' The reviewer stated that 'although the authors recognize this limitation, future studies should directly address it' through incorporation of robust single-cell sequencing. This indicates acceptance of the findings with significant caveats about methodological reliability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C66",
+      "C67"
+    ],
+    "result": "Drug sensitivity analysis showed the high-risk group exhibited higher sensitivity to sorafenib, epothilone B, docetaxel, elesclomol, MG132, and lapatinib, but increased resistance to lenalidomide, sunitinib, gefitinib, methotrexate, and camptothecin.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers noted that 'the unexpected correlations between ICD-related genes and various targeted therapies need further mechanistic validation.' The reviewer emphasized that 'the observed relationships may reflect indirect associations rather than direct biological relevance, which warrants cautious interpretation.' While the authors clarified the analysis was performed using established databases (TCGA via pRRophetic), the biological significance remains uncertain.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C68",
+      "C69"
+    ],
+    "result": "Immunotherapy response analysis showed no significant survival difference between risk groups without anti-CTLA4 and anti-PD1 treatment, but with at least one form of immunotherapy, the low-risk group had significantly higher response rates than the high-risk group.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers stated that 'conclusions regarding differences in immunotherapy response rates between patient subgroups, although intriguing, remain based on retrospective database analyses with relatively limited demographic and clinical detail.' The reviewer emphasized that 'future prospective studies or more detailed patient characterization would be required to robustly confirm these associations.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C98"
+    ],
+    "result": "Tissue microarray validation (63 cancer tissues, 16 normal tissues) confirmed CALR expression was higher in tumor tissues than normal tissues. Survival analysis validated that high CALR and IL1R1 expression correlated with shorter survival, while high IFNB1 and IFNG expression correlated with longer survival. The risk score showed positive correlation with immune suppression markers (CD39, CD8+LAG3+) and negative correlation with CD8+ T cell infiltration.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged that validation through tissue arrays was a strength of the study. The editor noted the study was 'further validated through tissue arrays and preliminary single-cell RNA sequencing data.' While methodological details were initially lacking, the authors provided these in response to reviewer concerns, and no specific critiques of the tissue validation results were raised.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C100"
+    ],
+    "result": "Single-cell sequencing analysis revealed that CALR is expressed in nearly all cells in the tumor microenvironment, IL1R1 is mainly expressed in tumor-associated fibroblasts and endothelial cells, and IFNG and IFNB1 expression is minimal, primarily by T lymphocytes. This suggests cancer-associated fibroblasts play a crucial role in remodeling the immune microenvironment of bladder cancer.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers noted the single-cell sequencing data was 'preliminary' and that 'incorporation of robust single-cell sequencing would significantly enhance the reliability of these findings.' While the data was acknowledged as part of the validation, the limited scope and preliminary nature suggest these findings require further confirmation. The biological interpretation regarding cancer-associated fibroblasts, while plausible, is based on limited single-cell data.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "The authors discuss mechanistic interpretations: IFNB1 and IFNG play crucial roles in anti-tumor immunity; IL1R1 plays an immunosuppressive role; CALR aids antigen presentation in ICD but elevated CALR expression can have inhibitory effects in bladder cancer. The quantity of immune cells does not directly determine prognosis because many infiltrating immune cells are functionally exhausted, and only immunotherapy can activate the immune response.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers noted that 'the ICD-related gene set includes many genes broadly associated with immune activation rather than specifically ICD,' and emphasized the need for 'clearly distinguishing ICD-specific versus general immune-response genes in future studies.' The mechanistic interpretations are largely based on literature citations and correlative data rather than direct experimental validation. The editor noted 'some claims lack sufficient experimental or mechanistic validation.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C103"
+    ],
+    "result": "The authors conclude that the risk-scoring model effectively evaluates immune infiltration, prognosis, immunotherapy response, and drug sensitivity in bladder cancer, providing guidance for personalized treatment and future research.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The editor's summary stated the study 'presents useful findings' but noted 'the strength of evidence is incomplete.' The reviewer concluded the study 'provides useful information about prognosis, immune infiltration, and potential immunotherapy responsiveness' but emphasized that 'readers should interpret the results within the context of its limitations, notably the need for broader validation and careful consideration of the biological significance underlying the observed associations.' This indicates the model has potential utility but requires further validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13"
+    ],
+    "result": "Background claims about bladder cancer epidemiology, classification, treatment approaches, immunotherapy approvals and response rates, chemotherapy effects on tumor immune environment, and the definition and induction of immunogenic cell death (ICD).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are standard background claims supported by literature citations. Reviewers did not question these foundational statements, which provide context for the study. The reviewer's concern about gene selection novelty ('The selection of genes predominantly reflects known regulators of immune responses, somewhat limiting the novelty') relates to the study's contribution rather than the accuracy of background information.",
+    "result_type": "MINOR"
+  }
+]

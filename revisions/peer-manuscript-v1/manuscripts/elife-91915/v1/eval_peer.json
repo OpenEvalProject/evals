@@ -1,0 +1,259 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C7",
+      "C8",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C21",
+      "C73",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "Heron is a Python-based platform that allows researchers to design and implement experimental pipelines using a Knowledge Graph representation that closely mirrors their mental schema of the experiment. The platform targets experimenters without deep technical expertise, supports integration of complex hardware/software combinations, and offers flexibility in implementation while maintaining visual clarity and self-documentation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers explicitly affirm these core claims about Heron's design and purpose. The editor states the paper 'introduces Heron, lightweight scientific software that is designed to streamline the implementation of complex experimental pipelines' and that it is 'tailored for workflows that require coordinating many logical steps across interconnected hardware components.' The anonymous reviewer confirms that Heron helps experimentalists 'Design experimental pipelines and implement them in a way that is closely aligned with their mental schemata' and notes 'the knowledge graph serves as a self-documentation of the logic of the experiment, enhancing the readability and reproducibility.' No concerns are raised about these fundamental design claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C115"
+    ],
+    "result": "Heron implements a multi-process, actor-based architecture where each Node runs as separate processes (worker and com) that communicate via message passing. This architecture enables distributed execution across different machines and operating systems, though with the limitation that inter-node communication on remote machines must route through the main Heron machine.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept these architectural claims without challenge. The anonymous reviewer explicitly acknowledges that 'the experiment can be executed in a distributed fashion across multiple machines that each has different operating system or computing environment' and that this uses 'an actor model to govern the interaction among interconnected nodes through messaging, implemented using ZeroMQ.' The editor confirms Heron works with 'heterogeneous computing environments.' The technical details about process architecture are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C72"
+    ],
+    "result": "The Probabilistic Reversal Learning and Fetching experiments demonstrate Heron's capabilities. The Probabilistic Reversal Learning experiment uses a 4-node Knowledge Graph to illustrate self-documentation. The Fetching experiment showcases multi-machine operation across two physical machines, three operating systems, and four Python environments, integrating hardware with specific OS requirements (Grasshopper camera on Python 3.8, Detectron 2 on Linux, ArduCam on ARM/Linux).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers affirm these experimental demonstrations. The anonymous reviewer states the authors 'highlighted four benefits of their software design' using 'three showcases of behavioral experiments on rats' and notes the software 'has a solid design that seems to be functionally reliable and useful under many conditions, demonstrated by a number of sophisticated experimental setups.' The editor confirms the authors 'convincingly demonstrate Heron's utility and effectiveness in the context of behavioral experiments.' No concerns are raised about the validity of these examples.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C79",
+      "C80",
+      "C81",
+      "C86"
+    ],
+    "result": "The rats playing computer games experiment demonstrates Heron's ability to integrate non-Python code (Unity/C# game engine via 0MQ), manage CPU load across a 15-node graph (100% load reduced to 80% with CPU core assignment), and support complex behavioral shaping requiring multiple experimental stages.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept this demonstration without critique. The anonymous reviewer acknowledges that 'nodes themselves execute user-supplied code in, but not limited to, Python' and that the software demonstrates 'functionally reliable and useful' operation 'under many conditions.' The CPU load measurements and optimization strategies are presented as technical details that support the broader claim of system performance, and no reviewer questions their validity or significance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "Heron provides tools for time-alignment of data packets across distributed nodes and machines using external clocks, substate dataframes, and com process log files. In the demonstrated synchronization setup, frame drops were minimal (0.02% - 56 frames out of 216,300), despite Heron's no-buffering design that automatically drops packets when nodes are busy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not challenge these synchronization capabilities or the reported performance metrics. The anonymous reviewer's statement that the software 'seems to be functionally reliable and useful under many conditions' implicitly accepts these technical capabilities. The specific frame drop rate and synchronization methodology are presented as supporting evidence for system reliability, and no concerns are raised about these measurements or the no-buffering design choice.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C66",
+      "C87"
+    ],
+    "result": "Heron enables on-the-fly experimental control by allowing parameter updates through the GUI while a graph is running, supporting 'experimenter in the loop' workflows. The rats playing computer games experiment used this capability with state machines implemented via the Python statemachine library.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept this capability as demonstrated. The anonymous reviewer explicitly lists as a benefit that 'The GUI can also be used as an experiment control panel for users to control/update parameters on the fly.' This feature is acknowledged without any concerns about its implementation or effectiveness.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C4",
+      "C25",
+      "C26",
+      "C74",
+      "C92",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "Heron assumes intermediate Python proficiency and leverages Python's extensive library ecosystem and ease of use. The learning curve is claimed to be 'a few hours' for creating basic nodes and experiments. The platform uses 0MQ for message passing, which supports multiple programming languages, enabling integration of non-Python code.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept these claims about usability and language support. The anonymous reviewer notes that 'users supply their own Python code for node execution that is supposed to be more friendly to those who do not have a strong programming background' and acknowledges the software 'provides a clean and easy-to-use GUI.' The claim about learning curve is not challenged, though it is presented as an author assertion rather than empirically validated. The multi-language capability via 0MQ is accepted as part of the system's design.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114"
+    ],
+    "result": "Heron's code architecture consists of three main folders (Communications, GUI, Operations) with specific file structure requirements for nodes (_com and _worker scripts). The platform provides templates, GUI-based node generation tools, and supports repository-based sharing of nodes through the Heron-Repositories GitHub organization. Messages are restricted to numpy arrays or Python dictionaries, and the no-buffering design automatically drops messages when nodes are busy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept these implementation details without challenge. The anonymous reviewer notes 'The software is well documented. The authors pay special attention to documenting the usage of the software and setting up experiments using this software.' These technical specifications are treated as descriptive details of the system's architecture rather than claims requiring validation. The statement 'The authors have addressed my concerns from the initial review' suggests any previous issues with documentation or implementation details have been resolved.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C9",
+      "C10",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "The manuscript contextualizes Heron within existing approaches to experimental pipeline construction, including the problems of translating mental schemas to code, the history of programming paradigms (object-oriented, actor-based), and comparison with similar tools (MATLAB Simulink, LabVIEW, Bonsai, EPypes, ROS, pyControl, Bpod, Autopilot). The authors cite research on hybrid visual-textual programming showing better retention for beginner programmers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not challenge this background framing or the comparisons to existing tools. The anonymous reviewer's acknowledgment that 'The software answers the need of experimentalists, particularly in the field of behavioral science, to deal with the diversity of hardware' implicitly accepts the problem statement and context. The citations and historical framing are treated as appropriate scholarly context rather than contested claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "Heron defines three node types (Sources, Transforms, Sinks) with specific implementation requirements: Source nodes use infinite loops to generate data, Transform and Sink nodes use callbacks triggered by incoming data, and all nodes implement initialization and end-of-life functions for process lifecycle management.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept these node type definitions and implementation requirements as part of Heron's design. The anonymous reviewer's statement that the software has 'a solid design' and is 'functionally reliable' implicitly accepts these architectural choices. No concerns are raised about the node type taxonomy or implementation patterns.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C123",
+      "C124",
+      "C125"
+    ],
+    "result": "The experiments were conducted with appropriate ethical approval (UK Home Office regulations, AWERB) using adult male Lister Hooded rats (n=10) for Fetching and Computer Games experiments and male C57/BL6 mice (n=4) for Probabilistic Reversal Learning, with specified housing conditions and food/water restriction protocols.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not raise any concerns about ethical approval or animal welfare. These methodological details are standard for behavioral neuroscience research and are accepted without comment. The statement 'The authors have addressed my concerns from the initial review' suggests any previous methodological concerns have been resolved.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C93",
+      "C119",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "Heron is conceptualized as a future community project with open-source MIT licensing and separated repositories to enable ecosystem growth. The authors welcome collaboration and plan future developments including headless graph execution. The platform's name honors Hero of Alexandria, and the graphical nature facilitates reproduction of experiments from GUI screenshots.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers accept these forward-looking statements and design philosophy without challenge. The anonymous reviewer's acknowledgment that the software is 'light-weight and open-source' and 'can also be widely adopted in many other experimental settings' aligns with the community vision. These aspirational claims about future development and community adoption are treated as reasonable goals rather than contested assertions.",
+    "result_type": "MINOR"
+  }
+]

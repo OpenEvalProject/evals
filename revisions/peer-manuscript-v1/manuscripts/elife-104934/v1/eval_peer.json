@@ -1,0 +1,174 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C34",
+      "C35"
+    ],
+    "result": "AACDB contains 7,498 manually curated antigen-antibody complexes from over 32,000 PDB structures, encompassing 16 antibody fragment types across 14 species. Fab fragments (71.98%) and human antibodies (60.95%) constitute the largest proportions, with a significant increase in entries from 2021-2023 (approximately 45% of total).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirm the database's comprehensive nature and solid curation methodology. The editor states 'The methodology presented for this data curation is solid' and Reviewer 1 notes 'solid methodology' for the curation pipeline. Reviewer 3 explicitly praises 'manual curation of antibody-antigen complexes from the Protein Data Bank.' No reviewer questions the database statistics or composition.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C52",
+      "C53",
+      "C54",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C90"
+    ],
+    "result": "AACDB rectifies numerous annotation errors found in PDB, including species mislabeling (e.g., 7WRL), resolution errors (e.g., 1NSN), chain misidentification (e.g., 3KS0, 5EBW), mutation annotation errors (e.g., 6BFT), and incomplete annotations (e.g., 7SU1). These errors were verified through comprehensive consultation of original literature sources.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly validate this contribution. Reviewer 1 states 'I think the potentially most significant contribution of this database is the manual data curation to fix errors present in the PDB entries, by cross-referencing with the literature' and personally verified multiple examples. The reviewer confirmed errors in 7WRL and 1NSN, noting 'SAbDab does not fix' these issues. Reviewer 3 acknowledges the authors 'rectifying annotation errors.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C5",
+      "C25",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C56",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115"
+    ],
+    "result": "AACDB provides comprehensive paratope and epitope annotations using two methods: ΔSASA (>1 Ų threshold) and atom distance (<6 Å cutoff). Raw ΔSASA and distance values are provided for all annotated residues, allowing users to dynamically filter data with custom thresholds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 states 'I think the annotation of interface residues is a very useful addition to structural datasets.' However, Reviewer 1 expresses significant skepticism: 'I am, however, not convinced of the utility of *change* in SASA as a useful metric for identifying interacting residues, beyond what is already identified via pairwise distances,' noting that approximating unbound structures by computationally removing binding partners is a limitation. This creates mixed support for the ΔSASA methodology specifically.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C85",
+      "C87",
+      "C88"
+    ],
+    "result": "AACDB implements a systematic PDB splitting methodology to handle complex structures containing multiple antibody-antigen pairs, anti-idiotypic antibodies, and to exclude immunoglobulin-binding proteins (Protein A/G) that are not true antigens. The process includes automated segmentation based on manual annotations and supports mmCIF format conversion.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 acknowledges 'the splitting of the pdb files is a valuable contribution as it standardizes the distribution of antibody-antigen complexes' but raises important concerns about biological context: splitting may ignore 'the potentially stabilizing effect that the binding of one antibody has on the complex' and fails to preserve natural homomultimers (e.g., influenza hemagglutinin homotrimers). These concerns suggest the methodology, while valuable, may have limitations for certain analyses.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C4",
+      "C32",
+      "C33",
+      "C42",
+      "C43",
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "AACDB integrates antibody developability data (325 entries linked to DOTAD) and antigen-drug target relationships (3,733 antigens identified as drug targets in DrugBank using >90% identity threshold), providing INN and clinical trial information for therapeutic antibodies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these integrations positively. Reviewer 3 notes the database 'is also cross-linked to other databases that contain information relevant to antibody developability and therapeutic applications.' The editor confirms the database provides 'annotations that are either taken and from the PDB, or added de-novo.' No concerns are raised about these integrations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C50",
+      "C51",
+      "C117",
+      "C118",
+      "C119",
+      "C120"
+    ],
+    "result": "AACDB provides a user-friendly web interface with search functionality across nine metadata columns, 3D structure visualization with customizable display options, downloadable results in txt/csv formats, and comprehensive help documentation. The interface is built using HTML, JavaScript, CSS, Bootstrap, PHP, and MySQL with PV-based WebGL visualization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirm the interface quality. The editor states 'Sequences, structures, and annotations can be easily downloaded from the AACDB website.' Reviewer 1 notes 'Sequences, structures and annotations can be very easily downloaded from the AACDB website, speeding up the development of structure-based algorithms.' Reviewer 3 confirms the authors 'have produced a web interface capable of effective visualisation and of summarising the key useful information in one page.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "AACDB currently only includes antigen proteins exceeding 50 amino acids in length, excluding peptides, nucleic acids, and haptens. Future iterations plan to expand coverage to these diverse antigen classes and incorporate literature-validated affinity data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 1 explicitly identifies this as a limitation: 'AACDB only contains entries with protein-based antigens of at most 50 amino-acids in length. This excludes non-protein-based antigens, such as carbohydrate- and nucleotide-based, as well as short peptide antigens.' Reviewer 3 also notes 'The database does not import all the experimental information from PDB and contains only complexes with large protein targets' as a weakness. The absence of binding affinity data is also criticized by Reviewer 1.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C58",
+      "C59"
+    ],
+    "result": "AACDB acknowledges limitations including potential incomplete capture of all antigen-antibody complexes due to resource constraints and the inherent challenge of eliminating all errors in manual curation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these acknowledged limitations as reasonable. No reviewer disputes these statements, and the acknowledgment of limitations is consistent with the reviewers' recognition of manual curation challenges. Reviewer 1's verification of specific entries demonstrates awareness that manual processes can have errors, yet still validates the overall approach.",
+    "result_type": "MINOR"
+  }
+]

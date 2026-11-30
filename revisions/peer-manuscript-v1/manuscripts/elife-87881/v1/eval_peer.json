@@ -1,0 +1,177 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C10",
+      "C61",
+      "C62",
+      "C63"
+    ],
+    "result": "d-VAE successfully extracts behaviorally relevant signals that outperform raw signals and other distillation models (PSID, pi-VAE, TNDM, LFADS) in decoding performance, while behaviorally irrelevant signals contain minimal information and distilled signals maintain high neural similarity to raw signals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges the method is 'useful' and notes 'thorough benchmarking' in decoding contexts. Reviewer 3 states 'I still believe that d-VAE is a promising approach that has its own advantages' and thanks the authors for comparing to TNDM. While concerns exist about encoding claims, the core performance benchmarking results are not directly challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C44",
+      "C45"
+    ],
+    "result": "Linear decoders (KF) achieve comparable performance to nonlinear decoders (ANN) on behaviorally relevant signals, suggesting that motor cortex may use a linear readout mechanism to generate movement behaviors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Multiple reviewers explicitly challenge this claim. Reviewer 1 states 'your model performs a non-linear transformation, and while this is indeed linearly decodable, the motor system would need to do something similar first' and 'it seems to show the opposite, that behaviour-related information may not be generally accessible to linear decoders.' Reviewer 3 emphasizes 'the analyses here do not support the linear readout from the motor cortex because (i) by construction, the VAE here is trained to have a linear readout from its embedding in its loss' and 'the overall mapping from neural data to behavior includes both the VAE and the linear readout and thus is always nonlinear.' Reviewer 4 states 'to say \"linear readout is performed in motor cortex\" is an over-interpretation of what their model can show.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C21",
+      "C42"
+    ],
+    "result": "Smaller R² neurons (weakly tuned neurons) encode rich behavioral information in complex nonlinear ways, with decoding performance improving dramatically after signal distillation (e.g., ANN improves from 0.374 to 0.753, about 100% improvement).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 notes the analysis 'convincingly demonstrates that the model picks up behaviour-relevant dynamics, and that these are distributed widely across the population.' However, Reviewer 4 raises significant concerns about confounding: 'The d-VAE distilling processing is a population level embedding so the individual distilled neurons are not obtainable on their own without using the population data' and 'It is still quite likely that some of the improved behavior prediction of the distilled version of low-information neurons is due to leakage of behaviorally relevant information from other neurons, not the former's inherent behavioral information.' This methodological concern undermines confidence in attributing information specifically to individual neurons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C43"
+    ],
+    "result": "Smaller variance PC signals encode rich behavioral information in complex nonlinear ways, and behavioral information is distributed in a higher-dimensional neural space than previously expected from raw signals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While Reviewer 1 acknowledges 'the distributed neural code over the whole recorded population,' Reviewer 4 notes that 'some of the main claims/conclusions made by the manuscript are not properly supported by the analyses and results' and emphasizes that 'the VAE is a population-level model that extracts the bottleneck from all neurons. Thus, information can leak from any set of neurons to other sets of neurons during the inference.' The population-level nature of the method creates uncertainty about whether the observed information truly resides in these dimensions or is an artifact of the model.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C19",
+      "C56"
+    ],
+    "result": "Using raw signals to estimate neural dimensionality leads to overestimation; the dimensionality of the primary subspace of raw signals (26, 64, and 45 for datasets A, B, and C) is significantly higher than that of behaviorally relevant signals (7, 13, and 9).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 4 explicitly states this finding 'was presented in (Sani et al. 2021) and (Hurwitz et al. 2021), which is not clarified here' and criticizes that 'this manuscript does not properly put their work in the context of such prior works.' While the finding itself may be valid, the lack of proper contextualization and the claim's novelty are challenged. The reviewers do not dispute the observation but question its presentation as a new discovery.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C11",
+      "C31",
+      "C72"
+    ],
+    "result": "Behaviorally irrelevant signals account for a large amount of trial-to-trial neuronal variability, with greater effects on weakly tuned neurons than strongly tuned neurons, and eliminating these signals enables more accurate observation of neural pattern changes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 4 states 'Agreeing with my critique is not sufficient; please provide the data or simulations that provides the context for the reference in the fano factor. I believe my critique is still valid.' This indicates that the Fano factor analysis lacks sufficient context or validation, creating uncertainty about the interpretation of variability contributions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C66",
+      "C67",
+      "C68"
+    ],
+    "result": "The primary subspace of behaviorally relevant signals requires few dimensions (7, 13, 9) while irrelevant signals require more (46, 81, 59); relevant and irrelevant signals are nearly orthogonal; and relevant signals dominate larger variance raw PCs while irrelevant signals dominate smaller variance raw PCs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes 'the analysis of the linear subspace projections in my opinion convincingly demonstrates that the model picks up behaviour-relevant dynamics.' While concerns exist about other aspects of the work, the subspace structure analysis itself is not directly challenged by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C23",
+      "C73"
+    ],
+    "result": "The neuronal correlation of relevant signals is stronger than that of raw signals, and irrelevant signals weaken neuronal correlation, which may hinder accurate investigation of neural circuit organization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is presented as part of the broader analysis of population properties and is not specifically challenged by reviewers. It follows logically from the signal separation and is consistent with the accepted finding that the model captures behaviorally relevant dynamics.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C38"
+    ],
+    "result": "Secondary signals (smaller variance PCs) can be decoded by ANN but not KF when used alone, but they substantially improve KF performance when combined with primary signals, demonstrating a synergy effect that enables linear decoding of otherwise nonlinearly encoded information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the empirical observations are not directly disputed, Reviewer 1's concern that 'your model performs a non-linear transformation' and Reviewer 4's emphasis that 'the overall mapping from neural data to behavior includes both the VAE and the linear readout and thus is always nonlinear' create uncertainty about the interpretation of these results as evidence for linear readout mechanisms in the brain.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C28",
+      "C39"
+    ],
+    "result": "Secondary signals significantly improve estimation of lower speed more than higher speed, suggesting that smaller variance PC signals may be involved in regulating precise motor control.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This specific finding about speed control is not directly challenged by reviewers. It represents a more specific empirical observation that follows from the accepted signal separation methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C46",
+      "C47"
+    ],
+    "result": "The rotational dynamics of behaviorally relevant signals are similar to those of raw signals, while the rotational dynamics of behaviorally irrelevant signals are irregular.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This validation analysis using jPCA is not challenged by reviewers and serves as supporting evidence that the distilled signals preserve important dynamical properties of the original signals.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C5",
+      "C41",
+      "C51"
+    ],
+    "result": "Behaviorally relevant neural responses are entangled with irrelevant signals (including noise and responses to other variables), the ground truth of relevant signals is unknown, and irrelevant signals significantly complicate readout and are the most critical factor affecting accurate decoding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 4 challenges the framing: 'the abstract states \"One solution is to accurately separate behaviorally-relevant and irrelevant signals, but this approach remains elusive\", which is not the case given that these prior works have done that' (referring to PSID, TNDM, etc.). Reviewer 3 states 'I still take issue with the premise that signals in the brain are \"irrelevant\" simply because they do not correlate with a fixed temporal lag with a particular behavioural feature hand-chosen by the experimenter' and notes 'This is just a restatement of their definition, not a response to my concern.' The conceptual framing and novelty of the problem are questioned.",
+    "result_type": "MAJOR"
+  }
+]

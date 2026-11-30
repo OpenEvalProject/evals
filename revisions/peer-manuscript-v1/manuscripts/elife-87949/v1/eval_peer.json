@@ -1,0 +1,141 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C6",
+      "C33",
+      "C34",
+      "C35",
+      "C58",
+      "C65",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "The authors developed a deep learning pipeline (U-NetCellDivision models) that accurately detects cell divisions in dense, dynamic epithelial tissue in vivo. The initial 3-frame model (U-NetCellDivision3) achieved a Dice score of 0.752, while the improved 10-frame model using two fluorescent channels (U-NetCellDivision10) achieved a Dice score above 0.95, representing over 80% reduction in false positives and false negatives.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the methods' effectiveness. Reviewer 1 states the authors 'provide solid evidence' and the methods are 'particularly appropriate where unsupervised machine-learning algorithms have difficulties.' Reviewer 2 confirms 'The methods developed in this work achieve the goals set by the authors' and 'should prove to be very helpful for quantifying cell proliferation in epithelial tissues.' The high Dice scores and performance metrics are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C87"
+    ],
+    "result": "The deep learning pipeline includes additional models (U-NetOrientation and U-NetBoundary) that determine division axis orientation and enable tracking of cell shape changes before and after division. U-NetBoundary achieved a Dice score of 0.931 compared to 0.780 for single focal plane analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these capabilities as part of the overall methodological contribution. Reviewer 2 notes the authors 'set up models for identifying cell division events and cell division orientation' and that these 'could potentially be used on various developing epithelia.' The performance improvements are documented in Table 2 without reviewer challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C36",
+      "C73",
+      "C74"
+    ],
+    "result": "In unwounded developing pupal epithelium, cell division density decreases linearly with time, and cells are more likely to divide close to and soon after previous divisions, showing high correlation within a 30-μm radius and 40-min temporal window.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states the authors 'confirm a linear decrease of the division density with time.' This finding is presented as consistent with previous work (Etournay et al., 2015) and is not questioned by any reviewer. The spatial-temporal correlation finding is part of the accepted biological results enabled by the deep learning tools.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C10",
+      "C37",
+      "C38",
+      "C39",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "Wounding triggers a synchronized burst of cell divisions at 100 min post-wounding, occurring in a ring beginning several cell diameters back from the wound edge. Large wounds show initial reduction in divisions near the leading edge (60-70 min post-wounding), while small wounds do not. The proliferative surge is restricted to a domain beginning about 5-cell diameters back from the leading edge and is unlikely to be a major driver of wound closure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states the authors 'provide solid evidence that epithelial wounding triggers bursts of cell division at a characteristic distance away from the wound.' Reviewer 2 confirms they 'identify a burst of cell division after healing of a wound' and that 'These division events happen a characteristic time after and a characteristic distance away from the wound.' The evidence is described as 'compelling' by Reviewer 2.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C9",
+      "C85",
+      "C86",
+      "C88",
+      "C89",
+      "C91",
+      "C108"
+    ],
+    "result": "In unwounded tissue, cell divisions show a small orientation bias at 45° to the proximal/distal axis, but daughter cells undergo post-division 'shuffling' that shifts their final orientation by 14.8° on average (8.5° relative to P/D axis) to align more with the global tissue tension axis. Global tension has only a small influence on division orientation, and only after daughter cell repositioning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These findings are part of the biological results that reviewers accept as enabled by the deep learning tools. No reviewer questions the orientation analysis or the shuffling phenomenon. The findings are presented with quantitative data (Figure 4) that reviewers do not challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C11",
+      "C90",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C109"
+    ],
+    "result": "Cell divisions following wounding show no apparent orientation bias toward or away from the wound. There is no correlation between division orientation in space and time, and local tension changes from wound healing are not sufficient to measurably affect division orientation beyond what is seen in unwounded tissue.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings as part of the biological insights enabled by the deep learning pipeline. Reviewer 1's statement that the authors 'provide solid evidence' encompasses these orientation findings. No reviewer questions the lack of wound-oriented division bias or challenges the interpretation that local wound tension does not detectably affect division orientation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C112",
+      "C113"
+    ],
+    "result": "The authors provide a napari plugin for running their cell division detection model and have made their training/testing data available on Zenodo.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises significant concerns about accessibility and documentation, stating 'we are far from the coding practice of what a well-documented and accessible tool should be.' They note the plugin was not uploaded to Napari hub or PyPI, installation instructions are minimal, code comments are sparse, and critically, 'none [of the data] is shared publicly along with this manuscript/code' despite the Zenodo claim. Reviewer 3 emphasizes that 'A common and necessary practice in the field...could have been to provide the complete and annotated dataset' for benchmarking purposes.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C27",
+      "C30",
+      "C32"
+    ],
+    "result": "Standard methods for tracking nuclei (such as TrackMate) failed to cope with the constraints of the in vivo imaging data, and many existing models for detecting cell divisions are not accurate enough for complex in vivo data. Unsupervised methods currently perform worse than supervised models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the methods work well for this specific dataset, Reviewer 3 raises fundamental questions about generalizability: 'the optimal number of frames to use, nor the optimal choice of their time-shift...may [not be] generic hyperparameters that can be directly transferred to another setting.' This implies the claimed superiority over existing methods may be dataset-specific rather than general, and 'the method proposed will necessarily require re-labeling, re-training and re-optimizing...for each new dataset imaged differently.' This contrasts with tools like cellpose that show 'true potential for generalisation on various data modalities.'",
+    "result_type": "MINOR"
+  }
+]

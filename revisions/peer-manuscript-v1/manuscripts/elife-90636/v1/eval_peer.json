@@ -1,0 +1,149 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C37",
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "The X-LD algorithm achieves substantial computational efficiency improvements over conventional methods (PLINK), reducing time complexity from O(nm²) to O(n²m). Benchmark testing showed X-LD was 30-40 times faster than PLINK for chromosome-scale analyses, with specific timing results reported for various datasets including the full 1KG cohort (3008.29 s) and individual chromosomes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Both reviewers explicitly affirm the computational efficiency gains. Reviewer 1 states the method is 'solid' and presents 'a useful new approach for efficient computation.' Reviewer 2 notes 'the authors have been successful at their aim of producing an efficient computational tool' and identifies Figure 2 and Supplementary Figure S2 as 'compelling evidence,' specifically noting X-LD is faster than PLINK for more than 8000 SNPs.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C41",
+      "C44",
+      "C46"
+    ],
+    "result": "Extended LD driven by population structure exists universally across all cohorts, with inter-chromosomal LD representing about 10% of intra-chromosomal LD in homogeneous cohorts (e.g., FIN with ratio 0.091) and up to 56% in admixed cohorts (e.g., ASW). East Asian and European cohorts with little within-cohort differentiation showed relatively low and similar aggregated LD patterns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states 'The authors document that cross-chromosome LD can be substantial, which has implications for geneticists who are interested in population structure and its impact on genetic association studies.' This directly affirms the findings about extended LD and its relationship to population structure. No concerns are raised about these quantitative findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C55",
+      "C60",
+      "C65",
+      "C88"
+    ],
+    "result": "High-resolution LD analysis revealed dramatically elevated LD in specific genomic regions: the HLA region on chromosome 6 showed 42-fold higher LD than the chromosome average in CEU (11.58-fold in ASW), and the centromere region of chromosome 11 showed 94.05-fold higher LD in YRI (42.73-fold in ASW). The HLA region showed high LD in European and East Asian cohorts but relatively low LD in YRI, consistent with longer population history.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges the method allows authors to 'quantify the extent of LD across chromosomes' and affirms the method and derivation are 'solid.' Reviewer 2 notes the method successfully produces results for 'questions where average LD of large chromosomal segments is informative,' which encompasses these regional LD findings. Neither reviewer challenges these specific quantitative results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C10",
+      "C71",
+      "C79",
+      "C80"
+    ],
+    "result": "An inversely proportional linear relationship exists between chromosome length and chromosomal LD strength, with Pearson's correlation averaging over 0.80 across 26 1KG cohorts. This relationship is consistent with genome-wide spread of recombination hotspots. Chromosome 11 perturbs this linear relationship due to its more completely sequenced centromere region, where meiotic recombination is reduced.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states the 'method and its derivation are solid' without raising concerns about this finding. Reviewer 2 acknowledges the method produces 'real gains for settings where broad average levels of LD are useful to know,' which includes this chromosomal-scale relationship. The linear relationship and its biological interpretation are not questioned by either reviewer.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C11",
+      "C83",
+      "C92"
+    ],
+    "result": "Chromosome 8 of ASW uniquely showed the most deviation from the linear relationship between chromosome length and LD compared to any other autosomes. This deviation was consistent even when additional SNPs were added. The authors speculate this may relate to the complex demographic history of ASW or possible epistatic fitness.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Neither reviewer challenges this specific finding about chromosome 8 in ASW. Reviewer 1 affirms the method is solid and the results document substantial cross-chromosome LD patterns. The observation is presented as data-driven, and while the explanation is speculative (as acknowledged by the authors), the empirical finding itself is not questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C74",
+      "C75"
+    ],
+    "result": "Model-based LD decay regression analysis showed LD decay scores ranging from 0.0421 (MSL) to 0.0598 (PEL). African populations showed faster LD decay rates consistent with previous findings of relatively shorter LD, while American continent subgroups showed extended LD range due to admixed genetic composition.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes the authors 'document that cross-chromosome LD can be substantial' and affirms the method is solid. Reviewer 2 acknowledges the approach 'produce[s] real gains for settings where broad average levels of LD are useful to know.' The LD decay findings and their consistency with prior literature are not challenged by either reviewer.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C86",
+      "C87"
+    ],
+    "result": "The authors acknowledge limitations: the algorithm remains slow when sample size is large or grid resolution is increased. For datasets like UK Biobank, the proposed method may not be adequate and more advanced methods such as randomized implementation are needed.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly identifies this limitation, stating 'This method seems to be limited to calculating average levels of LD in broad regions of the genome. While it would be possible to make the regions more fine-grained, doing so appears to make this approach much less efficient.' This directly confirms the authors' acknowledged weakness. The reviewer notes 'it will likely have less of an impact in settings where fine-grained levels are LD are necessary.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C18",
+      "C19",
+      "C13",
+      "C14",
+      "C22",
+      "C23",
+      "C25",
+      "C26",
+      "C29",
+      "C30",
+      "C20",
+      "C12"
+    ],
+    "result": "Methodological foundation and implementation details: The method relies on the connection between GRM and LD via Isserlis's theorem. The X-LD software is implemented in C++, uses multi-thread programming, reads PLINK binary format, and was tested on datasets up to 10,000 individuals. The 1000 Genomes Project data with 2,997,635 consensus SNPs across 26 cohorts was used for validation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'The method and its derivation are solid,' directly affirming the methodological foundation. Reviewer 2 notes the authors 'have been successful at their aim of producing an efficient computational tool' and that Figure 2 shows 'very good agreement' between X-LD and PLINK estimates, validating the implementation. Neither reviewer questions the mathematical basis or software implementation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C89",
+      "C90"
+    ],
+    "result": "The authors anticipate that with the release of CHM13, the linear correlation between chromosome length and LD should be much closer to unity. They note that under variance component analysis for complex traits, there is often a positive correlation between chromosome length and the proportion of heritability explained.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Neither reviewer challenges these forward-looking statements or the cited relationship with heritability analysis. These are presented as contextual observations supported by citations rather than primary claims requiring validation. The reviewers' acceptance of the overall method and findings implicitly supports these contextual statements.",
+    "result_type": "MINOR"
+  }
+]

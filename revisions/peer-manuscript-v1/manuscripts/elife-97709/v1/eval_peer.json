@@ -1,0 +1,187 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C23",
+      "C24",
+      "C43",
+      "C44"
+    ],
+    "result": "The authors employed a β-variational autoencoder (β-VAE) for dimensionality reduction of high-dimensional conformational data from MD simulations of α-synuclein in water and with fasudil. The β-VAE approach was claimed to be superior to tICA based on VAMP2 scores, enabling better representation of slower dynamical processes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 fundamentally challenges the validity of the β-VAE approach for this dataset, stating that 'the additional analyses do not demonstrate that there are sufficient conformational transitions among kinetically metastable states' in the apo simulations and that 'it seems highly likely the apparent validity of the apo MSM results from learning a VAE latent space that groups structurally and kinetically distinct conformations into similar states, creating the spurious appearance of transitions between states.' The reviewer argues that the 1-4 microsecond apo simulations are 'almost certainly far too short to see a meaningful sampling of conformational transitions' and that the VAE may be creating artificial transitions rather than capturing real dynamics.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C22",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41"
+    ],
+    "result": "The authors generated apo α-synuclein simulations by running 23 separate 1-4 μs simulations from different starting conformations (total ~62 μs), claiming these simulations effectively sampled the phase space comparably to the 1500 μs fasudil simulation based on structural features like Rg, end-to-end distance, SASA, and secondary structure content.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 explicitly rejects the comparability of these datasets, stating 'The additional analyses do not convincingly demonstrate that these two extremely different simulation datasets (1500 microsecond unbiased MD for a-synuclein + fasudil, 23 separate 1-4 microsecond simulations of apo a-synuclein) are directly comparable for the purposes of building MSMs.' The reviewer emphasizes that 'Simulations of 1-4 microseconds are almost certainly far too short to see a meaningful sampling of conformational transitions of a highly entangled 140-residue IDP beyond a very local relaxation of the starting structures.' The comparison of static structural features (Rg, SASA) does not address the fundamental issue of insufficient conformational transitions needed for valid MSM construction.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "The MSM analysis identified 3 metastable states for apo α-synuclein and 6 metastable states for α-synuclein with fasudil. The authors claim this increase in states is due to fasudil binding rather than longer trajectory length, supported by analysis of shorter trajectory segments showing consistent results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 fundamentally questions the validity of the MSM for the apo system, stating 'The additional analyses do not demonstrate that there are sufficient conformational transitions among kinetically metastable states observed in 23 separate 1-4 microsecond simulations of apo a-synuclein to build a valid MSM.' The reviewer argues that 'any kinetics and thermodynamics modeled by an MSM will be inherently meaningless' if simulations are too short to see conformational transitions, which is 'likely to be the case with the apo a-synuclein dataset.' The reviewer suggests the apparent MSM validity may result from the VAE 'creating the spurious appearance of transitions between states' rather than capturing real dynamics. The comparison between 3 and 6 states is therefore considered unreliable.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "The authors characterized the structural features of the six fasudil-bound metastable states (FS1-FS6) and three apo states (MS1-MS3) using contact maps and secondary structure analysis, concluding that small-molecule binding modulates conformational properties through stabilization of various intra-protein interactions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the structural characterization itself is descriptive, its validity depends entirely on whether the underlying MSM states are meaningful. Reviewer 3's fundamental critique of the MSM validity ('the kinetics and thermodynamics of the resulting MSM are likely to be relatively meaningless') casts doubt on whether these structural characterizations represent genuine metastable states or artifacts of insufficient sampling. The reviewers do not directly critique the structural analysis methods themselves, but the foundation upon which these analyses rest is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C79",
+      "C80",
+      "C84"
+    ],
+    "result": "The authors characterized fasudil binding interactions with each metastable state, showing that fasudil exhibits conformation-dependent interactions with different regions of α-synuclein, with preferential binding to the C-terminus but also distinct interactions with N-terminus and NAC regions in different states.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The contact probability analysis methods are not directly criticized by reviewers, but the interpretation depends on the validity of the metastable states identified by the MSM. Since Reviewer 3 questions whether the MSM states are meaningful ('the kinetics and thermodynamics of the resulting MSM are likely to be relatively meaningless'), the biological significance of state-specific binding patterns is uncertain. The analysis may be describing binding patterns in artificially defined states rather than genuine metastable conformations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98"
+    ],
+    "result": "Water entropy calculations using the 2PT method showed that water entropy is marginally reduced in all macrostates of both systems (55.01-55.25 J mol⁻¹ K⁻¹ vs 55.5 J mol⁻¹ K⁻¹ for bulk water), with the translational component more affected than rotational. The authors conclude fasudil has an insignificant impact on water entropy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The water entropy calculation methodology (2PT method, 20 ps simulations) is not directly critiqued by reviewers. However, the approach of taking 'a single structure from each macrostate' and running only 20 ps simulations raises questions about whether this adequately samples the water dynamics around these states. More fundamentally, if the macrostates themselves are not valid (as Reviewer 3 suggests), then the water entropy calculations for these states may not be meaningful. The reviewers do not provide explicit commentary on this specific analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "Protein conformational entropy analysis showed that fasudil-bound states have a broader range of entropy values (-70 to -86 J mol⁻¹ K⁻¹) compared to apo states (-72 to -75 J mol⁻¹ K⁻¹), with some fasudil-bound states showing decreased entropy suggesting more ordered conformations. The highest entropy states (FS5 and MS2) are also the most populated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "While the entropy calculation method (MIST approach) is not directly criticized, Reviewer 3's fundamental critique undermines the interpretation. The reviewer states that 'As the authors observe the conformational entropy estimated from macrostates of the holo alpha-synuclein:Fasudil is greater than those estimated from macrostates of the apo holo alpha-synuclein macrostates - they suggest that the driving force of Fasudil binding is an increase in the conformational entropy of alpha-synuclein. No consideration/quantification of the enthalpy of alpha-synuclein Fasudil binding is presented.' More critically, if the macrostates are artifacts of insufficient sampling (as Reviewer 3 suggests), then entropy calculations based on these states are meaningless. The conclusion about entropy expansion as a binding mechanism is therefore not supported.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "Residue-wise backbone entropy analysis showed that fasudil binding causes decreased backbone entropy at binding hotspots, particularly in the N-terminal region for states FS1 and FS2, while the C-terminal region shows minimal entropic fluctuations possibly due to dynamic shuttling of fasudil.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The residue-level entropy analysis methodology is not directly critiqued, but its interpretation depends entirely on whether the macrostates are valid. Reviewer 3's concern that the MSM may be grouping 'structurally and kinetically distinct conformations into similar states' means that the residue-wise entropy patterns may not reflect genuine state-specific effects of fasudil binding. The correlation between binding sites and entropy changes could be coincidental if the states themselves are artifacts. The reviewers do not provide specific commentary on this analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C120",
+      "C121",
+      "C122",
+      "C124",
+      "C125",
+      "C126",
+      "C127"
+    ],
+    "result": "Mean First Passage Time (MFPT) analysis showed that transitions to the most populated state take 74-766.5 μs for the fasudil system versus 29.8-37.4 μs for apo, with a strong correlation between state entropy and transition times. The authors conclude fasudil may trap conformations in intermediate states, slowing conformational exploration.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states that 'If one is interested in modeling the kinetics and thermodynamics of transitions between a set of conformational states, and they run a small number of MD simulations that are too short to see conformational transitions between conformational states - any kinetics and thermodynamics modeled by an MSM will be inherently meaningless.' The MFPT analysis is a direct measure of kinetics from the MSM, so if the MSM is invalid (as the reviewer argues), then the MFPT values and their interpretation are also invalid. The correlation with entropy and conclusions about conformational trapping are therefore unsupported.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C128",
+      "C90",
+      "C91",
+      "C136"
+    ],
+    "result": "The authors conclude that fasudil binding leads to entropy expansion of the α-synuclein ensemble, with small-molecule interactions modulating the structural repertoire by tuning protein backbone entropy, conforming to an entropy-expansion mechanism rather than folding-upon-binding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "This is the central conclusion of the paper and is directly challenged by Reviewer 3, who notes 'No consideration/quantification of the enthalpy of alpha-synuclein Fasudil binding is presented' and fundamentally questions whether the MSM analysis is valid. The reviewer's statement that 'this study provides an example of how the use of black-box machine learning methods to analyze molecular simulations can lead to obtaining misleading results' directly contradicts the authors' main conclusion. Without valid MSM states and kinetics, the entropy expansion mechanism cannot be established. Reviewer 1 also expresses skepticism, stating they 'remain unconvinced about the analyses and conclusions.'",
+    "result_type": "MAJOR"
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C20",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "In an optimally controlled inhibition-stabilized network model of M1, delay-period inputs consistently arise before movement onset. Network activity begins changing well before the go cue, driven by early inputs that cancel in the readout to keep the hand still. The preparation index increases with delay period duration and plateaus around 1.3 for delays longer than 300 ms, with preparation reducing both target cost (via faster reaches) and effort cost (via smaller control inputs during movement).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirm this core finding. The editor states the authors 'report that when there is a cost on the inputs, the optimal inputs should start before the desired network output' and calls this 'compelling evidence.' Reviewer 1 notes the authors 'show that networks optimised under reasonable constraints...will use the input to seed the state of the network before movement.' Reviewer 3 confirms 'the authors show that, when there are constraints on inputs, preparation becomes a natural strategy' and calls this 'sensible and clarifying.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "When delay periods exceed approximately 300 ms, little additional benefit is gained from preparation. The optimal controller makes minimal use of preparation time beyond 300 ms before the go cue, with inputs continuing to arise just a couple hundred milliseconds before movement initiation. Neural firing rates and PCA trajectories remain remarkably similar across different delay durations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings about the temporal characteristics of preparation. Reviewer 3 specifically notes the manuscript 'now discusses and addresses' the issue of 'preparatory activity in their simulations' being 'overly complex temporally' and states 'it was important to know that their approach could yield more realistic-looking preparatory activity,' indicating acceptance of the revised temporal dynamics results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C52"
+    ],
+    "result": "In simplified 2D networks with nonnormal (feedforward) and oscillatory connectivity motifs, optimal control generally produces preparatory dynamics with inputs arising before the go cue. In the feedforward motif, the amount of preparation depends critically on readout orientation—preparation is beneficial when the sink mode is read out but not when the source mode is read out. In oscillatory networks, the controller moves activity along the output-null axis during preparation regardless of readout direction. The optimal control strategy depends on both the strength and flow of internal dynamics and their interactions with the readout.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states the authors 'identify a strong connection between the structure of the network and the amount of preparation that is optimal for control' through 'examining many different parameters in simplified models.' Reviewer 2 notes 'the authors...give insight into the mechanisms by which it happens by dissecting in detail low-dimensional networks' and describes this as a strength. No reviewer challenges these mechanistic findings from the 2D analysis.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C21",
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "Preparation in networks can be largely explained by two control-theoretic quantities: observability of the readout's nullspace (α) and controllability of the readout (β). For a network to benefit from preparation, there must exist activity patterns that are momentarily output-null yet seed output-potent dynamics (high observability), and there must be a sizeable cost to performing movement in an entirely input-driven manner (limited controllability). These criteria predict when preparation will arise across different network architectures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly affirms this finding, stating 'preparation has the most value when nullspaces are highly observable relative to the readout dimension and when the controllability of readout dimensions is low.' Reviewer 2 notes 'the authors find that two key network properties - observability of the readout's nullspace and limited controllability - give rise to optimal inputs that are large before the start of the movement' and describes this as a strength of the work. The predictive power of these metrics is not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C5",
+      "C22",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "Optimal control of sequential reaching movements (double and compound reaches) leads to multiple phases of preparation, with input-driven preparatory activity arising in a dedicated subspace prior to each movement. For double reaches with a pause, the preparatory subspace shows two distinct occupancy peaks before each reach. Even in compound reaches without an enforced pause, two preparatory phases occur because the hand must stop at the first target and then accelerate again, requiring re-injection of inputs given the network's limited timescales. This 'independent' preparation strategy is consistent with observations in monkey M1.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the comparison to monkey data, Reviewer 2 identifies significant discrepancies: 'while both the derived inputs and the data show two peaks during sequences, the data reproduced from Zimnik and Churchland show preparatory inputs that have a very asymmetric shape that really plummets before the start of the next movement, whereas the derived inputs have larger amplitude during the movement period.' Reviewer 2 also notes 'the data show trigger-like signals before each of the two reaches' which the model does not capture, and observes differences in preparatory patterns between double and compound reaches that don't match the data as closely. These differences suggest the model captures some but not all features of the experimental observations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C10",
+      "C16",
+      "C17"
+    ],
+    "result": "Most published network models of delayed reaches can perform the task equally well without preparatory inputs (with inputs confined to the movement epoch), and previous models typically assume by design that preparatory inputs occur during a fixed time window before the go cue, making pre-movement activity a critical determinant of behavior by construction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly confirms this characterization of prior work, stating 'Prior studies have simply assumed, to emulate empirical findings, that preparatory inputs precede execution. They never asked why.' This validates the authors' claim that previous models built in preparation by assumption rather than deriving it from optimality principles. No reviewer disputes this characterization of the literature.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C18",
+      "C19",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C80"
+    ],
+    "result": "The authors modeled M1 as an input-driven dynamical system using an inhibition-stabilized network coupled to a two-link arm model, and used the iLQR algorithm to find optimal spatiotemporal input patterns that minimize a cost functional balancing target accuracy, stillness during delay, and input effort.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers praise the overall approach, Reviewer 2 raises important methodological concerns about iLQR: 'given that it relies on a linearization of the dynamics at each timestep, it has a limited ability to leverage potential advantages of nonlinearities' and 'is not a biologically plausible learning rule.' Reviewer 2 questions whether 'using alternative algorithms with different limitations...could impact some of the results.' Additionally, Reviewer 2 notes the quadratic input penalty is 'mainly motivated by mathematical tractability' rather than biological realism, though acknowledges the authors now address alternative cost functions. These concerns don't invalidate the approach but indicate uncertainty about how dependent results are on these specific methodological choices.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15"
+    ],
+    "result": "During delayed ballistic reaches, motor areas display movement-specific preparatory activity that has been proposed to seed initial neural states, though recent experiments show ongoing inputs are also necessary during movement. The motor cortex operates as a dynamical system with state trajectories that are well-described as evolving near-autonomously during movement, with M1 activity arising well before movement initiation and receiving critical pattern-generating input from the thalamus. Motor preparation benefits behavior by shortening reaction times and enabling more accurate execution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background claims about established experimental findings are not challenged by any reviewer. Reviewer 1 acknowledges 'many studies across animal models have shown that preparatory activity is widespread in neural populations close to motor output' and that the question of 'under what circumstances this preparation is advantageous for performance' is important. Reviewers treat these as accepted empirical observations that motivate the modeling work.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C29",
+      "C30",
+      "C31",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C103",
+      "C106",
+      "C107",
+      "C109",
+      "C110",
+      "C111",
+      "C114"
+    ],
+    "result": "SpikeMAP provides an automated spike sorting pipeline that uses filtering, threshold-based spike detection, PCA and k-means clustering on individual channels, LDA for cluster validation, and spline interpolation for waveform refinement. The pipeline is designed for high-density multielectrode arrays and includes novel elements such as spline interpolation and LDA.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises significant concerns about the spike sorting methodology, questioning the use of k=2 for k-means clustering ('this is a really strong assumption that should not be held'), the application of PCA to single channels rather than spatial neighborhoods ('Information on a single channel only might not be informative enough'), and the lack of comparison with state-of-the-art sorters. Reviewer 2 states 'I have a hard time, in general, believing that spikeMAP has something particularly special, given its Methods, compared to state-of-the-art spike sorters' and requests benchmarking. Reviewer 1 notes the approach is 'automated - a necessity' but also raises concerns about potential double-counting of neurons and handling of bursting activity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C112",
+      "C113"
+    ],
+    "result": "SpikeMAP uses spatial localization methods including center-of-mass analysis to identify putative soma locations and prevent double-counting of neurons across the high-density array. A 250 μm radius is used to ensure each cell is reported only once, and voltage decay patterns are consistent with somatic activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 specifically critiques the center-of-mass approach, noting 'it has been shown that center of mass, while easy to compute, is not the most accurate solution' and has 'an intrinsic bias for finding positions within the boundaries of the electrodes.' The reviewer suggests alternative methods like monopolar triangulation or grid-based convolution might perform better. Reviewer 1 raises concerns about potential double-counting, particularly regarding axonal signals with triphasic waveforms that differ from somatic biphasic waveforms.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C83",
+      "C118",
+      "C119"
+    ],
+    "result": "SpikeMAP classifies neurons as excitatory or inhibitory based on spike waveform kinetics (full width at half-maximum and peak-to-peak duration) using k-means clustering. The method identified 94.75% excitatory and 5.25% inhibitory neurons, consistent with expected PV interneuron percentages. Putative inhibitory cells showed higher Fano factors and rapid spatial decay of pairwise correlations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 questions the novelty and validation of the E/I classification, stating 'the algorithmic part of the paper is not really new' and requesting 'an exhaustive comparison of putative cells found by spikeMAP and other sorters' to demonstrate that spikeMAP brings something new. The reviewer suggests comparing with Kilosort or other sorters on the ground truth recordings. Reviewer 1 acknowledges the validation on PV interneurons but notes 'some work has cast doubt on the accuracy of spike-width-based classification' and suggests validation on other interneuron types (SOM, VIP) would strengthen confidence.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "result": "The authors validated a step-function opsin protocol for use with CMOS-based multielectrode arrays. Blue light activation induced sustained PV interneuron activity monitored via IPSCs in pyramidal neurons, with yellow light deactivation. Optimal inter-trial intervals of ≥120 seconds prevented desensitization, with significant differences in IPSC rates between 20s, 60s, and 120s intervals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 describes this as 'excellent validation experiments' and notes the step-function opsin approach 'allows for the monitoring of induced spiking beyond the initial light-generated artefacts.' Reviewer 2 acknowledges 'The GT recordings with optogenetic activation of the cells, based on the opsins is interesting and might provide useful data.' Neither reviewer raises substantive concerns about the opsin characterization experiments themselves.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C82"
+    ],
+    "result": "Optogenetic validation experiments showed that 56% of neurons classified as inhibitory based on waveform properties displayed light-induced increases in firing rate during PV interneuron activation (with synaptic blockers), compared to only 8% of putative excitatory neurons. This provides ground-truth validation that waveform-based classification can identify PV interneurons.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'The main strength of this work is that the authors use ground truth measures to show that SpikeMAP can take features of spike shapes to correctly identify known parvalbumin interneurons against a background of other neuron types' and notes this validation 'has not been validated in the context of high-density electrode arrays.' Reviewer 2 acknowledges 'The GT recordings...is interesting and might provide useful data to quantify how good spike sorting pipelines are.' Both reviewers accept the validation results, though Reviewer 1 suggests extending to other interneuron types.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C85",
+      "C90"
+    ],
+    "result": "SpikeMAP is presented as the only known method to enable identification of putative excitatory and inhibitory neurons on high-density multielectrode arrays, providing a fully integrated open-source pipeline with experimental validation protocols.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 directly challenges this claim of novelty, stating 'The global workflow of spikeMAP, described in Figure 1, seems to be very similar to the one of [Hilgen et al, 2020]' and questions 'what is the rationale of reinventing the wheel.' The reviewer notes 'at the very least, the title of the paper is misleading, because it let the reader think that the core of the paper will be about a new spike sorting pipeline.' Reviewer 2 requests benchmarking to demonstrate SpikeMAP's advantages over existing methods. The editor's assessment describes the work as 'solid' but does not explicitly affirm the uniqueness claim.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C1",
+      "C7",
+      "C18",
+      "C19",
+      "C21",
+      "C81"
+    ],
+    "result": "The manuscript identifies a gap in the field: existing large-scale recording methods lack validated approaches to reliably identify cell types, and previous waveform-based classification methods have lacked experimental validation at scale.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly agrees with this gap, stating 'while many software packages exist for spike sorting, these do not automatically differentiate with known accuracy between excitatory and inhibitory neurons' and notes the validation 'has not been validated in the context of high-density electrode arrays.' Reviewer 2 acknowledges 'experimental validation has been lacking' in previous work. Both reviewers accept the premise that validation of cell-type classification is needed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C88",
+      "C89"
+    ],
+    "result": "The authors acknowledge limitations: distinguishing all inhibitory cell types based on extracellular waveforms alone may not be achievable, and spike sorting features in vitro may differ from in vivo properties.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly recommends addressing these limitations, suggesting 'similar experiments could be conducted for somatostatin and vasoactive intestinal peptide neurons' and noting that 'future work should address if these classification/waveform properties can be generalized to behaving organisms.' The reviewers treat these as reasonable limitations and directions for future work rather than fundamental flaws.",
+    "result_type": "MINOR"
+  }
+]

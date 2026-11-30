@@ -1,0 +1,155 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "result": "The bilinear model achieved a ROC-AUC score of 0.6435 in reconstructing C. elegans gap junction connectivity, slightly surpassing the SCM's score of 0.6428, though both scores are substantially distant from the ideal score of 1.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged that the bilinear model 'performs comparably to the SCM model currently considered state of the art' and noted that 'the proposed model performs comparably to the SCM model' despite 'several key differences in the dataset.' However, reviewers cautioned that 'the author should remain cautious about claiming better performance given extremely marginal differences,' indicating acceptance of comparable performance but skepticism about claims of superiority.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C12",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "The bilinear model captured all genetic interactions identified by the SCM and inferred additional ones, with a Pearson correlation of 0.90 (p < 0.001) between rule matrices, identifying specific innexins implicated in co-expression and avoidance patterns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers noted that 'the overall model performance remains modest, but it learns the same rules as the SCM model as well as other candidate patterns,' indicating acceptance that the model captured SCM interactions and identified additional patterns. The high correlation and identification of additional genetic interactions were not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42"
+    ],
+    "result": "The bilinear model successfully reconstructed mouse retinal connectivity with a Pearson correlation of 0.83 (p < 0.001), missing only 9 out of 115 connections, and recapitulated recognized connectivity motifs aligning with kinetic attributes and polarity of retinal neurons using two latent dimensions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed that 'the bilinear model recapitulates key connectivity motifs for the mouse dataset' and noted the model 'successfully recapitulates connectivity patterns.' The reconstruction performance and alignment with known retinal properties were not questioned, indicating acceptance of these findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C7",
+      "C13",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C56",
+      "C57",
+      "C70"
+    ],
+    "result": "The bilinear model identified unique genetic signatures associated with different connectivity motifs, including genes important to cell-cell adhesion and synapse formation, with GO enrichment analysis revealing that about 47% of top genes are involved in neural development and synaptic organization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledged the model 'helps uncover the genetic factors that underlie these connections,' one reviewer raised a significant methodological concern: 'The Gene Ontology analysis requires more methodological explanation' and questioned whether 'the model weights in each dimension are indexing the importance of a gene expression feature as opposed to the importance of a single gene alone,' requesting clarification on 'how gene weights are extracted from a gene expression feature once highlighted.' This indicates uncertainty about the interpretation of gene signatures.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C14",
+      "C58"
+    ],
+    "result": "The bilinear model predicted potential BC partners for RGC transcriptomic types, with eight out of ten predictions aligned with functional descriptions from previous studies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers noted that 'the model is also extended to predict connectivity on unknown RGC-BC cell type pairs' and 'the hypotheses are confirmed for 8/10 neuronal types with unknown connectivity,' indicating acceptance of the predictive capacity. However, one reviewer noted 'without ground truth' the validation relies on functional descriptions, suggesting some limitation but not rejection of the findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C59"
+    ],
+    "result": "The bilinear model's computational complexity is considerably more manageable than the SCM, offering scalability as dataset sizes increase.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledged that 'the author clearly outlines additional advantages of the proposed model including superior time and space complexity,' indicating acceptance of this computational advantage.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C60"
+    ],
+    "result": "The modest ROC-AUC scores for C. elegans gap junction connectivity reconstruction suggest that additional molecular mechanisms beyond innexin interactions play crucial roles in forming specific electrical synaptic connections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged that 'a limited number of genes studied in this second dataset may have resulted in performance that matched but did not exceed prior models,' implicitly accepting the interpretation that innexin expression alone is insufficient. One reviewer also noted 'this may be due to the limitation of the dataset itself, as it only has the innexin expression data,' supporting this interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C69",
+      "C71",
+      "C72",
+      "C73",
+      "C74"
+    ],
+    "result": "The bilinear model has limitations including missing several specific BC-RGC connections, reliance on stratification profiles that may not capture full connectivity complexity, and overlooking transcription factors like Tbr1 known to affect synaptic specificity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged these limitations, with one noting 'the model, despite its overall success in reconstructing the connectivity matrix, missed several connections' and another stating 'the study lacks experimental validation of the model's prediction results.' The authors' own acknowledgment of these limitations was not challenged by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C77",
+      "C78"
+    ],
+    "result": "PCA and regularization techniques can be applied to manage multicollinearity in gene expression data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer raised concerns about the generalizability of the PCA methodology: 'it remains an open question if the PCA methodology would hold up in a dataset with varied distributions of gene expression. Variations of the PCA methodology could be evaluated further with the present dataset to make the generalizability of the model more convincing.' This indicates uncertainty about whether the approach is sufficiently validated.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "The bilinear model can facilitate prediction of synaptic partners for newly characterized transcriptional types and predict changes in synaptic partners resulting from genetic manipulations, potentially extending to hypothesize brain rewiring under psychological disorders such as autism.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers noted 'the model is thus championed as a useful tool for predicting how genetic modifications will influence connectivity,' one reviewer explicitly stated 'this is not empirically evaluated,' indicating that these potential applications remain speculative and lack empirical support in the current study.",
+    "result_type": "MINOR"
+  }
+]

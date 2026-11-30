@@ -1,0 +1,318 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C21",
+      "C22",
+      "C24",
+      "C39",
+      "C40",
+      "C60",
+      "C61",
+      "C62",
+      "C68",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "The study quantified over one million thermal stability measurements across 96 compounds in living cells (871,120 measurements) and 70 compounds in lysates (627,176 measurements). Approximately 80% of compounds with quantifiable targets caused significant changes in annotated target thermal stability. The cell-based screen yielded 3,156 significant changes while the lysate-based screen yielded 2,176 changes. When both approaches were combined, the on-target hit rate increased from ~72% (for each approach alone) to ~82%.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the large scale of the dataset as a strength but express significant concerns about the statistical approach. One reviewer notes that 'by using a single high dose of each compound and failing to adequately replicate their experiments and instead applying heuristic thresholds, they have limited the impact of their findings.' The use of only duplicate experiments and empirically derived thresholds (rather than proper statistical tests) undermines confidence in the reported hit rates and significance calls, despite the impressive scale of measurements.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C23",
+      "C24"
+    ],
+    "result": "The authors applied filtering criteria requiring log2 fold change >0.2 and z-score >3.5 standard deviations to identify 3,156 putative hits from 871,120 measurements in the cell-based screen.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewers strongly critique this filtering approach. One reviewer states that 'the magnitude of the effect size should not be taken as a proxy for the importance of the effect' and notes the authors 'have thus likely missed many small, but biological relevant changes in thermal stability due to the fold-change threshold.' The reviewer also points out that this approach 'relies upon the fold-changes between DMSO and compound for each protein being comparable, despite them being drawn from samples spread across 16 TMT multiplexes,' which is an 'unstated assumption.' The lack of proper replication and statistical testing makes these thresholds appear arbitrary rather than statistically justified.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C16"
+    ],
+    "result": "Treatment with CDK4/6 inhibitors (ribociclib, abemaciclib, palbociclib) caused statistically significant changes in CDK4 and CDK6 thermal stability using a 48-58°C thermal window. Each inhibitor engaged a unique set of kinases, and inhibition prevented RB1 phosphorylation, inducing thermal destabilization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These findings are presented as validation experiments with four biological replicates and proper statistical testing (permutation-based FDR). Reviewers do not challenge these specific results, which serve to establish the workflow. The observation about RB1 is consistent with known biology and is supported by the data showing secondary effects.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "The screen identified compound-specific thermal stability profiles. OTS167 caused thermal destabilization of MELK and affected 154 proteins including off-target kinases. GSK-LSD1 thermally stabilized KDM1A and affected only 10 proteins. Volasertib caused the most changes (435 proteins). The median number of changes per compound was 14.5. Dual PLK1/BRD4 inhibitors volasertib and BI 2536 showed correlated profiles (r=0.49).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge these as examples of the workflow's output, the underlying statistical concerns about the filtering approach cast doubt on the reliability of these specific hit counts. The correlation between volasertib and BI 2536 is more robust as it doesn't rely solely on the threshold-based hit calling, but the absolute numbers of hits per compound are subject to the methodological limitations noted by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38"
+    ],
+    "result": "PF-3758309 treatment caused 102 proteins to undergo significant solubility changes, with significant enrichment of spliceosome subunits, consistent with prior reports that this compound modulates pre-mRNA splicing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is supported by citation to prior work (Shi et al., 2020) and represents a biological validation of the method's ability to detect mechanism of action. Reviewers do not challenge this specific observation, and it demonstrates the value of the approach despite methodological concerns about the broader dataset.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45"
+    ],
+    "result": "Compound treatment more commonly resulted in thermal stabilization of known targets, though some proteins (e.g., PLK1) showed consistent thermal destabilization. Both positive and negative log2 fold changes represent evidence of target engagement, and the maximal ligand-induced change in thermal stability is target-specific.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these general observations about the directionality of thermal shifts. The authors acknowledge this is consistent with previous studies (Savitski et al., 2014; Becher et al., 2016; Sabatier et al., 2022), and reviewers accept this as established behavior in thermal shift assays.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "Palbociclib and NVP-TAE-226 impacted PLK1 solubility similarly to known PLK1 inhibitors BI 2536 and volasertib, though with lower potency. Dose-response PISA experiments and western blots for PLK1 activity (TCTP phosphorylation) confirmed that palbociclib and NVP-TAE-226 are weak PLK1 inhibitors, with palbociclib engaging both CDK4/6 and PLK1 while BI 2536 only engaged PLK1.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is one of the study's strongest findings, combining PISA data with orthogonal validation (western blots) and dose-response experiments. Reviewers note this as an example where 'combining live cell and whole cell lysate PISA assays across multiple related compounds can help to elucidate the mechanisms of action.' The structural modeling supporting differential binding is also presented without reviewer challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C55",
+      "C56"
+    ],
+    "result": "Structural modeling showed that BI 2536 has three points of steric clashing with CDK6 active site, while both palbociclib and BI 2536 could readily bind PLK1 active site without steric interference.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This structural analysis supports the differential engagement patterns observed in the PISA data and is consistent with the functional data. Reviewers do not challenge these modeling results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C73"
+    ],
+    "result": "Changes in thermal stability in lysate-based experiments stem almost exclusively from direct ligand binding. The lysate-based screen yielded fewer significant changes (2,176) than the cell-based screen (3,156), with median changes of 9.5 vs 14.5 proteins respectively. Three compounds contributed 55% of all lysate-based changes. Combining cell and lysate approaches increases the chances of finding compound targets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly identify the combination of cell and lysate experiments as a major strength: 'The major strength of this study is the combination of live and whole cell lysates experiments. This allows the authors to compare the results from these two approaches to identify novel ligand-induced changes in thermal stability with greater confidence.' The observation that lysates yield fewer changes is consistent with established understanding that they primarily detect direct binding events.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "Certain compounds (GSK-1070916, MK-2206) increased target solubility in both cells and lysates, while others showed differential effects. Sotrastaurin caused thermal stabilization of PRKCA in lysates but destabilization in cells. BRD4 inhibitors showed larger changes in cells than lysates, while BRAF inhibitors showed changes in lysates but not cells. Certain protein targets were more prone to solubility changes in one experimental setting versus the other.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These observations demonstrate the complementarity of the two approaches and are consistent with the expected differences between cell and lysate experiments. Reviewers do not challenge these findings and they support the value of combining both approaches.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "Four compounds (GSK-2656167, GSK-2606414, tozasertib, AZD-5438) significantly increased RIPK1 solubility in both cells and lysates. AZD-5438 had never been attributed RIPK1 inhibitory activity before. Dose-response experiments and western blots for RIPK1 autophosphorylation confirmed all four compounds inhibit RIPK1, with necrostatin-2 and GSK-2606414 being more potent than AZD-5438 and tozasertib. Thermal stability measurements correlated with compound potency.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers highlight this as a key example of the study's value: 'These two strengths are combined when they compare between CHEK1 inhibitors and suggest that AZD-7762 likely induces secondary destabilisation of CRKL through off-target engagement with tyrosine kinases.' The identification of AZD-5438 as a novel RIPK1 inhibitor, validated by orthogonal assays, demonstrates the discovery potential of the approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99"
+    ],
+    "result": "Cell-based experiments can identify secondary changes in protein thermal stability independent of direct ligand binding, occurring through changes in protein interactions, ligands, nucleic acids, or PTMs. CDK4/6 inhibitors induced thermal destabilization of RB1 in cells (attributed to loss of phosphorylation) but not in lysates. PF-3758309 caused 102 significant changes in cells vs 21 in lysates, with the disparity driven by spliceosome subunits affected in cells but not lysates, indicating secondary rather than direct effects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize this as a strength: 'More usefully, this also enables the authors to separate primary and secondary effects of the compounds within the live cell assay.' The RB1 and spliceosome examples effectively demonstrate how comparing cell and lysate data can distinguish direct from indirect effects.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "BCR-ABL-targeted compounds did not change BCR-ABL thermal stability but did affect substrates CRKL and CRK. The CRKL solubility change only occurred in cells, not lysates. Compounds inducing CRKL solubility decrease also inhibited Y207 phosphorylation. The change correlates with phosphorylation and likely depends on inhibition of upstream targets like BCR-ABL.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This demonstrates the method's ability to detect downstream effects and kinase-substrate relationships even when the primary target is not directly detected. Reviewers do not challenge these findings, which are consistent with prior work (Savitski et al., 2014) and validated by western blots.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113"
+    ],
+    "result": "The CHEK1 inhibitor AZD-7762 caused strong CRKL thermal destabilization, but two other CHEK1 inhibitors did not, suggesting off-target effects. Lysate data revealed AZD-7762 engaged many tyrosine kinases (FER, LYN, CSK, YES1) in a dose-dependent manner. Phosphoproteomic profiling confirmed AZD-7762 decreased phosphorylation of multiple pY sites and caused more total changes than the tyrosine kinase inhibitor bafetinib, indicating AZD-7762 is a highly promiscuous kinase inhibitor.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers specifically highlight this as demonstrating the study's value: 'These two strengths are combined when they compare between CHEK1 inhibitors and suggest that AZD-7762 likely induces secondary destabilisation of CRKL through off-target engagement with tyrosine kinases.' The integration of PISA data with phosphoproteomics provides strong evidence for the off-target activity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C136",
+      "C137",
+      "C138"
+    ],
+    "result": "Network-based correlation analysis of solubility changes across all compounds revealed consistent thermal stability responses for related proteins. Highly correlated profiles were observed for RPS6KA1/2/3, PRKCA/B/Q, p38α/MAPK14 with MAPKAPK2/3, AGC kinases (AKT1/2, ROCK1/2), non-protein kinases (PIP4K2A/B/C), and CMGC kinases (CDK16, GSK3A/B). Some proteins (SRPK1/2, RIOK2) showed consistent responses despite not being called as hits, suggesting filters may mask real engagements. CDK inhibitors showed activity for GSK3 kinases due to structural conservation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this correlation-based analysis, which provides biological insights into protein families and complexes. The observation that some real engagements may be masked by the filtering criteria actually supports reviewer concerns about the threshold-based approach, but the correlation analysis itself is methodologically sound and provides value independent of the hit-calling issues.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C5",
+      "C73",
+      "C87"
+    ],
+    "result": "The combined application of cell- and lysate-based assays aided in classifying primary (direct ligand binding) and secondary (indirect) changes in thermal stability, and increased the chances of finding compound targets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly state: 'The most valuable aspect of the study is the demonstration that combining live cell and whole cell lysate PISA assays across multiple related compounds can help to elucidate the mechanisms of action.' This is identified as the study's primary contribution despite methodological concerns about the statistical approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C1",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11"
+    ],
+    "result": "The proteome-wide thermal shift assay (PISA) has emerged as a powerful tool for interrogating compound mechanism of action. PISA uses TMT-based proteomics to estimate the area under protein melting curves, measuring changes in solubility (ΔSM) rather than melting temperature (ΔTM). There is strong correlation between ΔTM and ΔSM, making PISA a reliable surrogate. PISA provides an eightfold theoretical improvement in throughput compared to TPP and CETSA.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are established methodological claims supported by prior literature (Gaetani et al., 2019; Li et al., 2020). Reviewers do not challenge the basic PISA methodology or its throughput advantages. One reviewer notes the study 'provides a valuable showcase of a workflow to perform large-scale characterization of drug mechanisms of action using proteomics.'",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C94"
+    ],
+    "result": "The authors analyzed 113 genome-wide origin datasets from five techniques and found that only 0.27% (20,250) of ~7.5 million union origins were reproducibly identified across at least 20 SNS-seq datasets and confirmed by other techniques. PCA and correlation analyses showed that methods cluster by technique rather than cell type, indicating high technical variability and low reproducibility across methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises fundamental concerns about the methodology, stating that 'the approach of combining diverse methods that monitor different objects related to DNA replication leads to a base dataset that is highly flawed.' They criticize that 'only SNS-seq can actually identify origins rather than initiation zones' and that the authors 'give equal weight to all datasets' despite known technical differences. Reviewer 2 questions whether 'noise and stochasticity' can be differentiated and notes uncertainty about 'expected overlap as a function of different stochasticity rates.' The editor expresses concern about 'the evidence for the accurate localization of their binding sites in the genome being incomplete.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C89",
+      "C90"
+    ],
+    "result": "Shared origins show enrichment at promoters (21% overlap with TSS), TF-binding hotspots, constitutive CTCF sites, higher GC content, G-quadruplexes, and activating histone marks (H3K4me3, H3/H4ac) compared to union origins. However, these genomic features are also enriched at promoters, raising questions about whether they independently specify origins or are simply co-enriched due to proximity to promoters.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledges that 'high-confidence origins recapitulate several known features of origins (e.g., correspondence with open chromatin, overlap with transcriptional promoters, CTCF binding sites)' but notes that 'many of the major genomic features analyzed have already been found to be associated with origin sites' and cites prior publications. Reviewer 3 states the work 'reaches a very similar conclusion of these previous studies' regarding chromatin features. While reviewers note the findings are not novel, they do not dispute the data showing these associations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C91",
+      "C92"
+    ],
+    "result": "Only 6.4% of the 20,250 shared human origins were within 1 kb of reproducible ORC-binding sites, and only 4.5% were within 1 kb of MCM2-7-binding sites, in stark contrast to nearly 100% overlap in yeast. This low co-localization persists even when analyzing cell line-specific data (K562, HeLa), leading to the conclusion that current ORC/MCM binding site data should not be used as surrogate markers for origins in human cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This is the most controversial finding. Reviewer 1 states 'if true, a clear lack of colocalization of ORC and origins would be a striking finding' but emphasizes 'the base dataset is highly flawed and cannot support the conclusions.' Reviewer 2 expresses being 'on the fence about how much existing datasets are \"junk\" vs how much the prevailing hypothesis about replication needs to be revisited' and notes 'the key missing dataset is ORC1 and ORC2 CHiP-seq from the same cell type.' The editor raises 'concerns regarding the conclusion that there might be alternative mechanisms' and points to 'the lack of overlap between binding sites for ORC1 and ORC2, which are known to form a complex' as evidence that 'the evidence for the accurate localization of their binding sites in the genome being incomplete.' Reviewer 3 notes this 'is most certainly not the case in metazoans where it has already been reported that chromatin bindings sites of ORC and Mcm2-7 do not necessarily overlap.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C86",
+      "C87"
+    ],
+    "result": "Only 21% of ORC1 peaks overlapped with ORC2 peaks, and 68% of ORC1 peaks were ≥2 kb away from the closest ORC2 peaks, despite these proteins being subunits of the same ORC complex.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The editor specifically highlights this as 'a particular concern' that 'points to the evidence for the accurate localization of their binding sites in the genome being incomplete.' The authors acknowledge this could be due to inter-cell-line variation or independent binding of ORC subunits. This finding undermines confidence in the ORC ChIP-seq data quality, which is central to the paper's main conclusions about lack of ORC-origin co-localization.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C88"
+    ],
+    "result": "MCM-binding sites show similar genomic features to ORC sites, but only ~4.5% of shared human origins are within 1 kb of MCM-binding sites (compared to 95% in yeast). Phospho-S108 MCM2 showed the best co-localization at 22% of shared origins. Only 74 origins were identified near both ORC and MCM binding sites.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 states 'the resolution and the overlap of the MCM Chip-seq datasets is poor' and finds the conclusions 'not at all persuaded...based on the presented data.' Reviewer 2 notes 'equally concerning is the lack of overlap with MCM' alongside ORC. The low overlap with MCM sites compounds concerns about data quality, though the phospho-MCM2 analysis suggests some improvement is possible with better methods.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "The 1,300 'highest confidence origins' (shared origins near ORC-binding sites) show even greater co-localization with promoters, TF-binding hotspots, and CTCF sites than shared origins alone, and are associated with genes showing higher expression levels. These origins are enriched for binding sites of transcriptional activators and repressors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "While reviewers question the overall methodology and significance, they do not specifically challenge these characterizations of the highest confidence origin subset. The findings are consistent with the general pattern of origins being associated with transcriptionally active chromatin, which reviewers acknowledge as previously known.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "Permutation testing showed that shared origins' overlap with promoters, G-quadruplexes, R-loops, and CTCF sites are all significantly above random background. However, promoters also show significant overlap with these same features. G-quadruplex enrichment at origins (3.5-fold above random) exceeds that at promoters (1.3-fold), suggesting a potential independent role in origin specification.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the statistical analysis or permutation testing results. The data provide quantitative support for the enrichment patterns, though reviewers note these associations were previously known. The permutation test adds rigor to distinguishing origin-specific features from promoter-associated features.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C95"
+    ],
+    "result": "The extensive variation of origins between datasets is attributed to background noise in current techniques and extreme stochasticity of origin selection during DNA replication in individual cells and cell cycles.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 specifically questions 'how can these two [noise and stochasticity] be differentiated, and what may be the expected overlap as a function of different stochasticity rates?' This represents a key interpretive challenge that the authors acknowledge but do not fully resolve. The claim conflates technical limitations with biological variability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C13"
+    ],
+    "result": "SNS-seq is unique in identifying origins at a resolution of a few hundred base pairs, while other methods delineate larger initiation zones that may contain multiple origins.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly confirms this, stating 'of the different techniques combined in this manuscript, only SNS-seq can actually identify origins rather than initiation zones. It is the former that matters when comparing sites of ORC binding with replication origin sites.' This technical distinction is central to the reviewers' methodological concerns.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C109"
+    ],
+    "result": "MCM2-7 complexes can be loaded far from ORC-binding sites or move significant distances after loading, as demonstrated in Xenopus egg extracts, yeast (where they are pushed by RNA polymerase II), and Drosophila (where excess MCM2-7 is loaded and moves away from loading sites).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly supports this interpretation, stating 'this is most certainly not the case in metazoans where it has already been reported that chromatin bindings sites of ORC and Mcm2-7 do not necessarily overlap' and noting 'this is likely due to Mcm2-7 possessing linear mobility on DNA (i.e., it can slide).' These cited mechanisms are accepted in the field.",
+    "result_type": "MINOR"
+  }
+]

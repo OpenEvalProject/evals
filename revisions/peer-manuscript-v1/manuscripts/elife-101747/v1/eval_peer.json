@@ -1,0 +1,178 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C19",
+      "C20",
+      "C36",
+      "C37",
+      "C40",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C54",
+      "C56"
+    ],
+    "result": "The canonical action selection model fails to produce functional reinforcement learning because the iSPN plasticity rule incorrectly reinforces activity patterns associated with negative outcomes, assigning blame to the wrong actions. Simulations show that in go/no-go and two-alternative forced choice tasks with punishment feedback, the system learns incorrect behavior when iSPN plasticity drives learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge this as a fundamental contribution of the paper. Reviewer 1 states the authors 'outline some key limitations of current models' and the 'proposed solution seems very interesting.' Reviewer 2 notes 'A key missing aspect has been the lack of a RL implementation that is consistent with the distinction of direct- and indirect SPNs' and that 'This paper proposes a new model that is able to learn successfully.' Reviewer 3 explicitly states 'The author pointed out that this is a fundamental problem for iSPNs' and acknowledges the demonstration that the canonical model leads to incorrect learning.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C61",
+      "C62",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "The efference model proposes that simultaneous efferent input to opponent dSPNs and iSPNs following action selection enables correct learning by activating the 'sum mode' which drives plasticity, while the 'difference mode' drives action selection. These modes are orthogonal, preventing interference between action selection and learning signals. Simulations demonstrate successful learning in go/no-go and action selection tasks regardless of reward protocol.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers unanimously support this core theoretical contribution. Reviewer 1 states 'The novel contribution in the proposed model is the idea that different patterns of activity drive current action selection and learning' and notes this 'may have interesting implications.' Reviewer 2 confirms 'the proposed implementation allows learning in simple tasks.' Reviewer 3 acknowledges 'the authors demonstrated that the model based on the hypothesis can circumvent the problem of iSPNs learning to disinhibit the actions associated with negative reward errors.' The orthogonality property and multiplexing capability are central to the model's acceptance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C22",
+      "C62",
+      "C95",
+      "C100",
+      "C101",
+      "C102",
+      "C104",
+      "C105"
+    ],
+    "result": "The efference model predicts that dSPNs and iSPNs responsible for regulating the same behavior should be co-active following action selection, leading to asymmetric temporal cross-correlation between dSPN and iSPN activity. Analysis of bulk photometry recordings from spontaneously behaving mice confirms this predicted asymmetry, with dSPN activity correlating more strongly with future iSPN activity than past iSPN activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this experimental validation. Reviewer 2 states 'They test some of these predictions and show that the dynamics of dSPNs and iSPNs correspond to model predictions.' Reviewer 3 notes 'They further showed by analyzing the cell-type specific neural recording data by Markowitz et al. (2018) that iSPN activities tend to be anti-correlated before and after action selection.' The control analysis with reversed indicators (C105) strengthens confidence in the finding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "The model predicts specific temporal dynamics: dSPNs tuned to an action should be above baseline before action onset while iSPNs tuned to the same action should be below baseline, with both increasing during action performance. Analysis of calcium imaging data from spontaneously behaving mice shows remarkable agreement with these predictions, with syllable-associated dSPN and iSPN modes displaying the predicted temporal profiles around syllable onset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers view this as strong experimental support. Reviewer 1 notes 'The model is able to recapitulate some interesting experimental findings about various activity characteristics of dSPN and iSPN pathway neuronal populations.' Reviewer 2 states the model 'explains recent experimental results' and 'the dynamics of dSPNs and iSPNs correspond to model predictions.' The cross-validation analysis (C119) and replication in simultaneous recordings (C121, C122) add robustness. However, Reviewer 2 notes 'The authors could characterize better the reliability of their experimental predictions,' suggesting some uncertainty about generalizability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134"
+    ],
+    "result": "The nonuniformity of dSPN and iSPN plasticity rules enables off-policy reinforcement learning, allowing the striatum to learn from actions driven by other neural pathways. Simulations show that when action selection is shared between striatum and other pathways, efferent activity reflecting the actually selected action (rather than the striatum's preferred action) is critical for successful learning. The orthogonality of sum and difference modes in the efference model enables this capability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this contribution but express concerns about terminology and implementation. Reviewer 1 states 'The authors also show that their proposed model can implement off-policy reinforcement learning algorithms with biologically realistic learning rules' and notes 'off-policy learning provides some unique computational benefits.' However, Reviewer 3 strongly objects to the terminology, stating 'It is not correct to call the action value learning using the externally-selected action as \"off-policy\"' and argues that 'in the immediate reward setting tested in this paper, action values are independent of the policy, so there is no distinction between on-policy vs. off-policy.' This represents a significant conceptual disagreement about the framing of the result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C135",
+      "C143",
+      "C144",
+      "C147",
+      "C148"
+    ],
+    "result": "Off-policy learning requires dopamine to signal action-dependent prediction errors (Q-learning) rather than state-only prediction errors (TD learning). Simulations show Q-learning enables efficient striatal learning when control is shared with other pathways, while TD learning fails. Analysis of dopamine recordings from dorsolateral striatum during spontaneous behavior shows the Q-learning model matches behavioral transition data significantly better than TD learning or alternative models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the dopamine analysis, Reviewer 3 raises fundamental concerns about the distinction between TD and Q-learning in this context, stating 'It is also confusing to contrast TD learning and Q-learning, as the latter is considered as one type of TD learning' and 'in the immediate reward setting tested in this paper, action values are independent of the policy, so there is no distinction between on-policy vs. off-policy.' Reviewer 3 also notes 'To really compare the different forms of TD, multi-step RL tasks should be used.' This suggests the evidence for action-dependent dopamine signals, while present, may not definitively support the Q-learning interpretation as claimed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "Firing rate simulations of a two-alternative forced choice task demonstrate that the efference model successfully multiplexes action selection and learning signals without interference. Early in learning, difference mode activity is noise-driven while sum mode activity is strongly driven after action selection. As learning progresses, difference mode activity increases and becomes more separable, enabling correct action selection. Throughout learning, the two modes remain separable and non-interfering.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these simulation results as demonstrating the model's core properties. However, Reviewer 3 raises a fundamental limitation, stating 'It is not clear why interferences of the activities for action selection and learning can be avoided, especially when actions are taken with short intervals or even temporal overlaps. How can the efference copy activation for the previous action be dissociated with the sensory cued activation for the next action selection?' and notes 'This fundamental limitation should be explicitly documented in the manuscript. This is not just the same as any RL algorithms. Having two action representations within each action step make temporal credit assignment more difficult.' This suggests the non-interference property may have important boundary conditions not fully addressed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C123",
+      "C124"
+    ],
+    "result": "Prior studies have argued for the importance of motor efference copies during basal ganglia learning, particularly when action selection is influenced by other brain regions such as motor cortex and cerebellum that drive behavior independent of the basal ganglia.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This background claim is supported by citations and not contested by reviewers. However, Reviewer 1 notes 'A weakness in this work is that it isn't clear how a key component in the model - an efferent copy of selected actions - would be accessible to these striatal populations. The authors propose several plausible candidates, but future work may clarify the feasibility of this proposal.' Reviewer 2 similarly states 'The authors propose some ideas about how the specificity of the striatal efferent inputs but should highlight better that this is a key feature of the model whose anatomical implementation has yet to be resolved.' This indicates the biological substrate remains uncertain.",
+    "result_type": "MINOR"
+  }
+]

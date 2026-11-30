@@ -1,0 +1,128 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "result": "DIPx is a pathway activation score-based algorithm for personalized drug synergy prediction that was trained and validated on the AZS DREAM Challenge dataset. In Test Set 1 (known combinations), DIPx achieved a Spearman's correlation of 0.50 (95% CI: 0.47–0.53), outperforming the best DREAM Challenge method (r=0.38). In Test Set 2 (novel combinations), DIPx achieved r=0.26 (95% CI: 0.22–0.30) compared to r=0.18 for the benchmark.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge DIPx as a valuable contribution. The editor states 'the level of evidence seems solid' and the tool 'could be of use for personalized drug synergy prediction.' Reviewer 3 explicitly notes DIPx's 'performance was tested using the AstraZeneca-Sanger (AZS) DREAM Challenge dataset, especially in Test Set 1' with the reported correlation of 0.50, and acknowledges its 'ability to handle novel combinations' in Test Set 2. While performance concerns are raised for some scenarios, the core algorithm and its benchmark performance are accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C47",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "result": "DIPx uses only molecular data and significantly outperforms TAIJI-M (molecular-only version of TAIJI) in Test Set 1, with stable bootstrap correlations and no evidence of overfitting based on 10-fold cross-validation achieving median r=0.48. The bootstrap analysis reveals DIPx has negative bias while TAIJI-M has positive bias, suggesting the performance gap would be even larger after bias correction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises a critical concern about the fairness of the comparison: 'TAJI was designed to use both monotherapy drug-response and molecular data, and likely won't be able to reach maximum potential if removing monotherapy drug-response from the training model. It would be critical to use the same training datasets and then compare the performances.' Reviewer 2 expresses disagreement about overfitting: 'I do not fully agree with them about the definition of overfitting still. If the objective it to identify synergies given any 2 drugs, not just those in a dataset at different doses, then the results certainly appear overfit to the training set given the performance degradation.' These concerns challenge both the comparison methodology and the overfitting claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C65",
+      "C66"
+    ],
+    "result": "Both DIPx and TAIJI-M showed worse performance in Test Set 2 (novel combinations) than Test Set 1. Performance improved as more drugs from combinations were present in the training set. Notably, DIPx performance improved with increasing monotherapy-sensitive drugs in Test Set 2, while TAIJI-M performance decreased.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 identifies a fundamental limitation: 'The model struggles with predicting synergies for drug combinations not included in its training data (showing only Spearman correlation 0.26 in Test Set 2). This limits its potential for discovering new therapeutic strategies.' The editor echoes this concern, stating 'performance on some datasets seems unconvincing and further validation would be required to demonstrate the generalizability of the model.' While the differential behavior between DIPx and TAIJI-M is noted, the overall poor performance on novel combinations raises questions about clinical utility.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C67",
+      "C69",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "External validation on the O'Neil dataset showed DIPx performance improved with increasing monotherapy-sensitive drugs and performed better for combinations with none or one drug in the training set. However, both DIPx (r=0.09) and TAIJI-M (r=0.05) performed poorly when both drugs were in the training set. Colon and lung cancer cell lines showed better validation than other cancer types.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "The editor explicitly states 'performance on some datasets seems unconvincing and further validation would be required to demonstrate the generalizability of the model and, in turn, its clinical relevance.' The very poor correlations (0.09 and 0.05) for combinations with both drugs in the training set directly contradict expectations and suggest serious generalizability issues. While the authors speculate this 'could be due to the limited number of drug combinations (42/583),' reviewers do not accept this as sufficient explanation for the poor external validation performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C9",
+      "C43",
+      "C44",
+      "C45",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C85"
+    ],
+    "result": "DIPx can identify activated pathways mediating synergistic drug combinations through pathway activation scores (PAS). Examples include ERBB2 signaling pathways for Capivasertib + Sapitinib (validated by prior clinical studies) and RAS signaling for Selumetinib + MK-2206. The analysis suggests synergy occurs when drugs target different parts of a driving pathway through functional interactions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly acknowledges this as a strength: 'DIPx uses target and driver genes to elucidate pathway activation scores (PASs) to predict drug synergy' and notes the study 'incorporates drug-specific pathway activation scores (PASs) to estimate synergy scores as one of the key advancements for synergy prediction.' The editor states the tool 'could be of use for personalized drug synergy prediction and exploring the activated pathways related to the effects of drug combinations.' The biological interpretability through PAS is recognized as a valuable contribution, with specific examples validated against literature.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "Higher functional interaction between drug targets (measured by z-score) is associated with higher drug synergy, with the highest z-score group showing median Loewe score of 10.34. However, target gene overlap alone does not predict synergy (p>0.72). PAS captures functional interaction information (r=0.46 between predicted and observed z-scores), explaining why adding functional interaction z-score to the model does not improve predictions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges these mechanistic findings about functional interactions and PAS. The analysis demonstrating that PAS captures functional interaction information is presented with clear statistical support (r=0.46, p<2.2×10⁻¹⁶) and logical reasoning. This result supports the biological rationale for the DIPx approach and is consistent with the reviewers' acceptance of PAS as a valuable feature for pathway-based prediction.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "The authors acknowledge several limitations: cell lines may not capture tumor heterogeneity, PAS relies only on primary target genes (potentially missing non-primary targets), pan-cancer datasets may not be optimal for tissue-specific predictions, and prediction of previously untrained combinations remains challenging (Spearman's correlation only ~0.1 for completely novel drug combinations).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states 'The following 2 concerns have been included in the Discussion section which are great: (1) Training and validating the model using cell lines may not fully capture the heterogeneity and complexity of in vivo tumors... (2) The Pathway Activation Score (PAS) is derived exclusively from primary target genes, potentially overlooking critical interactions involving non-primary targets.' Reviewer 1 also notes the pan-cancer limitation: 'The use of pan-cancer datasets, while offering broad applicability, may not be optimal for specific cancer subtypes with distinct biological mechanisms.' These limitations are acknowledged by both authors and reviewers.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C7",
+      "C8",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C58",
+      "C74"
+    ],
+    "result": "voyAGEr is a free, open-source web interface that analyzes age-related gene expression alterations in 49 human tissues using GTEx data from over 900 individuals. The tool was designed to assist researchers without bioinformatics expertise and provides both gene-centric and tissue-centric perspectives on aging, including module analysis for four tissues.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly affirm the tool's purpose, design, and accessibility. Reviewer 1 states the tool 'enables the identification and visualization of key genes and tissues impacted by aging,' Reviewer 2 describes it as 'a shiny-based interface for easy exploration of the GTEx dataset by non- or novice programmers,' and Reviewer 3 praises its 'intuitive and user-friendly interface.' The open-source nature and comprehensive tutorial are also acknowledged positively.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C68"
+    ],
+    "result": "The ShARP-LM (Shifting Age Range Pipeline for Linear Modelling) approach performs differential gene expression analysis in moving age windows spanning 16 years (the minimum needed to ensure adequate samples), with window sizes adjusted at the age range extremes to include all samples.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly describes ShARP-LM as 'a pipeline for modeling age-related changes in gene expression in the GTEx data...fitting a linear model for age, sex and age&sex interaction terms.' Reviewer 4 acknowledges the approach, noting 'their unique algorithm, Shifting Age Range Pipeline for Linear Modelling (ShARP-LM)' and recognizes it provides 'yearly age resolution.' The methodology is accepted without critique.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C18",
+      "C46",
+      "C59"
+    ],
+    "result": "voyAGEr reveals transcriptomic signatures of asynchronous aging between tissues, showing tissue-specific age periods of major transcriptional changes and demonstrating the complexity and non-linear progression of human biological aging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 specifically highlights 'its ability to show tissue-specific gene expression patterns' as 'essential for elucidating the paradigm of tissue-specific asynchronous aging.' Reviewer 4 notes the results 'provide useful resources for the field of human genetics of aging' and acknowledges the tool's success in 'simulating age-dependent changes in gene expression.' The asynchronous aging finding is treated as a validated observation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C35",
+      "C42",
+      "C43",
+      "C47",
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "Specific tissue-level findings include: major transcriptional alterations in coronary artery around age 60; sex-specific expression differences across tissues; CDKN2A expression increases with age in most tissues; PCNA and MKI67 expression changes in lung; uterine transcriptional changes coinciding with menopause; two peaks of transcriptional changes in subcutaneous adipose tissue; and tissue-specific patterns of sex-differentiated gene expression.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These specific biological findings are presented as examples throughout the manuscript and are not questioned by any reviewer. Reviewer 1 notes 'the methods and analyses are convincing,' and Reviewer 4 states 'the research design is unique and well-performed.' The reviewers accept these findings as valid demonstrations of the tool's capabilities without raising concerns about their interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "voyAGEr performs Gene Set Enrichment Analysis (GSEA) using the Reactome database, with pathways clustered into families including KEGG and GO terms. The tool enables visualization of module expression over age, including cell type, pathway, and disease enrichment. Example findings include metabolic pathway overlap in adipose tissue peaks and astrocyte marker enrichment in brain cortex modules.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'voyAGEr implements many kinds of interesting R-based tools such as pathway overrepresentation analysis and gene co-expression module analysis, in a way that makes these approaches accessible to non-bioinformaticist aging researchers.' The functional analysis capabilities are accepted as valid features of the tool without methodological concerns.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C61",
+      "C62"
+    ],
+    "result": "Variance analysis shows tissue accounts for ~90% of total variance, donor ~10%, and age ~1%. The majority of GTEx donors contributed samples to multiple tissues, but analyses suggest very limited global confounding between donor and age effects on gene expression.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These methodological validation analyses are presented in supplementary figures and discussed in the manuscript. No reviewer raises concerns about these findings or the potential confounding effects. The authors' interpretation that confounding is limited is implicitly accepted through the lack of reviewer critique on this point.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "Batch effect correction was performed for five conditions (COHORT, SMRIN, DTHHRDY, MHSMKYRS, and number of detected genes), with the COHORT variable being the main batch effect in most non-brain tissues. After correction, PC1 no longer appears explained by COHORT. Example: SFTPA2 expression association with age was spurious before batch correction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The batch correction methodology is described in detail in the Methods section with supporting figures. No reviewer questions the batch correction approach or its effectiveness. Reviewer 1 states 'the methods and analyses are convincing,' implicitly accepting the preprocessing steps including batch correction.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C63",
+      "C64"
+    ],
+    "result": "voyAGEr enables assessment of sex-specific gene expression patterns and their temporal dynamics. The tool corroborates previous findings on sex-differential transcriptomes (e.g., SALL1 and DDX43) while adding temporal resolution to identify when sex-related biases are most prevalent.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes the tool's ability to show 'tissue-specific gene expression patterns' without distinguishing sex-specific analyses as problematic. The validation against Gershoni and Pietrokovski 2017 findings is presented as successful corroboration. No reviewer challenges the sex-specific analysis capabilities or findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C60",
+      "C65",
+      "C66",
+      "C67",
+      "C69",
+      "C70",
+      "C72"
+    ],
+    "result": "The authors acknowledge several limitations: voyAGEr may not be suited for direct tissue comparisons due to tissue-specific preprocessing; sex chromosome-specific results require caution; most GTEx donors had health conditions; age distribution impacts statistical power; and module-based analyses require careful interpretation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'They also acknowledge the limitations of the statistical inference tests and their interpretation in the manuscript, contributing to its transparency.' Reviewer 4 notes 'their algorithm ShARP-LM has limited statistical power due to its calculation within a 16-year window' but accepts this as appropriate for a discovery tool. The limitations are acknowledged and accepted by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C51",
+      "C69",
+      "C70"
+    ],
+    "result": "Statistical power for detecting transcriptional changes is influenced by the age distribution of donors, with higher likelihood of identifying significant alterations in age ranges with more samples (typically older individuals). Downsampling analyses show loss of power but maintenance of considerable correlation with original results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 4 explicitly acknowledges this limitation, stating 'their algorithm ShARP-LM has limited statistical power due to its calculation within a 16-year window' but concludes 'the voyAGEr was developed as a discovery tool, giving researchers easy access to the vast amount of transcriptome data.' The limitation is recognized but not considered disqualifying for the tool's intended purpose.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C73",
+      "C75"
+    ],
+    "result": "voyAGEr is envisaged as a continually evolving resource that can accommodate new data and expand functionalities. The observed changes in gene expression may provide relevant information for diagnostic tools and personalized therapies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'due to the open source approach they or anyone else including but not limited to the present authors can implement additional features in the future. I look forward to using this tool and to staying abreast of its future development.' Reviewer 3 notes 'the authors envision the platform as continuously evolving.' The forward-looking statements are accepted positively.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102"
+    ],
+    "result": "Technical implementation details including: R version 4.1.2 and Shiny for development; Docker Compose and ShinyProxy for deployment; GTEx v8 data processing with specific filtering criteria (CPM threshold, tissue exclusions); normalization using voom/limma; linear modeling approach; FDR control via permutation; GSEA using fgsea and Reactome; WGCNA for module definition; and code availability on GitHub.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly notes 'the authors have shared the code for preprocessing and the tool itself' and 'voyAGEr is open source and available from github.' Reviewer 3 acknowledges 'The authors have shared the code for preprocessing and the tool itself.' The technical methods are accepted without critique, though Reviewer 3 suggests 'the choice of the R shiny platform for visualization may not be the most conducive to extensibility' as a minor consideration for future versions.",
+    "result_type": "MINOR"
+  }
+]

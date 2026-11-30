@@ -1,0 +1,235 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C5",
+      "C16",
+      "C18",
+      "C19"
+    ],
+    "result": "The authors claim that root causal genes represent the initial changes in gene expression that generate patient symptoms, and that no existing algorithms identify root causal genes from data. RCSP is presented as the first method to identify patient-specific root causal genes using a novel statistic.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the novelty and importance of the framework. The editor states 'This work provides an important framework for understanding the primary causes of disease,' and Reviewer 3 notes 'This is a novel use of the causal graph framework to infer root causes in a graph.' No reviewer challenges the claim that this is the first such method.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "The authors claim that RNA-seq introduces measurement error challenges, and that RCSP addresses this by modeling Poisson measurement error and eliminating the need for normalization by sequencing depth through an asymptotic argument where library size N approaches infinity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes 'the authors provide solid empirical evidence that the framework is robust to modest violations of these assumptions,' implicitly accepting the measurement error handling. No reviewer challenges the Poisson modeling or normalization approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C4",
+      "C20",
+      "C37",
+      "C38"
+    ],
+    "result": "RCSP leverages Perturb-seq to learn causal order between genes by identifying surrogate parents, and transfers only the binary presence/absence of causal relations (not exact functional relationships) from single-cell to bulk data to remain robust to discrepancies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises concerns about transferring graph structure from Perturb-seq to bulk RNA-seq, asking 'To what extent are K562 cells...suitable for learning the regulatory structure of CD4+ cells?' and noting sensitivity to false edges. While the authors show robustness in Supplementary Figure 4, the reviewer suggests 'it would be ideal for the RCSP to model or reflect the challenges in correctly identifying the regulatory structure.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C6",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "In synthetic data experiments, RCSP achieved the lowest RMSE compared to ANM, LiNGAM, CausalCell, and regression methods, with statistical significance at Bonferroni-corrected thresholds. RCSP maintained performance across different numbers of clusters and even in cyclic cases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledges 'They also benchmark RCSP under multiple challenging simulation settings, including an analysis of RCSP when the underlying graph is not a DAG,' finding that RCSP performed well. No reviewer challenges the simulation results or comparative performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C109"
+    ],
+    "result": "In AMD data, RCSP correctly identified age as a root cause with D-RCS of 0.46, more than double the nearest gene, and outperformed all other algorithms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges the AMD age detection result. The editor's statement about 'solid empirical evidence' and Reviewer 3's comment that 'The authors addressed all of my comments' suggest acceptance of the real data applications.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "In AMD, RCSP identified few root causal genes (D-RCS concentrated near zero) versus many correlated genes (D-SD concentrated at 0.10). Top genes (MIPEP, SLC7A5, HEATR1) and the enriched pathway 'amino acid transport across the plasma membrane' involve oxidative stress. Drug enrichment identified therapeutic candidates. Clustering revealed four patient subgroups, with one having large RCS scores involving oxidative stress pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges the AMD biological findings. The pathway and drug enrichment results align with known AMD biology, and reviewers do not question these interpretations. Reviewer 3's satisfaction with revisions suggests acceptance of these results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C110"
+    ],
+    "result": "In MS data, RCSP identified root causal genes (MNT, CERCAM, HERPUD2) and pathways (APC-AXIN, EPH-ephrin) involved in T cell infiltration. Three patient clusters were identified, with the green cluster enriched for cathepsin inhibitors and the pink cluster enriched for EPH-ephrin signaling and relapsing-remitting MS subtype. RCSP outperformed all other algorithms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 specifically questions the MS analysis, asking 'What does it mean to analyze CD4+ regulation in disease with a graph that does not consider IL2 (or other cytokine) mediated feedback loops/cycles?' This raises concerns about the DAG assumption in the context of T cell biology. However, the reviewer acknowledges the cyclic simulation analysis, suggesting partial acceptance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "Application to AMD and MS reveals an 'omnigenic root causal model' where a small set of root causal genes drive pathogenesis but impact many downstream genes, resulting in nearly all genes being correlated with diagnosis. This differs from the omnigenic core gene model in that root causal genes lie upstream rather than directly causing disease.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges the omnigenic root causal model concept or its distinction from the core gene model. The editor's acknowledgment of the framework's importance and Reviewer 2's focus on methodological rather than conceptual issues suggest acceptance of this theoretical contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C26",
+      "C100",
+      "C101"
+    ],
+    "result": "RCSP assumes a directed acyclic graph (DAG) where gene expression causes patient symptoms but not vice versa. While cyclic graphs can be transformed to acyclic ones under equilibrium, real biological distributions vary across time.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 identifies the DAG assumption as 'an important weakness,' stating 'it simply is a large simplification of human biology to draw out a DAG including hundreds of genes and a phenotype Y and to claim that the true graph contains no cycles.' The reviewer uses the MS T cell example to illustrate biological feedback loops. However, the reviewer acknowledges the cyclic simulation analysis, leading to mixed evaluation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "RCS quantifies root causal strength rather than root causal effect and cannot identify the direction of unconditional root causal effect. However, the root causal effect and signed RCS do not differ much in practice according to Appendix results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges this limitation or the empirical claim about similarity between root causal effect and signed RCS. The transparent acknowledgment of limitations appears accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99"
+    ],
+    "result": "RCSP has several limitations: it achieves patient but not cell-type specificity due to reliance on bulk RNA-seq; it can only identify root causal genes within the perturbed and measured subset of genes; and it cannot adjust for unknown confounding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly notes these limitations, stating 'in most perturb-seq experiments, the entire genome is not perturbed, and frequently important TFs...are not expressed highly enough to be detected' and suggests 'it would be better to describe it has an algorithm for causal discovery among a set of genes that were perturbed and measured.' The authors' acknowledgment aligns with reviewer concerns.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C108"
+    ],
+    "result": "RCS directly measures the contribution of gene Xi on Y according to its error term Ei without recovering error term values, imposing distributional assumptions, or functional restrictions. RCS is patient-specific and equals zero when Ei is not a cause of Y. Theorem 2 proves Fisher consistency under unconditional d-separation faithfulness.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes 'the theoretical results rely on strong assumptions about the underlying causal mechanisms' but states 'the authors provide solid empirical evidence that the framework is robust to modest violations of these assumptions.' Reviewer 3 confirms 'The methodology has a solid theoretical background.' No specific challenges to the RCS definition or theoretical results are raised.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C102"
+    ],
+    "result": "RCSP is a novel, accurate, scalable and disease-agnostic procedure for performing patient-specific root causal gene discovery.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'The authors tackle an important and ambitious problem' and acknowledges the integration of Perturb-seq and bulk RNA-seq 'is useful.' Reviewer 3 notes 'This is a novel use of the causal graph framework' and confirms 'The authors addressed all of my comments.' The editor's positive summary supports this conclusion.",
+    "result_type": "MAJOR"
+  }
+]

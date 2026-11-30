@@ -1,0 +1,203 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C64",
+      "C65"
+    ],
+    "result": "The authors introduce ProtSSN, a novel pre-training framework that integrates sequential and geometric encoders for protein primary and tertiary structures using a funnel-shaped learning pipeline. The framework combines protein language models (for semantic embedding) and equivariant graph neural networks (for topological embedding) to map protein sequences to functionalities.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this contribution. The editor states 'ProtSSN is a valuable approach that generates protein embeddings by integrating sequence and structural information,' and Reviewer 2 notes 'the authors build a denoising auto-encoder model that incorporates sequence and structure to predict mutation effects.' The methodological approach is accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C32",
+      "C33",
+      "C38",
+      "C52",
+      "C55"
+    ],
+    "result": "ProtSSN demonstrates exceptional predictive performance across extensive experiments on three benchmarks comprising over 300 deep mutational scanning assays, outperforming other zero-shot learning methods while maintaining minimal trainable parameters. The model shows superior performance particularly on thermostability prediction compared to sequence-only models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on the performance claims. While the editor notes 'improved prediction of mutation effects on thermostability compared to competing models,' Reviewer 2 observes 'the authors included a previous method, SaProt, that similarly uses protein structure to predict the effects of mutations...They see that SaProt performs similarly to their method.' Reviewer 1 initially raised concerns about exclusion of best-performing ProteinGym methods (EVE, GEMME) that 'outperform ProtSSN models,' though later noted 'my concerns have been addressed.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C69",
+      "C70",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81"
+    ],
+    "result": "The authors curate two new single-site mutation benchmarks (DTm and DDG) for assessing protein thermostability under consistent experimental conditions, measuring thermostability using ΔTm and ΔΔG values respectively. DTm consists of 66 protein-environment pairs and 2520 mutations, while DDG comprises 36 data points and 829 mutations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the dataset contribution but express concerns about its quality and scope. Reviewer 2 notes 'the authors curate a new dataset of assays measuring thermostability' as a strength, but raises a significant weakness: 'These new benchmarks contain on average measurements of less than a percent of all possible point mutations...It is unclear what sorts of protein regions these mutations are more likely to lie in; therefore it is challenging to make conclusions about what a model has necessarily learned.' The reviewer also notes redundancy: 'several assays in this new benchmark seem to be similar to each other, such as four assays on ubiquitin performed in pH 2.25 to pH 3.0.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "Ablation studies demonstrate that integrating equivariance when embedding protein geometry significantly improves prediction performance, using hidden representations from prefix models outperforms hardcoded attributes, and ESM2-t33 with 650 million parameters achieves optimal performance. Six EGNN layers are sufficient, and deeper networks do not improve performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these ablation study findings. The editor describes the work as having 'well-executed comparisons,' and Reviewer 1 appreciates 'the breadth of the analysis and comparisons to other methods.' The technical design choices are implicitly accepted through the lack of specific critique.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50",
+      "C51"
+    ],
+    "result": "ProtSSN demonstrates robustness to variations in input protein structures, with minimal performance difference between AlphaFold2 and ESMFold-derived structures across all benchmarks. ProtSSN shows 3-5 times less performance variation than ESM-if1 and MIF-ST when comparing folding strategies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these robustness claims. The comparative analysis is accepted as part of the 'well-executed comparisons' noted by the editor, and no specific concerns are raised about the folding method comparisons.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C17",
+      "C18",
+      "C21",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C66",
+      "C67",
+      "C68"
+    ],
+    "result": "The authors identify limitations in existing approaches: sequence-based methods face challenges in encoding geometric aspects and capturing structure-sensitive properties; there lacks fundamental evaluation for thermostability prediction; and existing benchmarks lack accurate measurements and environmental labels despite their importance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly support these motivational claims by accepting the need for the proposed solution. Reviewer 2 states 'there is potential to improve our predictions...by incorporating structure,' validating the gap identified. The motivation for new benchmarks is accepted, though Reviewer 2 questions the execution rather than the need.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C53",
+      "C54"
+    ],
+    "result": "ProtSSN outperforms MSA-based methods across taxa except for viruses, where precise identification of conserved sites is crucial for positive mutations, especially in spike proteins.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This claim relates to Reviewer 1's concern about MSA-based methods. The reviewer initially noted that 'the best-performing methods on ProteinGym are excluded from the paper (e.g., EVE-based models and GEMME)' and later commented 'my concerns have been addressed' but added 'what seems to remain are some semantical disagreements...Do MSAs and other embedding methods lead to some notable type of data leakage? Does this leakage qualify as \"x-shot\" learning under current definitions?' This suggests ongoing uncertainty about the comparison framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40"
+    ],
+    "result": "ProtSSN demonstrates consistency in providing high-quality fitness predictions of thermostability, achieving top performance with minimal variance in bootstrapping experiments (50% sampling, 10 independent runs).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these stability claims. The statistical validation through bootstrapping is accepted without critique as part of the overall methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C19",
+      "C20",
+      "C27",
+      "C28",
+      "C34",
+      "C37"
+    ],
+    "result": "Background claims establishing the context of protein engineering, including definitions of protein engineering, the role of deep learning, challenges in the field, and established biological principles about protein structure-function relationships and thermostability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are background and contextual claims that reviewers do not challenge. They represent established knowledge in the field and provide motivation for the work, which reviewers implicitly accept by focusing their critiques on the novel contributions rather than the background.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "Comparative observations about other methods: structure-based models (ESM-if1, MIF-ST) show higher performance on thermostability benchmarks; protein language models cannot fully replace structure-based analysis; MSA-based methods have computational costs and quality dependencies; and there is a practical need for zero-shot solutions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These comparative claims are accepted by reviewers as part of the analysis. Reviewer 1's concerns were about missing comparisons rather than disagreement with the comparisons that were made, and these concerns were noted as 'addressed' in revision.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C47",
+      "C71",
+      "C72",
+      "C73"
+    ],
+    "result": "Methodological details about ProtSSN implementation: the model uses noise sampling to emulate random mutations, is pre-trained on CATH v4.3.0 with 30,948 structures, removes proteins exceeding 2000 AAs, and uses frozen ESM2-t33 for node features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these implementation details. Reviewer 1 initially requested more methodological clarity ('there is no section in the methods about how other models were used'), but this concerned baseline comparisons rather than ProtSSN's own implementation, and was noted as addressed in revision.",
+    "result_type": "MINOR"
+  }
+]

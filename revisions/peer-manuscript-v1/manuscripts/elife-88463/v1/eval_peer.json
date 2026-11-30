@@ -1,0 +1,203 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C30",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C63",
+      "C64",
+      "C122",
+      "C170",
+      "C181",
+      "C182",
+      "C183"
+    ],
+    "result": "The authors introduce napari-MM3, a complete and modular image analysis pipeline for mother machine data implemented as a plugin for the napari viewer. The software takes advantage of napari's high-level interactivity, supports both traditional computer vision and deep learning segmentation methods, and has been tested with multiple species (E. coli, B. subtilis, S. pombe), mother machine designs, and optical configurations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the tool and its features without raising concerns. One reviewer states the tool 'comes with two different previously published methods to segment cells (classical image transformation and thresholding as well as UNet-based analysis)' and notes it 'comes with a graphical user interface and example scripts.' Another reviewer describes it as having an 'integrated one-stop pipeline' with an 'interactive user-friendly interface' and 'great 2D/3D visualization and annotation support.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C85",
+      "C86",
+      "C87"
+    ],
+    "result": "The authors report performance metrics showing that napari-MM3 can process a single-channel stack of several hundred time frames in less than 5 seconds and a typical 25 GB experiment in under an hour on consumer-grade hardware, with performance on par with other recently published mother machine software.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these performance claims. The performance data is presented in Table 1 with specific timing measurements, and reviewers accept the software's speed and efficiency without critique.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "The authors tested napari-MM3 on four publicly available mother machine datasets from other labs (DeLTA, MoMA, BACMMAN, and molyso datasets), processing all with minimal parameter adjustments. Performance was quantified using Jaccard index, achieving JI of 0.98-1.0 on three datasets and 0.92 on the Lugagne et al. dataset, with most errors in the latter arising from misclassification near channel openings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this validation work. One reviewer notes the tool 'compare[s] qualitatively and quantitatively well with the results of widely accessible tools developed by others (BACNET, DelTA, Omnipose)' and states there is 'solid evidence for their robust performance based on comparison with other methods and use of datasets from other labs.' However, one reviewer notes 'the diversity of datasets used in this study is limited.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C97",
+      "C98"
+    ],
+    "result": "The pre-trained DeLTA model did not generalize well to the authors' data, but after training a new model with representative data, accurate segmentation was achieved.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this finding. It is presented as part of the comparative analysis and demonstrates the need for model retraining when applying deep learning methods to new datasets, which aligns with the paper's broader discussion about training data requirements.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C99",
+      "C103",
+      "C104",
+      "C124",
+      "C163",
+      "C171"
+    ],
+    "result": "The authors demonstrate that all four analysis methods (BACMMAN, DeLTA, MM3 Otsu, and MM3 U-Net) yield essentially identical correlations between key physiological parameters (birth length vs. generation time, elongation rate, and added length), and that distributions and the hierarchy of CVs are preserved across methods, showing that these measurements are robust to the choice of analysis pipeline.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings without objection. One reviewer states the methods 'compare qualitatively and quantitatively well' and notes 'solid evidence for their robust performance.' The data is presented in Figure 4 with clear visualizations of the correlations and distributions across methods.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C113",
+      "C114"
+    ],
+    "result": "Despite robust correlations, the authors observed systematic discrepancies in absolute measurements between methods. The classical MM3 Otsu method systematically generated 5-10% larger cell masks than U-Net-based methods (MM3 U-Net, DeLTA, BACMMAN), and cell birth and division times were shifted by one to two time frames on average due to expanded cell boundaries in the classical method.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these findings. One reviewer notes that 'machine-learning methods for image segmentation reproduce average quantities of training datasets, such as the length at birth or division' and that 'differences in training can propagate to differences in measured average quantities.' The systematic nature of these discrepancies is documented in Figures 4 and 5.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C32",
+      "C19",
+      "C20"
+    ],
+    "result": "The authors demonstrate the 'WYPIWYG' (What You Put Is What You Get) principle by training Omnipose models separately on Otsu-generated and U-Net-generated masks. The systematic discrepancy in training masks propagated to model output: models trained on larger Otsu masks generated larger masks, while models trained on smaller U-Net masks output smaller masks, showing that pixel-level variation in training data can bias spatial and temporal measurements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding. One reviewer explicitly states 'machine-learning methods for image segmentation reproduce average quantities of training datasets' and notes 'this result is not surprising but good to remember before interpreting absolute measurements of cell shape.' The authors emphasize this is 'a well-studied feature of machine learning methods in general' rather than a flaw in Omnipose specifically.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C158"
+    ],
+    "result": "The authors discuss the implications of the 5-10% variance in segmented cell size, noting it is comparable to CVs of several physiological parameters. They identify inherent limitations in spatial measurement accuracy arising from difficulty in distinguishing cell boundaries by eye, with uncertainties typically comparable to pixel size rather than optical resolution. They recommend 10% as a conservative lower bound for uncertainty when comparing absolute spatial measurements of bacterial cell size.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these interpretations and recommendations. One reviewer notes the finding that 'differences in training can propagate to differences in measured average quantities' is 'not surprising but good to remember.' The discussion provides practical guidance for researchers about measurement limitations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C123",
+      "C14",
+      "C38",
+      "C40",
+      "C41"
+    ],
+    "result": "The authors state their main goal is to lower the barrier to entry in image analysis, which has been a primary obstacle in adopting the mother machine. They identify that existing tools often require programming experience, command-line familiarity, and extensive image analysis knowledge, and that workflows frequently require moving between multiple interfaces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on whether this goal is achieved. One reviewer states 'it was difficult to assess the user-friendliness of the new GUI' but notes it 'appears to be valuable and promising for the field.' Another reviewer notes 'based on the presentation of the manuscript, it is not clear that the goals are fully achieved' and points out 'there is little evidence that this tool has been adopted by other labs.' The software's potential is acknowledged, but actual demonstration of improved accessibility to non-experts is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C128",
+      "C129",
+      "C135",
+      "C136",
+      "C137",
+      "C138",
+      "C139",
+      "C140",
+      "C141",
+      "C142",
+      "C143"
+    ],
+    "result": "The authors discuss the shift toward deep learning methods in the field and compare traditional computer vision versus deep learning approaches. They note deep learning's key strength is generalization to new conditions, but identify the main barrier as construction of training data. They provide practical guidance on training data requirements (50-100 images for passable results, thousands for optimal performance) and methods to reduce annotation time.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this discussion. One reviewer notes the manuscript includes 'general recommendations' that 'look pretty useful' though suggests they 'might be more appropriate to put it in the GitHub repo or a documentation page.' The practical guidance is accepted as valid, though its placement in the manuscript versus documentation is questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C147",
+      "C148",
+      "C149",
+      "C150",
+      "C151"
+    ],
+    "result": "The authors compare deep learning-based and non-learning tracking methods, finding no significant difference in performance for steady-state growth in the mother machine where cells are confined to one dimension. They note that in both cases, tracking errors nearly always arise from segmentation errors, though deep learning tracking may offer advantages for cases with substantial cell movement or dramatic morphological changes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these findings about tracking performance. The comparison is presented as part of the broader discussion of method selection, and the nuanced assessment of when each approach is appropriate is accepted without critique.",
+    "result_type": "MINOR"
+  }
+]

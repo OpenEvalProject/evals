@@ -1,0 +1,153 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41"
+    ],
+    "result": "RNNs trained with varying levels of noise and regularization exhibit different representational strategies for relevant and irrelevant stimuli. Low noise-low regularization networks show maximal representation (high decodability of all stimuli including width), high noise networks show intermediate suppression (poor width decoding), and medium noise-medium regularization networks show minimal representation (weak coding of both dynamically and statically irrelevant stimuli). Statically irrelevant information (width) is more strongly suppressed than dynamically irrelevant information (color) across all parameter regimes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as a 'valuable analysis of the effect of two parameters on representations of irrelevant stimuli in trained RNNs' (Reviewer 2) and note the work 'provides a clear demonstration of how noise and metabolic costs may affect the information coding' (Reviewer 3). The systematic exploration of hyperparameter space and resulting representational regimes is accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C68",
+      "C69",
+      "C70",
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "Neural recordings from primate PFC show learning-related changes consistent with a minimal representational strategy: XOR (relevant) coding strength increased significantly, width (statically irrelevant) coding decreased significantly, color (dynamically irrelevant) decodability decreased during the color period, and firing rates decreased overall with learning while remaining low during the color period but increasing during the shape period. Relevant and irrelevant representations remained orthogonal throughout learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these experimental findings as valid observations. Reviewer 1 notes the paper 'shows that, in a neural circuit, the information that is decodable and the information that is task-relevant may relate in very different ways' and provides 'insight as to how neural representations may be transformed as a task is learned.' The data itself is not questioned, though its interpretation in terms of metabolic cost is challenged separately.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C52",
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "result": "Medium noise-medium regularization RNNs show learning-related changes qualitatively similar to PFC data: XOR decodability increases significantly, color decodability decreases significantly during the color period, and width decodability decreases significantly during the shape period, while shape and color decodability during the shape period do not change significantly.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers note the match is 'highly qualitative' (Reviewer 1) with 'time scales, activity levels, and decoding accuracies involved are all different between the model and recording data.' Reviewer 2 states 'the change in dynamics of 'color' representations in the prefrontal cortex only qualitatively matches RNN dynamics and may arise from other causes.' The similarity is acknowledged but its mechanistic interpretation is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C5",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "In medium noise-medium regularization networks, suppression of dynamically irrelevant stimuli (color during the color period) is achieved through activity-silent, sub-threshold dynamics where negative input weights drive neural activity into the rectified region of the ReLU nonlinearity, producing zero firing rates and no metabolic cost. This mechanism allows the information to be preserved sub-threshold and later utilized when combined with shape inputs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 explicitly states this mechanism 'appears to be incomplete and does not explain clearly enough how representations of 'color' which are suppressed through negative input weights become un-suppressed in the presence of the second variable 'shape'.' Reviewer 3 notes 'there is no way to say that the 2-neuron models are in any way informative of what happens in brain neurons, or even larger artificial networks' and requests firing rate profiles from larger networks to validate the mechanism.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "Mathematical analysis of a simplified linear model predicts that optimal performance requires strong relevant coding, weak irrelevant coding, and small overlap, while minimizing metabolic cost requires both relevant and irrelevant coding to be weak. When jointly optimized, performance decreases with both noise and regularization, relevant coding strength has a non-monotonic relationship with noise, and irrelevant coding depends primarily on regularization while overlap depends on noise. These predictions are confirmed in RNN simulations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers describe the mathematical analyses as 'rigorous and nicely documented' (Reviewer 3) and note the theoretical calculations are part of what makes the work valuable. The theoretical framework itself is not challenged, though its application to interpreting biological data is questioned separately.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C85",
+      "C86"
+    ],
+    "result": "Different settings of biologically relevant hyperparameters (noise and metabolic costs) yield qualitatively different dynamical regimes in RNNs, with increasing noise and regularization leading to increasing suppression of irrelevant information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is acknowledged as a core contribution. The editor's summary states the work 'provides a valuable analysis of the effect of two commonly used hyperparameters, noise amplitude and firing rate regularization, on the representations of relevant and irrelevant stimuli in trained recurrent neural networks.' All reviewers accept this systematic exploration as valuable.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C104",
+      "C105",
+      "C106",
+      "C107"
+    ],
+    "result": "Differences between model and data (such as shape decodability decreasing while color increases during the shape period in data but not models) may arise from hierarchical sensory encoding upstream of PFC where geometric features (shape, width) are processed differently from color. Width was strongly represented early in learning and maintained high cross-generalized decoding even after learning, possibly because it is a more potent sensory feature.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these observations and the authors' acknowledgment of model limitations. Reviewer 1 explicitly notes 'comparisons only make sense in terms of *changes* between early and late learning' and that 'time scales, activity levels, and decoding accuracies involved are all different,' which aligns with the authors' discussion of these differences.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94"
+    ],
+    "result": "The findings that PFC filters out task-irrelevant information and adopts a minimal representational strategy are consistent with previous literature showing similar filtering in various PFC tasks and low-dimensional representations. The results likely generalize beyond PFC to other brain regions, as regularization has been shown important for matching neural data in motor cortex and grid cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These contextualizing claims based on literature are not challenged by reviewers. They serve to situate the findings within the broader field and are supported by appropriate citations that reviewers do not question.",
+    "result_type": "MINOR"
+  }
+]

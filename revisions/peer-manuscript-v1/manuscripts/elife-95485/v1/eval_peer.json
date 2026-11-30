@@ -1,0 +1,183 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C8",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "CausalXtract is a flexible computational pipeline that integrates live-cell image feature extraction with causal discovery methods, combining network-based and information-based frameworks to discover causal and time-lagged effects from live-cell imaging data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly affirm the pipeline's design and approach. The editor states it 'convincingly illustrates' the application, one reviewer calls it 'a very nice paper' with the method 'nicely presented,' and another notes the 'text is clear and concise.' No concerns are raised about the overall pipeline architecture or methodology.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C73"
+    ],
+    "result": "CausalXtract's tMIIC method discovers causal effects overlooked by classical Granger-Schreiber causality approaches by using a graph-based framework that addresses the limitations of Granger-Schreiber causality, which is too restrictive and may infer spurious associations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support the theoretical contribution. One reviewer states the method is 'nicely presented in connection to Granger-Schreiber causality and to the novel graphical conditions used to infer latent variables and based on a theorem about transfer entropy.' The theoretical framework (Theorem 1) and its implications are accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C22",
+      "C77",
+      "C78",
+      "C84",
+      "C85"
+    ],
+    "result": "Benchmarking results demonstrate that tMIIC matches or outperforms state-of-the-art methods (PC and PCMCI+) in terms of precision, recall, and F-score, while running orders of magnitude faster on biologically relevant datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the benchmarking results. One reviewer notes 'tMIIC compares favourably to PC and PCMCI+ methods using different kernels on synthetic datasets,' and another emphasizes 'Performance, robustness' as strengths. The editor confirms the study 'convincingly illustrates' the application. One reviewer does note that 'comparison on our own synthetic datasets can always be criticized' but attributes this to 'the absence of a common benchmark in this domain' rather than a flaw in the work.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C4",
+      "C28"
+    ],
+    "result": "CausalXtract discovers novel biological findings: CAFs directly inhibit cancer cell apoptosis independently from anticancer treatment, and treatment increases cancer cell perimeter.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these novel findings without challenge. One reviewer specifically mentions 'convincing inference results with respect to both known and novel effects between those components and their contact.' The editor describes the application as 'convincing' and the study as 'important.' No concerns are raised about these specific biological discoveries.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "CausalXtract confirms known results from earlier studies: treatment increases cancer cell apoptosis and cancer-immune interactions while decreasing cancer cell division rate; CAFs stimulate cancer cell migration and increase their area.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these confirmatory findings as part of the overall 'convincing inference results with respect to both known and novel effects.' The validation of known results strengthens confidence in the method but is treated as supporting rather than primary evidence.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C5",
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "result": "CausalXtract uncovers multiple antagonistic effects at different time delays, including biphasic relationships between cell division and eccentricity, and between apoptosis and area, with results robust to variations in sampling rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These time-lagged findings are accepted as part of the overall 'convincing' demonstration. One reviewer notes the method tackles 'learning causal interactions from temporal data which is an open problem in presence of latent variables,' implicitly supporting the temporal discovery capabilities. No specific concerns are raised about these antagonistic effects.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C27",
+      "C48",
+      "C49"
+    ],
+    "result": "CausalXtract's feature extraction module (CellHunter+) performs detection, tracking, and extraction of cellular morphodynamic features using established algorithms (CHT, Munkres) and extracts 15 descriptors across four categories.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the feature extraction methodology without challenge. The editor notes the authors 'go through a step-by-step description of how to extract the features they are interested in from the raw data.' One reviewer confirms 'The authors provide the code to review,' supporting reproducibility of the feature extraction process.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C66",
+      "C67"
+    ],
+    "result": "The tMIIC causal discovery module is adapted from MIIC and uses time-unfolded networks to account for temporal correlations, combining constraint-based and information-based principles to improve edge sensitivity and handle latent variables without requiring ad hoc conditioning rules.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support the methodological approach. One states 'The core of the method tMIIC of the authors is nicely presented' and another notes the method 'appears to be robust.' The theoretical foundations and advantages over traditional methods are accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C80",
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "Benchmarking demonstrates tMIIC's robustness to overestimated maximum lag in stationary data, and its ability to handle nonstationary variables through multiple self-loops, consistent with observations in real-world cellular ecosystem data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These robustness findings are implicitly accepted as part of the overall positive assessment of 'Performance, robustness' noted by one reviewer. The connection between benchmark and real-world observations strengthens the validation but receives no specific critical commentary.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C42",
+      "C43",
+      "C44",
+      "C45"
+    ],
+    "result": "The tumor-on-chip experimental system used for validation includes cancer cells, immune cells, CAFs, and endothelial cells under four experimental conditions, with 36 video crops analyzed totaling 46,935 frames.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the experimental system without challenge. The editor describes it as 'a challenging application for the analysis of tumor-on-chip ecosystem data,' and one reviewer notes 'A full application to tumor-on-chip cellular ecosystems data' as a strength. The experimental design is treated as appropriate for the validation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "The source code, demo notebook, and benchmark comparison tools are publicly available for reproducibility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm code availability. One states 'The code and dataset are available online for the reproducibility of the results' and another notes 'The authors provide the code to review' as a strength. This supports transparency and reproducibility of the work.",
+    "result_type": "MINOR"
+  }
+]

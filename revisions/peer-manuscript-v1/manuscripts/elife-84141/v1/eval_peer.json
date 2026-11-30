@@ -1,0 +1,247 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "The endotaxis algorithm is implemented as a 3-layer neural circuit with four cell types (resource, point, map, and goal cells) that uses biologically realistic structures and Hebbian learning rules. Map cells learn environmental topology through recurrent synapses that converge to the adjacency matrix, while goal cells produce signals that decline systematically with distance from targets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers 1 and 2 explicitly praise the model as 'highly compelling,' 'novel,' and note the ideas are 'interesting' with 'generally clear' presentation. Reviewer 3 acknowledges the model provides 'a general mechanism for goal-directed behaviour in a biologically plausible neural form' and describes the algorithm's elegant features. No reviewer challenges the core circuit architecture or learning mechanisms.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C18",
+      "C53"
+    ],
+    "result": "The map cell network effectively computes shortest graph distances, allowing an agent making local turning decisions to maximize the goal signal and reach targets by the shortest possible path without high-level planning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 describes this as a 'compelling' aspect of the model and notes the framework will be 'very important' for understanding navigation circuits. Reviewer 3 acknowledges the approach 'relates closely to previous models' that use graph structures and activity propagation. No reviewer disputes the mathematical validity of this computation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C24",
+      "C60",
+      "C61",
+      "C62",
+      "C63"
+    ],
+    "result": "Endotaxis performs well across diverse graph structures (ring, binary tree, Tower of Hanoi), achieving perfect navigation over ~9 steps at 1% noise and outperforming random walks by factors of 10-100.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'The Endotaxis model performed reasonably well across different environments and different types of goals.' Reviewer 3 notes results are 'fairly straightforward given the simplification' but acknowledges the model can 'approach goal locations' on 'different graph structures.' The quantitative performance claims are not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C26",
+      "C56",
+      "C57"
+    ],
+    "result": "The model's parameter tuning is generous (10-20% tolerance) but faces biological constraints from exponential goal signal decay and finite neuronal signal-to-noise ratios, though animals can discriminate 1% stimulus differences.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes the authors 'discovered a critical level of network gain, beyond which task performance drops' and that 'This critical level approximately matched analytical derivations.' Reviewer 3 observes 'it is perhaps helpful to see that there is a viable range of values of the gain for which the mechanism works, that is, it is not highly dependent on precise tuning.' The biological constraints are acknowledged implicitly through discussion of parameter ranges.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C28",
+      "C67"
+    ],
+    "result": "A saturating activation function improves navigation range by factors of 1.5-2.2 through a normalizing effect that keeps peak map output constant.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes the results show 'the parameters interact in expected ways' and does not challenge the nonlinear activation function results. The improvement is presented as a technical enhancement that reviewers accept without objection.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C69",
+      "C9"
+    ],
+    "result": "Endotaxis explains mice homing behavior where animals navigate the shortest route back to an entrance on first visit without retracing steps, as demonstrated in simulations matching experimental observations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 acknowledges 'the separation of goals from states can be used flexibly e.g. the homing behaviour (a goal state is learned before any of the map is learned).' The experimental observation from Rosenberg et al. 2021 is cited without challenge, and the simulation results are accepted as demonstrating this capability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C70",
+      "C71",
+      "C10"
+    ],
+    "result": "Endotaxis with habituation mechanisms can implement efficient patrolling behavior. Real mice patrol mazes >85% of the time with efficiency between optimal and random, matching endotaxis simulations at intermediate noise levels.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes 'the patrolling behaviour (a goal cell that monitors all states for how recently they were visited)' as an example of flexible use of the model. The experimental observations from Rosenberg et al. 2021 are cited, and the model's ability to reproduce intermediate efficiency is not disputed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "The mushroom body in arthropods contains circuit elements similar to endotaxis (Kenyon cells as point/map cells, output neurons as goal cells, with appropriate plasticity and connectivity), and insects can use odors as navigational landmarks.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises significant concerns: 'it goes substantially beyond any available evidence to claim that KC connectivity could support the acquisition of a graph (in the form of an adjacency matrix) representing the structure of the environment: KCs show sparse distributed activity (not one active node per state); it seems unlikely that any two arbitrary KCs can (rapidly) become connected; and as yet has not been demonstrated that KC connectivity is plastic at all.' This directly challenges the biological plausibility of the insect brain mapping.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "Hippocampal place cells show properties consistent with endotaxis predictions: rapid appearance, sparse activation, variable field sizes, and sudden formation via dendritic plateau potentials with multi-second plasticity windows.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 notes 'the discussion of mammalian brains focussed exclusively on the hippocampus without any link to olfaction, which feels like a missed opportunity' and suggests the olfactory tubercle as an alternative mapping. Reviewer 3 also states 'I was also surprised not to see any discussion of internally generated sequential activity in the hippocampus as a possible mechanism for the look-ahead needed to evaluate the goal distance gradient.' These comments indicate the hippocampal mapping is incomplete rather than wrong.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C84",
+      "C87",
+      "C89",
+      "C90",
+      "C77",
+      "C80",
+      "C81",
+      "C82",
+      "C83"
+    ],
+    "result": "Endotaxis relates to but differs from the successor representation and reinforcement learning: it uses policy-independent adjacency matrices rather than discounted future occupancy, externalizes action selection, learns from single reinforcements, and integrates latent learning with goal-directed navigation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 extensively discusses the relationship to prior work, noting 'Closely related ideas have been explored in previous work' and lists multiple policy-independent SR-like mechanisms that 'would be useful to discuss,' including Baram et al., Kaelbling, Piray and Daw, and Fang et al. The reviewer states 'there are some aspects of how the work relates to previous literature that it would be useful to clarify,' indicating the distinctions claimed are not fully convincing as presented.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "Endotaxis distinguishes itself from prior navigation models through forward signal propagation from current location, goal neurons that respond to rewarding features, continuous operation without phase separation, and feed-forward neuromorphic implementation without unexplained control schemes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 acknowledges 'The current authors argue that the current algorithm has several desirable features with respect to such previous work' including that readout 'does not require explicit 'look-up' and activation of the goal node' and 'does not require any separate control or rules for learning vs. navigation phases.' While noting 'some issues addressed in previous models, such as uncertainty over the current state or probabilistic state(-action) transitions are not addressed,' the reviewer accepts these as distinguishing features.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Endotaxis operates continuously ('always on') without separating learning and navigation phases, can build cognitive maps from zero knowledge enabling reliable goal-directed navigation, but does not implement advanced spatial reasoning like action chunking or internal route planning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes this as a distinguishing feature, stating the model 'does not require any separate control or rules for learning vs. navigation phases.' The limitations are acknowledged by the reviewer as explicit boundaries of the model rather than failures. Reviewer 2 states the framework 'will likely be very important for understanding how the hippocampus (and other memory/navigation-related circuits) interfaces with other processes.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50",
+      "C7",
+      "C4"
+    ],
+    "result": "Animals navigate using real-world trial-and-error (vicarious trial and error behaviors) across species, similar to chemotaxis strategies that are universal among motile animals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes 'It is also interesting to link the mechanism of exploration of neighbouring states to observed scanning behaviours in navigating animals.' Reviewer 1 describes the chemotaxis framework as 'compelling from an evolutionary perspective.' The behavioral observations are cited and not challenged by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C3",
+      "C5",
+      "C6",
+      "C47"
+    ],
+    "result": "Neural components of endotaxis are found across species from insects to humans, and the model represents a brain module that could interface between spatial-sensing and taxis systems, building on evolutionarily ancient chemotaxis circuits.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states the hypothesis is 'compelling from an evolutionary perspective and a mechanistic perspective.' Reviewer 2 notes 'the brain co-opts its ancient ability to navigate up odor gradients (chemotaxis)' as compelling. The Editor's assessment calls it 'a framework inspired by chemotaxis' that is 'valuable.' The evolutionary framing is broadly accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C1",
+      "C64",
+      "C65"
+    ],
+    "result": "Animals face three navigation challenges (exploration, memorization, navigation to targets), and personal experience suggests routes rarely involve more than 9 successive decisions, similar to chess openings of ~10 moves.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These contextual claims frame the problem but are not substantively evaluated by reviewers. They are accepted as reasonable framing without challenge. The 9-step navigation range aligns with the model's demonstrated performance at 1% noise.",
+    "result_type": "MINOR"
+  }
+]

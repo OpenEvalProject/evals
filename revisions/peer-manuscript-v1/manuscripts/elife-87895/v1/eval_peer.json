@@ -1,0 +1,205 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "The authors developed a high-performance computational framework using a spin glass model with tunable epistasis (β parameter) and clonal interference (mutation rate μ). The implementation includes algorithmic advances for efficient fitness computation, strain storage, and dilution, enabling simulations at realistic population sizes (~100 million cells) and timescales (~10,000 generations).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly praised the computational framework as a major contribution. Reviewer 1 called it 'an important advance' that allows 'explicit modeling of microscopic epistasis in non-SSWM scenarios.' Reviewer 2 highlighted 'the author's astute choice of model' and noted the 'high performance algorithm developed in this work lays the foundation for formulating data driven approaches.' The editor described it as 'compelling, with its rigorous use of models.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C24",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C75",
+      "C76"
+    ],
+    "result": "Stronger microscopic epistasis (increasing β) slows fitness trajectory growth independent of clonal interference levels. This occurs through two mechanisms: more fixed mutations are required to reach the fitness peak (each providing less progress), and beneficial mutations become rarer at any given fitness level. The epistatic interaction generates new beneficial mutations as fixation events occur.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly affirmed this finding, stating 'the authors have shown that epistasis generically slows down the growth of fitness trajectories regardless of the amount of clonal interference' and praised the mechanistic explanation: 'epistasis leads to a broadening of the distribution of fitness increments, leading to the fixation of a large number of mutations that confer small benefits.' The data analysis was described as 'quite solid' with conclusions 'well supported by quantitative macroscopic models.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "The effect of clonal interference on fitness trajectories depends on epistasis strength. Without epistasis (β=0), increasing clonal interference accelerates trajectories. With sufficiently strong epistasis (β≥0.25), clonal interference does not quantitatively affect trajectory speed, indicating the role of clonal interference depends intimately on the underlying fitness landscape.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly confirmed this result: 'in the absence of epistasis, clonal interference speeds up the growth of fitness trajectories, but leaves the growth unchanged in the presence of epistasis.' This finding was highlighted as addressing a key challenge in the field, with the reviewer noting it demonstrates how 'the role of clonal interference depends intimately on the underlying fitness landscape.' No concerns were raised about this conclusion.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C111",
+      "C113",
+      "C114",
+      "C116",
+      "C117",
+      "C118",
+      "C119"
+    ],
+    "result": "Any macroscopic fitness-parameterized model describing a microscopic process must depend intrinsically on the mutation rate (level of clonal interference), contrary to standard fitness-parameterized frameworks where mutation rate is treated as independent. Clonal interference modifies the conditional distribution of fitness effects ρ_μ(ΔF|F) by suppressing fixation of low-effect mutations, causing the effective landscape to depend on μ.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledged this finding, noting the authors 'employ more simplified macroscopic models that are informed by their empirical findings, to reveal the mechanistic origins' of their observations. The reviewer described the data analysis as 'quite solid' without raising concerns about this specific conclusion. The finding addresses a theoretical gap in fitness-parameterized modeling approaches.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C21"
+    ],
+    "result": "Hill-climbing dynamics on a random sparse fitness landscape with pairwise epistatic interactions cannot reproduce the slow, low-exponent power law trajectories observed in Lenski's LTEE, even with clonal interference, suggesting other factors like structured interactions may be necessary.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This negative result is implicitly accepted by reviewers as it contextualizes the model's scope. Reviewer 2 noted the model 'is capable of recapitulating several complex aspects of microbial evolution' while acknowledging it has limitations. The claim is presented as a boundary condition for the model rather than a failure, and no reviewer challenged this interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C123"
+    ],
+    "result": "For all nonzero β values, the expected beneficial fitness increment behaves linearly as a function of fitness in both SSWM and clonal interference regimes—a phenomenon known as global/macroscopic epistasis. As epistasis strength increases, the beneficial mutation rate also becomes increasingly linear with fitness.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 implicitly accepted this finding as part of the mechanistic explanation, noting the authors 'employ more simplified macroscopic models that are informed by their empirical findings.' The emergence of global epistasis from the microscopic model is consistent with cited prior work (Reddy and Desai, 2021), and no reviewer questioned this observation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95"
+    ],
+    "result": "A random walk model that neglects dynamical correlations between genes qualitatively reproduces the effect of epistasis on fitness trajectories. The model predicts monotonically decreasing exponents and increasing fixation numbers with β, explained by a diffusive flux mechanism where broadening of the fitness increment distribution generates new beneficial mutations from accumulated deleterious ones.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledged the mechanistic modeling, stating the authors 'employ more simplified macroscopic models that are informed by their empirical findings, to reveal the mechanistic origins of the epistasis mediated slowing down of fitness growth.' The qualitative consistency between the random walk model and full simulations was not challenged, though the reviewer noted it neglects correlations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C121",
+      "C122"
+    ],
+    "result": "The simulation approach enables probing microscopic details challenging to obtain experimentally (distribution of fitness effects, rank over time) and allows study of regimes (strong epistasis, strong clonal interference) that have eluded previous theoretical study.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly stated the framework 'represents an important advance with respect to these previous approaches, allowing for the explicit modeling of microscopic epistasis in non-SSWM scenarios.' Reviewer 2 emphasized 'the high performance algorithm developed in this work lays the foundation for formulating data driven approaches' and noted potential for 'utilizing data generated by such models to train machine learning algorithms.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C128",
+      "C134"
+    ],
+    "result": "The two-point correlation function χ₂(t_w,Δt) relates directly to the substitution trajectory through a simple identity, providing a novel link between spin glass physics techniques and microscopic population genetics. The four-point correlator χ₄ contains no additional information beyond χ₂.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 noted 'the paper also includes an interesting analysis of dynamical correlations between mutations, using tools developed in the spin glass literature' and stated 'spin glass physics has already provided significant insights into a wide range of topics in the life sciences' with this work 'carr[ying] this approach forward.' No concerns were raised about these technical connections.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C31",
+      "C40",
+      "C49",
+      "C50",
+      "C51",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C62",
+      "C68",
+      "C81",
+      "C85",
+      "C88",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C126"
+    ],
+    "result": "Background claims establishing the prevalence of microscopic epistasis and clonal interference in evolution, limitations of SSWM and macroscopic models, properties of the spin glass fitness model, and computational efficiency advantages of the implementation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background and methodological claims are implicitly accepted by all reviewers as they provide context for the main findings. Reviewer 1 noted 'previous works that explicitly modeled microscopic epistasis typically assumed strong selection & weak mutation (SSWM)' confirming the gap being addressed. Reviewer 2 acknowledged the model's basis in 'spin glass physics' and its computational advantages. No reviewer challenged these foundational claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C124",
+      "C135",
+      "C136",
+      "C138",
+      "C139"
+    ],
+    "result": "Speculative claims about future applications: measuring epistasis strength experimentally via beneficial mutation rate as a function of fitness; potential effects of horizontal gene transfer on fitness trajectories; and using fitness trajectory dependence on clonal interference to measure epistasis strength in experimental systems.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These forward-looking suggestions are implicitly accepted as reasonable extensions. Reviewer 2 noted 'there is considerable scope for utilizing data generated by such models to train machine learning algorithms for quantifying parameters associated with epistasis, clonal interference, and the distribution of fitness effects in laboratory experiments,' indicating support for the translational potential of the work.",
+    "result_type": "MINOR"
+  }
+]

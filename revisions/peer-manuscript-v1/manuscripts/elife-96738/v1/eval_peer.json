@@ -1,0 +1,300 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C24",
+      "C121",
+      "C122"
+    ],
+    "result": "The authors developed a computational workflow for rapid annotation of insect regulatory sequences and created a searchable database resource with enhancer predictions for 33 insect genomes spanning five orders and over 360 million years of evolution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize this as 'an unparalleled community resource' and state that 'the established database will be a welcome community resource.' One reviewer notes 'the paper clearly presents the resource' and that 'weaknesses from the previous version were appropriately corrected in this revision, as the authors improved data availability including with genome annotation resources.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C36",
+      "C37",
+      "C38",
+      "C40"
+    ],
+    "result": "Using SCRMshaw, the authors predicted over 2.8 million regulatory sequences (1,164,354 unique sequences after merging) across 33 insect species, with a median enhancer length of 740-750 bp after filtering outliers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these quantitative results without challenge. The editor's summary states the authors 'present a convincing pipeline for insect genome regulatory annotation across 33 insect genomes spanning 5 orders,' implicitly accepting the scale and scope of predictions reported.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C5",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49"
+    ],
+    "result": "SCRMshaw predictions target specific loci rather than random genomic locations, with 3-4% of loci showing significantly more predictions per locus than expected by chance, consistent with identifying multiple 'shadow' enhancers in specific loci.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the 'independent comparisons of real predictions with simulated predictions' as strengthening the conclusions. The editor notes that 'the authors employ several independent downstream analyses to support the validity of their enhancer predictions,' which includes these simulation experiments demonstrating non-random targeting.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C6",
+      "C50",
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "SCRMshaw predicts enhancers in orthologous loci across diverged species at rates significantly higher than random expectation (>2.4× fold enrichment for 10-12 species), suggesting successful identification of conserved or convergent enhancers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize this finding, with one stating 'this cross-species analysis, and the inherent suggestion that training datasets generated in flies can predict a cis-regulatory activity in distant insects, is interesting.' The editor notes that the pipeline 'can be used across long divergence times to computationally annotate regulatory genome regions.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C7",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61"
+    ],
+    "result": "SCRMshaw predictions show highly significant overlap (35-68% in most species) with regions of accessible chromatin identified by ATAC-seq and FAIRE-seq, with fold enrichments of 1.66-3.45, providing strong evidence for effective enhancer prediction across diverse genomes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge 'the independent comparisons of real predictions with simulated predictions and with chromatin accessibility data' as strengthening conclusions. The editor states these analyses 'support the validity of their enhancer predictions for a subset of these genomes,' directly endorsing the chromatin accessibility validation approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C8",
+      "C62",
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "result": "In vivo reporter gene validation in transgenic D. melanogaster achieved a 77% success rate for imaginal disc activity (17/22 sequences), with 45% (10/22) showing correct tissue specificity for wing and/or haltere discs, consistent with previous SCRMshaw validation rates of 65-80%.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize 'functional validation through reporter gene analysis' as strengthening conclusions about the high true-positive rate. The editor notes 'the prediction of true positive enhancer identification rates and in vivo reporter gene assays offer some insight into the rates of successful prediction,' accepting these validation results while noting inherent limitations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71"
+    ],
+    "result": "The validation success rates may underestimate true performance due to several factors including cross-species testing in D. melanogaster, methodological limitations, potential silencer activity, and enhancer pleiotropy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not explicitly challenge these speculations, they note important caveats. One reviewer states 'the work here is limited by the field-wide lack of an independently validated set of tissue specific enhancers that could be used to directly benchmark this pipeline,' and the editor emphasizes 'the output of SCRMshaw regulatory annotation should be regarded as another prediction-generating tool,' suggesting uncertainty about the true validation rates.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81"
+    ],
+    "result": "Almost all training sets predicted multiple enhancers in certain loci at rates exceeding random expectation, consistent with shadow enhancers. The authors propose that shadow enhancers come in at least two types: those using similar regulatory mechanisms (as identified by SCRMshaw) and those using different mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the shadow enhancer findings or interpretations. The acceptance of the non-random clustering results (discussed in another result group) implicitly supports these shadow enhancer conclusions, as they are directly derived from the same simulation analyses that reviewers endorsed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "SCRMshaw's ability to find putatively orthologous enhancers opens opportunities for studying enhancer evolution, though the observed number of common loci likely understates true results due to limitations in ortholog calling, target gene assignment, and uneven species sampling.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the evolutionary implications without challenge. One reviewer notes the work 'will be of interest to the computational genomics, evolutionary biology, and gene regulation fields.' The authors' acknowledgment of limitations in orthology mapping is consistent with reviewers' general acceptance that this is an initial annotation requiring refinement.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C86",
+      "C87",
+      "C88",
+      "C89"
+    ],
+    "result": "The regulatory annotations represent initial '1.0' versions that will be revised over time, with estimated true-positive rates of 50-85% (most likely >70%) for most training sets, making this a useful resource for both large-scale and small-scale studies of insect regulatory genomes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly endorse the resource's utility. One states 'the SCRMShaw tool is certainly useful and worth of consideration for the large community of genome scientists working on insects.' Another notes 'their available analysis pipeline itself will be useful to the community.' However, reviewers emphasize caveats, with the editor stating 'the output of SCRMshaw regulatory annotation should be regarded as another prediction-generating tool' and one reviewer noting it 'should be combined with other sources of evidence to be practical.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C97",
+      "C98",
+      "C99",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "Specific in vivo validation results for individual predicted enhancers from ex, klu, ush, hth, Ubx, and psq loci across D. melanogaster, T. castaneum, A. mellifera, and A. aegypti, showing varied patterns of imaginal disc activity with some predictions showing expected tissue specificity and others showing no activity or activity in non-targeted tissues.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these detailed validation results without specific challenge. The editor's statement that 'functional validation through reporter gene analysis strengthen their conclusions' encompasses these specific experimental results. The detailed presentation of both positive and negative results is consistent with reviewers' acceptance of the overall ~77% validation rate.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "SCRMshaw is a computational method that uses machine learning to predict enhancers based on k-mer distributions from training sets of 15-30 known enhancers, requiring only a sequenced genome and training data. The method can leverage D. melanogaster enhancer data for cross-species prediction in diverged insects (160-345 MY) with ~75% success rate, suggesting hidden sequence homologies in insect enhancers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the SCRMshaw methodology without challenge. One reviewer notes 'the approach seem to be relatively accurate' and acknowledges 'the inherent suggestion that training datasets generated in flies can predict a cis-regulatory activity in distant insects, is interesting.' The editor states the work presents 'a convincing pipeline,' endorsing the methodological approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C1",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "Background claims establishing the importance of regulatory sequence annotation: genome annotations rarely include regulatory sequences despite their significance; CRM discovery has been historically difficult; insects represent 65-90% of animal species but share little non-coding sequence conservation; and regulatory mutations drive evolution and disease.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these background claims. One reviewer explicitly states 'this work fills a large gap in current methods and resources for predicting regulatory regions of the genome, a task that has long lagged behind that of coding region prediction and analysis,' directly endorsing the problem statement and motivation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "The 33 annotated species span five orders and over 360 MY of evolution, representing ~10% of annotated insect species with scaffold-level assembly. A small number (<0.1%) of unusually large predicted regions (>2 kb) were observed, likely resulting from insufficient repeat masking or assembly errors, with minimal overall impact after filtering.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the scope and quality control measures without challenge. The editor's summary explicitly states the work covers '33 insect genomes spanning 5 orders,' endorsing the phylogenetic scope. The handling of outlier predictions is consistent with reviewers' acceptance of the overall methodological rigor.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C119",
+      "C120"
+    ],
+    "result": "Reporter lines displayed basal expression in several embryonic tissues (hemocytes, caudal visceral mesoderm, proventriculus) even without enhancer sequences, possibly due to the UAS construct, complicating interpretation of embryonic enhancer activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these observations about background expression. The authors' transparent reporting of this technical limitation is consistent with reviewers' overall assessment that the work demonstrates appropriate methodological rigor and honest presentation of results and limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C90",
+      "C96",
+      "C100",
+      "C108",
+      "C114",
+      "C115"
+    ],
+    "result": "Background information on the biological functions of genes selected for validation (ex, klu, ush, hth, Ubx, psq) based on their known roles in tissue development and gene regulation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these background claims about gene functions, which are well-established in the literature and appropriately cited. These claims provide necessary context for interpreting the validation experiments.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C18",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "result": "μGUIDE is a general Bayesian framework that combines a Multi-Layer Perceptron (MLP) for automatic feature extraction with a Neural Posterior Estimator (NPE) using normalizing flows to estimate posterior distributions of tissue microstructure parameters from any biophysical model without acquisition constraints.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly affirm the framework's novelty and generalizability. The editor states it is 'an important novel deep-learning framework' with 'convincing evidence for generalizing the method to use data from different protocol acquisitions and work with models of varying complexity.' Reviewers 2 and 3 confirm the framework's two-module architecture and its ability to work across different models without requiring manually defined summary statistics.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C37",
+      "C38",
+      "C39",
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "μGUIDE achieves approximately 1500-fold computational speedup over MCMC (0.02s vs 29.3s per voxel) through its amortized inference approach, making Bayesian inference practical for large datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'By using the NPE module, the repetitive evaluation of the forward model is avoided, thus making the framework computationally efficient.' The computational efficiency is a key contribution acknowledged by all reviewers, with no concerns raised about the timing comparisons or the amortized nature of the method.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "Comparison with MCMC on simulated data shows that μGUIDE produces sharper, less biased, and more accurate posterior distributions than the classical Bayesian approach.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes 'superior performance to conventional Bayesian approaches' and Reviewer 3 confirms the authors 'validated their method well with the state-of-the-art.' No reviewer questions the MCMC comparison results shown in Figure 3, indicating acceptance of these performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C42",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "result": "The MLP module's automatic feature extraction captures additional information compared to manually defined summary statistics, resulting in 5.2-fold lower bias, 2.6-fold lower uncertainty, 2.7-fold lower ambiguity, and 6.4-fold lower dispersion in parameter estimates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'The results show that the MLP module can capture additional information compared to manually defined summary statistics.' Reviewer 3 highlights as a main contribution that 'The whole framework allows the user to avoid manually defining summary statistics, which may be slow and tedious and affect the quality of the results.' The quantitative improvements are not questioned by any reviewer.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48"
+    ],
+    "result": "μGUIDE successfully identifies and highlights model degeneracies, with degeneracy increasing with model complexity: Ball&Stick shows no degeneracy, Standard Model shows some (mainly at tissue boundaries), and extended-SANDI shows the most (in complex white matter regions).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'The results show the framework has promise in identifying degeneracy.' Reviewer 3 emphasizes as a main contribution that 'The methodology allows the quantification of the inherent model's degeneration and how it increases with strong noise' and notes the work 'promotes tackling, analyzing, and considering the degenerated nature of the most used models in brain microstructure estimation.' No concerns are raised about the degeneracy detection methodology or results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C67"
+    ],
+    "result": "Application to an epilepsy participant demonstrates that μGUIDE's uncertainty and ambiguity measures can guide clinical interpretation, showing high confidence in axonal signal fraction estimates but low confidence in orientation dispersion index estimates within the lesion.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes that the authors 'showed the utility of their proposal by computing complex parameter descriptors automatically' and that the work helps 'clinicians decide which parameters are the most reliable and better interpret microstructure changes within diseased tissue.' The pathological example is accepted without critique.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C99",
+      "C100",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "μGUIDE was validated on three biophysical models of increasing complexity (Ball&Stick, Standard Model, extended-SANDI) using both simulations (1 million per model) and real dMRI data from healthy volunteers and epilepsy participants acquired on a Connectome 3T scanner.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'The authors tested the proposal by tackling three different biophysical models for brain tissue and using data with characteristics commonly used by the diffusion-MR-microstructure research community.' The validation approach is affirmed by all reviewers with no methodological concerns raised.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "μGUIDE provides three summary measures from posterior distributions: Maximum A Posteriori (MAP) for best estimate, uncertainty (interquartile range relative to prior), and ambiguity (FWHM relative to prior), plus a method to identify degenerate distributions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These measures are central to the framework's utility and are discussed by reviewers in the context of quantifying confidence and degeneracy. Reviewer 3 notes the framework provides 'rich probabilistic information (uncertainty and degeneracy) on the parameters.' No concerns are raised about these definitions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C56",
+      "C79"
+    ],
+    "result": "μGUIDE can potentially be extended to other organs and imaging modalities (e.g., NEXI, mcDESPOT, VERDICT, EEG/MEG) and can guide acquisition protocol optimization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly notes 'convincing evidence for generalizing the method to use data from different protocol acquisitions' and the framework's model-agnostic nature is a key contribution acknowledged by all reviewers. These are presented as future applications rather than demonstrated results, which reviewers accept.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "μGUIDE has limitations including model-dependency (training is model-specific) and the requirement to predetermine the number of features extracted by the MLP, though this can be matched to the number of parameters being estimated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These limitations are stated by the authors and not contested by reviewers. Reviewer 2's comment that 'The authors have addressed all the raised concerns' after revision suggests any initial concerns about limitations were satisfactorily addressed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "μGUIDE builds on prior work (Jallais et al., 2022) and uses Masked Autoregressive Flows (MAFs) which have shown superior performance compared to Mixture Density Networks (MDNs) used in other recent work (Karimi et al., 2024).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states the authors 'improve the work of Jallais et al. (2022) by including a novel module capable of automatically learning feature selection.' The technical choices and comparisons to related work are accepted without challenge.",
+    "result_type": "MINOR"
+  }
+]

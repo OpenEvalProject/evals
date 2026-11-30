@@ -1,0 +1,189 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C9",
+      "C23",
+      "C82"
+    ],
+    "result": "FLiSimBA is a computational framework that accurately simulates fluorescence lifetime data for biological applications. The simulated histograms closely matched experimental histograms, and statistical comparisons showed no significant differences between simulated and experimental data for both fitted P1 and empirical lifetime.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirm the tool's utility and accuracy. The editor states 'FLiSimBA is readily available in MATLAB and Python' and reviewers note 'the simulations and their analyses were done systematically and rigorously' and 'FliSimba can be useful for guiding and validating fluorescence lifetime imaging studies.' No concerns were raised about the simulation framework's validity or accuracy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22"
+    ],
+    "result": "Autofluorescence, afterpulse, and background signals differentially affect fitted P1 and empirical lifetime measurements. Autofluorescence decreased both metrics, while afterpulse and background only significantly affected empirical lifetime. These biases decreased at higher photon counts, resulting in both less bias and less noise.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings without challenge. One reviewer explicitly states the authors 'demonstrate how common factors (autofluorescence, background, and sensor expression) will affect lifetime measurements' and notes this work 'highlight[s] how these artifacts occur differently depending on analysis method.' The systematic characterization of noise sources is treated as a key contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C26",
+      "C27"
+    ],
+    "result": "The minimum detectable difference (MDD) in fluorescence lifetime decreases as sensor photon counts and number of repeated measurements increase. For example, approximately 300,000 photons are needed to detect a P1 change of 0.006 or lifetime change of 5 ps with five measurements per group.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this analysis. One reviewer notes the simulations 'could define useful parameters such as the minimum number of photons required to detect a specific lifetime' and the editor states the tool 'provides practical guidance for both lifetime imaging experiments and biosensor development.' No concerns were raised about the MDD calculations or their utility.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "Hybrid detectors (HBDs) and GaAsP PMTs showed similar performance in terms of minimum detectable differences despite HBDs having narrower IRF widths and no afterpulsing. This is because photon noise dominates over IRF noise in lifetime measurements, resulting in little improvement in SNR for fluorescent protein-based sensors in biological applications.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this hardware comparison. The systematic analysis is treated as part of the tool's utility in 'Hardware evaluation' as mentioned in the manuscript figures. One reviewer notes the simulations provide 'useful guidelines for experimental designs,' which would include hardware selection decisions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C78"
+    ],
+    "result": "Fluorescence lifetime measurements show dependence on sensor expression levels in biological settings due to autofluorescence and background signals. As sensor photon counts increase, this dependence decreases and plateaus. The results challenge the conventional view that lifetime is independent of sensor expression and define quantitative thresholds where expression-level independence is achieved.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this finding. One reviewer states the authors 'contradict any claims of FLIM sensor expression insensitivity to fluorescence lifetime' and notes this 'should bring to awareness an issue that new users of lifetime biosensors may not be aware of and that experts, while aware, have not quantitatively determine the conditions where these issues arise.' This is treated as a major conceptual contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C87"
+    ],
+    "result": "Developing sensors with emission spectra outside autofluorescence ranges or reducing background signals can significantly reduce or eliminate sensor expression dependence. With no autofluorescence, fitted P1 becomes completely independent of sensor expression, while empirical lifetime shows reduced dependence. Lower background primarily benefits empirical lifetime measurements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these innovation-focused findings. One reviewer notes 'This work will also point to future directions for improving experiments using fluorescence lifetime biosensors and the development of new sensors with more favorable properties.' The quantitative specification of sensor properties is treated as valuable guidance for future development.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C81"
+    ],
+    "result": "Multiplexed fluorescence lifetime imaging using sensors with different lifetimes is feasible with small lifetime separations. Deconvolution accurately recovered photon numbers for each sensor, and statistical power analysis showed that even 0.5 ns separation can enable detection of 5% intensity changes under appropriate expression conditions. This enables simultaneous detection of multiple signals dynamically.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly support this finding. The editor states 'the evidence supporting the tool's utility in distinguishing between multiple lifetime signals is compelling, indicating strong potential for multiplexed dynamic imaging.' One reviewer notes the simulations 'uncovered conditions in which two different lifetime signals could be distinguished' and could determine 'whether certain multiplexing could be feasible.' This is treated as a significant innovation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C60",
+      "C61"
+    ],
+    "result": "The fluorescence lifetime of FLIM-AKAR follows a double exponential decay with time constants τ1=2.14 ns and τ2=0.69 ns, as previously determined.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not directly challenge these specific parameter values, one reviewer raises a critical limitation: 'The analyses have relied on a key premise that the fluorescence lifetime in the system can be described as a two-component discrete exponential decay. This means that the experimenter should ensure that this is the right model for their fluorophores a priori.' This indicates the model assumption is a constraint on the tool's applicability.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C4",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "FLIM allows measurement of absolute signal levels independent of sensor concentration, enabling comparison of biological signals across animals and time periods. This represents an established advantage of the technique over intensity-based imaging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these established properties of FLIM as background knowledge. The editor acknowledges 'FLiSimBA...for modeling experimental limitations in Fluorescence Lifetime Imaging Microscopy (FLIM)' without questioning the fundamental advantages of FLIM. These claims serve as context for the study's contributions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C2",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "result": "FLIM's advantage of sensor concentration independence breaks down in biological experiments when multiple factors (autofluorescence, background light, dark current, afterpulse) are present. Prior simulation work did not consider these factors, making previous simulations useful in vitro but not readily applicable in biological settings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this motivation for the study. One reviewer states the authors 'aimed to determine previously uncharacterized contributions of tissue autofluorescence, detector afterpulse, and background noise on fluorescence lifetime measurement interpretations.' The gap in prior work is accepted as justification for the current study.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C79",
+      "C80"
+    ],
+    "result": "Fitted parameters like fitted P1 are preferred over empirical lifetime when histograms can be described by multi-exponential decay and sufficient photons are collected, because they are less sensitive to background interference. Empirical lifetime is used when decay is too complex or photon counts are too low for fitting.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not explicitly challenge this recommendation, it is directly related to the key limitation raised: the dependence on a two-component exponential model. One reviewer notes 'the experimenter should ensure that this is the right model for their fluorophores a priori,' which implies the preference for fitted parameters is conditional on model suitability.",
+    "result_type": "MINOR"
+  }
+]

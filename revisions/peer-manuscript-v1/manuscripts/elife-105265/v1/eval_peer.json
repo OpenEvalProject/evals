@@ -1,0 +1,122 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C55",
+      "C56"
+    ],
+    "result": "The Product neutrality function better predicts double-mutant fitnesses in the SGA yeast dataset than Additive or Minimum neutrality functions across a broad range of fitness defects, with median residuals near zero for Product (-0.8% at 72% fitness) versus systematic biases for Minimum (-16.8%) and Additive (9.8%).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers accept this empirical finding. The editor states the authors 'reach the valuable conclusion that the product function is a good null model.' Reviewer 2 notes 'the study confirmed that the product function outperformed other neutral functions' and calls this 'valuable for researchers.' Reviewer 3 states the authors 'adequately addressed the comments' and 'the paper has improved,' indicating acceptance of the data analysis.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "result": "For gene pairs associated with different GO biological processes, the Product neutrality function provides a good description with small systematic residuals, while Additive and Minimum functions show large systematic residuals. Gene pairs in the same biological process show larger deviations from Product neutrality.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these GO-based analyses. Reviewer 2 acknowledges the dataset has been 'previously used in studies exploring epistatic interactions' and this study 'affirms the validity' of prior work. The biological process analysis is consistent with the overall acceptance of the Product function's superiority and is not questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23"
+    ],
+    "result": "Colony growth follows a biphasic pattern, and the linear colony expansion rate is proportional to the square root of exponential growth rate. From the Product neutrality function perspective, fitnesses based on colony expansion rates are mathematically equivalent to fitnesses based on single-cell exponential growth rates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this mathematical relationship connecting colony and single-cell growth. Reviewer 1's concerns focus on the applicability of bacterial models to yeast, not on the colony growth mathematics. This derivation serves as a bridge justifying the use of growth models and is implicitly accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C53",
+      "C54"
+    ],
+    "result": "The Scott-Hwa bacterial growth model, which incorporates metabolic and translational sectors with growth-optimizing feedback, produces double-mutant fitnesses that follow the Product neutrality function better than Additive or Minimum functions. This arises from feedback regulation ensuring equal flux through sectors. Without feedback, the model would follow Minimum neutrality.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises serious concerns about applying the Scott-Hwa bacterial model to yeast: 'there is no valid justification for linking these two systems' and 'Yeast cells lack this regulatory mechanism [ppGpp-mediated regulation], making it inappropriate to directly apply bacterial growth models to yeast.' Reviewer 1 also notes that 'for neither the Scott-Hwa model nor the Weiße model has it been demonstrated that the entire model quantitatively fits experimental data from yeast.' While the model produces Product neutrality mathematically, its biological relevance to yeast is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C31",
+      "C59",
+      "C60"
+    ],
+    "result": "The Product neutrality function does not accurately predict fitnesses for beneficial mutations in the Scott-Hwa model. With beneficial mutations, growth-optimizing feedback causes proteomic resource reallocation that leads to compound effects where double-mutant fitnesses exceed predictions from all three neutrality functions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this specific finding about beneficial mutations. This is presented as a limitation of the Product function's applicability and is consistent with the manuscript's focus on deleterious mutations in the SGA dataset. No reviewer disputes this observation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C39"
+    ],
+    "result": "In the more complex Weiße model incorporating nutrient intake, transcription, translation, and Michaelis-Menten kinetics, the Product neutrality function generally performs better than Additive or Minimum functions. Parameter pairs involving translation follow the Scott-Hwa model closely, while transport/metabolism/transcription pairs follow Product neutrality even more closely. Deviations from Product neutrality are driven by nonlinear Michaelis-Menten kinetics, governed by parameter γ.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 challenges the applicability of the Weiße model to yeast: 'In the original paper by Weiße et al. (PNAS, 2015), however, the model parameters were fitted solely to experimental data from E. coli, and the model's applicability to yeast was never assessed.' Reviewer 1 emphasizes that 'A positive correlation between growth rate and RNA/protein ratio, often observed in yeast, supports only a limited portion of either model, and does not constitute validation of the models as a whole.' The mathematical results are not disputed, but their biological relevance to yeast is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C54"
+    ],
+    "result": "Growth-optimizing feedback that ensures flux balance across cellular sectors is proposed as the mechanistic origin of the Product neutrality function, causing interdependence of cellular processes that maximize growth rates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 directly challenges this mechanistic interpretation: 'The authors seem to regard growth-optimizing feedback as the mechanistic origin of the multiplicative model. However, the importance of growth-optimizing feedback in explaining product neutrality heavily depends on the very specific framework of the Scott-Hwa model.' Reviewer 1 argues that 'Using such a narrow model to explore the mechanistic origin of product neutrality observed on a genome-wide scale appears to be inappropriate' and that 'Arguments based on either the Scott-Hwa model or the Weiße model fail to account for the generality of product neutrality across diverse genetic perturbations.'",
+    "result_type": "MAJOR"
+  }
+]

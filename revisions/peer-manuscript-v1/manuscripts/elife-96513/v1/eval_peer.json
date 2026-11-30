@@ -1,0 +1,171 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C10",
+      "C40",
+      "C49",
+      "C51",
+      "C52"
+    ],
+    "result": "The mwSuMD method is an improved adaptive sampling approach based on traditional SuMD that can address complex binding processes and conformational transitions intrinsically linked to protein dynamics that are out of reach of classic MD. The method is designed to yield mechanistic descriptions of structural events and has wide applicability across membrane and cytosolic proteins, with compatibility across multiple MD engines (ACEMD, NAMD, GROMACS, OPENMM).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the method's value and applicability. One reviewer states 'The mwSuMD method is solid and valuable, has wide applicability and is compatible with the most world-widely used MD engines.' Another notes the method 'can assist in the sampling of complex binding processes' and has 'potential to have broad applicability in structural biology and pharmacology.' The methodological foundation is accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C41",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "mwSuMD with 100 ps time windows and RMSD supervision using SMscore produced the best results for AVP binding to V2R (minimum RMSD 3.85 Å, mode 4.40 Å), outperforming both SuMD and other mwSuMD parameter combinations. The RMSD metric is recommended for well-characterized complexes while distance metrics are necessary when structural information is limited.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these methodological optimization results. The comparative performance data and parameter recommendations are presented as simulation outcomes that reviewers implicitly accept by not questioning them. The method validation through AVP:V2R binding is treated as solid evidence for the approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C18",
+      "C19"
+    ],
+    "result": "mwSuMD identified V2R residues E184ECL2, P298ECL3, and E303ECL3 as involved during AVP binding, though these residues are not in contact with the ligand in the orthosteric complex and have not yet been characterized through mutagenesis studies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not explicitly challenge this finding, one reviewer notes that 'validation of the findings, even computationally through for instance in silico mutagenesis study, is advisable.' This suggests the prediction requires further validation, indicating uncertainty about the significance of these residues without experimental or additional computational confirmation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C42"
+    ],
+    "result": "mwSuMD simulated AVP dissociation from V2R approximately 10 times faster than SuMD, with ECL2 and ECL3 slightly more involved during association than dissociation, consistent with findings in other GPCRs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these unbinding simulation results. The comparative efficiency claim and the observation about ECL involvement are presented as direct simulation outcomes supported by citation to analogous findings in other GPCRs, which reviewers accept without challenge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26"
+    ],
+    "result": "mwSuMD simulated PF06882961 binding to GLP-1R and receptor activation through multistep supervision, achieving RMSD of 3.79±0.83 Å to the active state structure. The simulation captured key structural transitions including counterclockwise TM6 rotation and active-like conformations of the central polar network consistent with cryo-EM structures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as a demonstration of the method's capability. One reviewer notes the study 'has the potential to provide novel insight into GPCR functionality,' implicitly accepting the GLP-1R activation simulation as valid. The structural transitions are compared to experimental structures without reviewer challenge, indicating acceptance of the results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C27",
+      "C29",
+      "C30"
+    ],
+    "result": "mwSuMD successfully simulated G protein binding to GPCRs: β2AR:Gs binding achieved minimum RMSD of 3.94-3.96 Å in two of three replicas, and A1R:Gi binding reached RMSD ≈5 Å in about 50 ns, while 1 μs of classic MD failed to produce productive engagement (RMSD >40 Å).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these G protein binding results. The comparison demonstrating mwSuMD's effectiveness over classic MD is presented as evidence of the method's capability to sample rare events, which reviewers implicitly accept by not questioning the findings or methodology.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C33",
+      "C34"
+    ],
+    "result": "mwSuMD simulated Gs binding to GLP-1R with two of three replicas reaching RMSD ≤10 Å for Gsα. Replica 2 achieved RMSD of 7.59±1.58 Å (Gα), 12.15±2.13 Å (Gβ), and 13.73±2.24 Å (Gγ). The simulation showed stabilization of PF06882961 and destabilization of GDP, and identified a hidden interaction between D344 and R385 proposed to be important for Gs coupling.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer specifically highlights the D344-R385 interaction as having 'potential to provide novel insight into GPCR functionality' but notes 'validation of the findings, even computationally through for instance in silico mutagenesis study, is advisable.' This indicates the finding is interesting but requires further validation, making the evaluation uncertain rather than fully supported.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C3",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C47",
+      "C48"
+    ],
+    "result": "For the first time, the complete sequence from inactive GPCR to GDP release was simulated without energy bias. mwSuMD identified structural changes implicated in GDP dissociation: AHD opening, αG-α4 loop conformational change, and rupture of GDP-D295Gα hydrogen bond. The αG-α4 loop's role is supported by experimental data, and its sequence divergence among G protein isoforms suggests involvement in selectivity. The β6-α5 loop conformational change appears to occur after GDP release rather than initiating it.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this as a novel achievement. One states the manuscript 'provides solid evidence that the mwSuMD approach can assist in the sampling of complex binding processes, leading to useful findings for GPCR activity, including resolution of interactions not seen experimentally.' The mechanistic insights about GDP release are supported by citations to experimental validation, which reviewers do not challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C50"
+    ],
+    "result": "mwSuMD trajectories can serve as a backbone for further MD sampling aimed at quantifying or predicting transition kinetics using approaches like path collective variable metadynamics, Markov state models, or machine learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is presented as a future application and potential of the method. Reviewers do not challenge this claim, and given their overall positive assessment of the method's capabilities and broad applicability, this proposed extension is implicitly accepted as reasonable.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C1",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C11",
+      "C12",
+      "C13",
+      "C28",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "Background claims about GPCRs (structure, function, drug target statistics, classification), MD methods (limitations of classic MD, characteristics of biased vs. unbiased methods), SuMD algorithm description, and methodological details (force fields, MD engines, mwSuMD implementation specifics).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are established facts supported by citations or methodological descriptions that reviewers do not question. They provide necessary context and technical details for the study but are not novel findings. Reviewers accept these as accurate background information.",
+    "result_type": "MINOR"
+  }
+]

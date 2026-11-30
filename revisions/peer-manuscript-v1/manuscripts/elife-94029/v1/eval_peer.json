@@ -1,0 +1,131 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C28",
+      "C29",
+      "C30",
+      "C51"
+    ],
+    "result": "AlphaFold pLDDT scores correlate with experimental measures of protein flexibility (RMSD and LDDT between unbound and bound structures), allowing identification of residues that move upon binding. Lower pLDDT scores correspond to regions with higher conformational changes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly identifies this as a strength: 'pLLDT is predictive of flexible residues, which they could target for conformational sampling during docking.' The reviewers do not challenge the correlation analysis or the utility of pLDDT for identifying flexible residues.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C50"
+    ],
+    "result": "Interface-pLDDT (average pLDDT of interfacial residues) discriminates docking quality with AUC of 0.86, and a threshold of 85 classifies 79% of targets accurately with 75% precision, distinguishing correct from incorrect AFm binding orientations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises concerns about using interface-pLDDT: 'Using pLDDT on the interface region to identify good/bad models is likely suboptimal...AFm provides a direct score to evaluate the quality of the interaction (ipTM or Ranking Confidence). The authors should use these to separate good/bad models...or at least show that these scores are less good than the one they used.' This suggests the metric choice may not be optimal, though the authors' revision addressed reviewer comments.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C37",
+      "C38",
+      "C39",
+      "C49"
+    ],
+    "result": "AlphaRED improves docking predictions for AFm failures on DB5.5 benchmark: 93 of 97 failed targets show improved interface-RMSD, achieving 63% success rate (DockQ > 0.23) overall and generating acceptable-quality or better predictions for 62% of targets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the improvement but note its limitations. Editor states 'for cases where AFm is not as successful, the improvement is more significant, although the accuracy of prediction is also notably lower.' Reviewer 3 notes 'the improvement is substantial (red dots in Fig 6), but no models reach a very high accuracy (Fnat ~0.5 compared to 0.8 for the good AFm models).' The improvement is accepted but characterized as modest for good AFm predictions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C5",
+      "C40",
+      "C41"
+    ],
+    "result": "On antibody-antigen targets, AlphaRED achieves 43% success rate compared to AFm's 20%, more than doubling performance on this challenging subset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes 'The evidence for the ReplicaDock approach being more predictive than AFm is particularly convincing for the antibody–antigen test case.' Reviewer 3 identifies this as a strength: 'Impressive increase in performance on AB-AG set (although a small set and no proteins).' The improvement is accepted though the dataset size limitation is noted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C42"
+    ],
+    "result": "For targets with good AFm predictions (interface-pLDDT > 85), AlphaRED refinement produces minimal improvements in docking accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly states 'The level of improvement is modest for cases where AFm is successful.' Reviewer 3 notes 'The improvements on the models where AFm is good are minimal (if at all).' This finding is consistently acknowledged across reviews.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "On blind CASP15 targets (not in AFm training), AlphaRED substantially improves predictions, exemplified by target T205 where interface-RMSD improved from 11.4 Å (AFm) to 2.84 Å (AlphaRED).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 initially requested more detail: 'For the CASP15 targets where this bias is absent, the presentation was very brief. In particular, I'm interested in seeing how AFm helped with the docking?' After revision, Reviewer 2 stated 'This revision has addressed my previous comments,' suggesting the evidence became more convincing but the initial presentation was insufficient.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C22"
+    ],
+    "result": "Most benchmark targets in DB5.5 were included in AFm training, creating potential training bias where measured success rates represent an upper bound.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly raised this concern: 'As admitted by the authors, the AFm predictions for the main dataset are undoubtedly biased because these structures were used for AFm training. Could the authors find a way to assess the extent of this bias?' The authors acknowledge this limitation, and reviewers accept it as a caveat to the results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C53"
+    ],
+    "result": "AlphaRED computational cost is 5-7 hours on a 24-core CPU cluster (~100 CPU-hours per target), substantially less than AFSample which requires ~1000× more compute time than baseline AFm.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 challenges the computational comparison: 'The estimates of computing costs for the AFsample are incorrect (check what is presented in their paper). What are the computational costs for RepliaDock global docking?' This suggests the computational cost claims may be inaccurate or incompletely presented.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "result": "The study uses a curated dataset of 254 protein targets from Docking Benchmark 5.5, classified by flexibility (rigid/medium/difficult based on RMSDUB), including 67 antibody-antigen complexes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the dataset composition. Reviewer 3 notes 'The antibody-antigen dataset is small. It could easily be expanded to thousands of proteins' but does not challenge the validity of the current dataset, only suggesting expansion for future work.",
+    "result_type": "MINOR"
+  }
+]

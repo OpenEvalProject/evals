@@ -1,0 +1,145 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C52",
+      "C53"
+    ],
+    "result": "The VEXAT model is presented as a novel muscle model that can replicate muscle responses to length changes across multiple scales (small, mid-range, and large perturbations) while being computationally efficient with few states, and outperforms Hill-type models in capturing impedance and active lengthening responses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the value and novelty of the model. The editor states 'the evidence presented to support the model is solid, since it outperforms Hill-type models in a variety of conditions.' Reviewer 1 notes 'the authors succeed in demonstrating the need to incorporate titin in muscle models' and that the model 'accurately predicts in situ force.' Reviewer 2 confirms 'this model is the first to simultaneously include both' crossbridge and titin stiffness and that 'the choice of data sets is excellent and provide a robust test of the model's ability to predict forces over a range of length perturbations.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "The VEXAT model's performance in simulating the Kirsch et al. 1994 stochastic perturbation experiments shows that at 90 Hz it achieves a VAF of 89% (within the experimental range of 78-99%), while the Hill model achieves only 58% VAF. However, both models show greater phase shift than biological muscle at low frequencies, and neither model matches the experimental VAF at 15 Hz perturbations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the model's improved performance over Hill-type models but note limitations. Reviewer 2 states 'it is not clear to me, either physiologically or in the model, what drives the shift from the high stiffness in short-range perturbations to the somewhat lower stiffness in mid-range perturbations.' The authors themselves acknowledge in C10 that 'the low frequency phase response of the model can be improved,' indicating incomplete capture of biological muscle behavior across all frequency ranges.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C83",
+      "C84",
+      "C82"
+    ],
+    "result": "In simulations of the Herzog and Leonard 2002 active lengthening experiments on the descending limb, the VEXAT model continues to develop increased tension during lengthening while the Hill model's tension drops due to entering a region of negative stiffness, demonstrating that the VEXAT model avoids the unrealistic negative stiffness exhibited by Hill-type models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly notes as a strength that 'the results clearly demonstrate the weaknesses of Hill models and the advantages of incorporating titin into theoretical treatments of muscle mechanics.' The editor confirms 'the evidence presented to support the model is solid, since it outperforms Hill-type models in a variety of conditions.' This result addresses a known limitation of Hill-type models that reviewers implicitly accept.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C85",
+      "C86",
+      "C89",
+      "C90"
+    ],
+    "result": "When simulating the Leonard et al. 2010 experiments of active lengthening beyond actin-myosin overlap, only the VEXAT model with linear titin elements can match the experimental data showing continued force development to 3.38 times optimal length, while the Hill model cannot produce active force beyond 1.62 times optimal length where the active force-length curve goes to zero.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states the authors 'show that the model accurately predicts in situ force of cat soleus (Kirsch et al. 1994; Herzog & Leonard, 2002) and rabbit psoas myofibrils (Leonard et al. 2010).' Reviewer 2 notes 'the choice of data sets is excellent and provide a robust test of the model's ability to predict forces over a range of length perturbations.' The ability to capture extreme lengthening is a key advantage of incorporating titin that reviewers acknowledge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C9",
+      "C94",
+      "C95"
+    ],
+    "result": "The VEXAT model can reproduce force-velocity and force-length relations similar to Hill-type models, though with slight differences: the maximum shortening velocity is slightly weaker due to series viscoelasticity of the XE element, and the force-length profile is shifted rightward due to series elasticity, which can be calibrated out.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor notes the model 'can still reproduce the force-velocity and force-length relations of muscle' as part of affirming the solid evidence. Reviewer 2 acknowledges the model's ability to maintain these classical relationships while adding new capabilities, stating the model combines 'a somewhat mechanistic model of the response of the crossbridges and titin to active stretch...with a phenomenological implementation of force-length and force-velocity relationships.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C10",
+      "C11"
+    ],
+    "result": "The VEXAT model has acknowledged limitations including suboptimal low frequency phase response and lack of a mechanism to support passive force enhancement after active lengthening.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are limitations explicitly acknowledged by the authors themselves in the abstract and discussed in the manuscript. Reviewer 1 raises concerns about practical application, noting 'it remains unclear whether the model will be practical for use with data from different muscles or preparations' and that 'several ad hoc modifications were described in the paper,' which relates to these limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C103",
+      "C104",
+      "C67",
+      "C68"
+    ],
+    "result": "The VEXAT model makes several key modeling assumptions: that activation-dependent damping originates from attached crossbridges (though origins are not established), that actin-myosin sliding acceleration is driven by force imbalance in the XE element, that titin-actin interaction is an activation-dependent damping rather than rigid attachment, and that this bond cannot do positive work on titin (meaning titin cannot be actively preloaded).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 directly questions these assumptions, stating 'it is not clear to me, either physiologically or in the model, what drives the shift from the high stiffness in short-range perturbations to the somewhat lower stiffness in mid-range perturbations.' Reviewer 2 also notes 'it does not seem that this model could reflect any effect of active titin properties on muscle shortening,' highlighting limitations of the modeling choices. The authors acknowledge uncertainty themselves in C96 that 'the origins of the activation-dependent damping...have not yet been established.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C62",
+      "C63",
+      "C106",
+      "C107",
+      "C108"
+    ],
+    "result": "The VEXAT model makes simplifying assumptions to reduce computational complexity, including treating actin and myosin as rigid, lumping six titin filaments together, and lumping all crossbridges into a single element. These simplifications introduce limitations: the model becomes inaccurate when only single crossbridges remain, assumes temperature-invariance and linear size-scaling (which may not hold), and ignores submaximal contraction phenomena.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 expresses concern about these simplifications and their practical implications, stating 'it remains unclear whether the model will be practical for use with data from different muscles or preparations. Several ad hoc modifications were described in the paper, and the degree to which the model requires parameter optimization for different muscles, preparations and experiment types remains unclear.' This directly questions whether the simplifying assumptions limit the model's generalizability.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The authors argue that existing alternative models (Huxley models, linearized impedance models, models by Forcinito, Tamura, Haeufle, Günther, De Groote, Rode, and Schappacher-Tilp) are unlikely to reproduce the Kirsch et al. 1994 experiments due to structural limitations: lacking active damping elements, having serial rather than parallel spring-damper connections, or missing titin elements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 challenges the limited scope of model comparisons, stating 'I find the comparison to a Hill-type muscle model to be somewhat limiting. It is well established that Hill-type models do not have any mechanism by which they can predict the effect of active muscle stretch. Hence, that the model proposed here represents an improvement over such a model is not a surprise. Many other models...have incorporated mechanistic elements which allow for the prediction of force responses to muscle stretch. And it is not clear from the results presented here that this model would outperform such models.' This directly questions the authors' claims about other models' limitations without direct comparison.",
+    "result_type": "MINOR"
+  }
+]

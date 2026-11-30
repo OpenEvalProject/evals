@@ -1,0 +1,263 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C58",
+      "C59",
+      "C62",
+      "C63",
+      "C64",
+      "C69",
+      "C70",
+      "C74",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "SAVEMONEY is a computational tool that guides researchers to mix multiple plasmids for nanopore sequencing and computationally de-mixes the resultant sequences. The algorithm consists of three steps: (1) pre-survey to determine optimal plasmid mixtures, (2) sample submission, and (3) post-analysis involving sequence classification, alignment, and consensus determination using Bayesian analysis with prior probability of expected plasmid construction error rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the tool's design and validation. One reviewer states 'The whole algorithm framework is well-designed, and some real data and simulation data are utilized to support the conclusions.' Another reviewer notes 'The tool, which has been convincingly validated, is readily available to scientists.' The third reviewer confirms 'The authors exploit one of the main advantages of long read sequencing...and developed a tool that can validate plasmid constructions by reducing sequencing costs.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C10",
+      "C61",
+      "C143",
+      "C144",
+      "C145",
+      "C146",
+      "C147",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C231",
+      "C240"
+    ],
+    "result": "SAVEMONEY can accurately classify and deconvolve reads from plasmids differing by as little as two bases. Experimental validation with three sets of plasmid pairs (Levenshtein distances of 1, 2, and 3) showed incorrect classification rates of 0.03-1.4% for single-base differences and 0.0074-0.0089% for two-base differences, demonstrating that nanopore base calling error negligibly affects the classification step for plasmid pairs differing by two or more bases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this key finding without challenge. One reviewer explicitly states 'Although inserts must be different, just 2 bases difference would be enough for correct assignation.' The experimental data in Figures 4 and Table 1 showing classification accuracy for highly similar plasmids is not questioned by any reviewer, indicating acceptance of this central capability claim.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C11",
+      "C82",
+      "C83",
+      "C140",
+      "C185",
+      "C186",
+      "C187",
+      "C188",
+      "C189",
+      "C190"
+    ],
+    "result": "SAVEMONEY can routinely multiplex up to six plasmids per sample when using commercial nanopore sequencing services that provide ~200 reads per sample, maintaining high accuracy of consensus sequencing. Simulations show that a minimum of 30 reads per plasmid is required for reliable consensus calculation, with error rates dropping below 0.01 after more than 30 reads even in worst-case scenarios.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the multiplexing capacity. One reviewer states 'Multiple plasmids (up to six) can be analyzed simultaneously in a single library without the need of sample barcoding.' The simulation data in Figure 6e demonstrating the relationship between read number and error rate is not challenged, and reviewers accept the practical multiplexing capacity of six plasmids as demonstrated in the experimental results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C13",
+      "C56",
+      "C57",
+      "C201",
+      "C236",
+      "C237",
+      "C238",
+      "C239",
+      "C252"
+    ],
+    "result": "SAVEMONEY reduces the effective cost of whole-plasmid sequencing to as low as $2.50 per plasmid, which is approximately twice less expensive than a single Sanger sequencing run (~$4-5). This cost reduction is achieved through barcode-free multiplexing, driving down costs to below that of a single Sanger sequencing run.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the cost reduction claims. One reviewer explicitly states the tool 'Maximizes cost-efficiency for projects that require large amounts of plasmid constructions and high-throughput validation.' Another notes it provides 'rapid and cost-effective verification of plasmid sequences.' The cost comparison to Sanger sequencing is not challenged by any reviewer.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C101",
+      "C102",
+      "C104",
+      "C106",
+      "C107",
+      "C108",
+      "C112",
+      "C113",
+      "C119"
+    ],
+    "result": "The pre-survey algorithm performs pairwise alignments using the Smith-Waterman algorithm, calculates Levenshtein distances between plasmid pairs, performs hierarchical clustering, and uses zero-one integer linear programming to classify plasmids into optimal groups for sample submission such that similar plasmids are separated and the minimum distance between plasmids within each group is maximized.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the pre-survey methodology without critique. One reviewer notes 'In a first step, the tool assesses which of the plasmid constructions can be mixed in a single library preparation by calculating a distance matrix between the reference plasmid and the constructions producing sequence clusters.' The algorithmic approach is not questioned, indicating acceptance of the pre-survey design.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134",
+      "C139"
+    ],
+    "result": "Experimental validation with Group I (six plasmids with modest similarity sharing common vector backbones but different inserts) showed accurate read classification with sharp read length distributions and similar quality score distributions across plasmids. Plasmids sharing common vector backbones but different inserts are suitable for multiplexing when their distances are far greater than 20.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the experimental validation results shown in Figure 3. The demonstration that plasmids with common vectors but different inserts can be successfully multiplexed is implicitly accepted through the overall positive assessment of the tool's validation. No concerns are raised about the Group I experimental design or interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C164",
+      "C165",
+      "C166",
+      "C167",
+      "C168",
+      "C170",
+      "C171",
+      "C172",
+      "C196",
+      "C200"
+    ],
+    "result": "SAVEMONEY uses Bayesian analysis incorporating two types of prior information: (1) the error rate during plasmid construction and (2) the characteristics of nanopore reads (error rate and quality score distribution). This use of prior probability prevents the quality of sequencing from falling too low while enabling cost reduction through reduced read numbers, ensuring both low cost and high confidence of sequencing results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the Bayesian approach. One reviewer states 'A Bayesian analysis approach is used to obtain a consensus sequence and quality scores.' The use of prior information to improve consensus calling is not challenged, and reviewers accept that this distinguishes SAVEMONEY from other approaches that require hundreds of reads per plasmid.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C173",
+      "C174",
+      "C175",
+      "C176",
+      "C178",
+      "C179",
+      "C180",
+      "C183"
+    ],
+    "result": "Analysis of nanopore sequencing quality shows that more than 98% of positions exhibited correct base calling rates over 0.9, but a small number (0.1%) showed low correct rates below 0.7. Even in worst-case scenarios, when plasmids differ by two bases, the percentage of incorrect classification drops to 22%, which is sufficiently smaller than 50% and has no effect on consensus sequence accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the quality analysis presented in Figure 6. The characterization of nanopore sequencing error patterns and their impact on classification accuracy is accepted without critique. The worst-case scenario analysis supporting the minimum two-base difference recommendation is implicitly accepted through the overall positive assessment.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C234",
+      "C235",
+      "C73"
+    ],
+    "result": "A limitation of SAVEMONEY is that not all plasmids can be mixed. Specifically, plasmids from multiple colonies in the same plasmid construction procedure cannot be mixed because their expected sequences are identical (they share an identical blueprint/map).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly identify this as a significant limitation. One reviewer states 'SAVEMONEY is not able to support the simultaneous analysis of multiple colonies in the same run, as compared to the barcoding-based approaches. This is a major limitation in the significance of this work.' The authors acknowledge this limitation, and reviewers confirm it restricts the tool's applicability to common use cases.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C216",
+      "C217",
+      "C218",
+      "C219",
+      "C220"
+    ],
+    "result": "SAVEMONEY has low computational cost and can be executed on consumer-grade laptop computers. Processing five plasmids with 653 reads took 3.1 minutes on a MacBook Air (2020, M1) and 1.8 minutes on a mini gaming PC. Multiprocessing features have been implemented, with processing time expected to be inversely proportional to the number of CPU cores used.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the computational efficiency claims. One reviewer notes the algorithm 'proceeds at a similar speed to SAVEMONEY' when comparing to another tool, implicitly accepting the reported processing times. The computational accessibility is consistent with reviewers' positive assessment of the tool's practical utility.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C223",
+      "C224",
+      "C225",
+      "C226",
+      "C227",
+      "C228",
+      "C229",
+      "C230",
+      "C232"
+    ],
+    "result": "SAVEMONEY is compared to an existing algorithm by Mumm et al. (2023) that also performs barcode-free plasmid multiplexing. The Mumm et al. approach does not use Bayesian analysis and requires hundreds of reads per plasmid for reliable sequencing, making it less suitable for end users who outsource sequencing to commercial services. SAVEMONEY's pre-survey step and Bayesian approach enable reliable demixing with fewer reads (as low as 30 per plasmid).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the comparison to existing methods. The distinction that SAVEMONEY uses Bayesian analysis to achieve reliable results with fewer reads is implicitly accepted through reviewers' positive assessment of the tool's novelty and utility. The pre-survey step is identified as a distinguishing feature that adds practical value.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C202",
+      "C203",
+      "C204",
+      "C205",
+      "C206",
+      "C207",
+      "C208",
+      "C209",
+      "C210"
+    ],
+    "result": "SAVEMONEY produces two output files: one with prior probability and one without. When read numbers are high, both outputs converge to the same consensus. When read numbers are low and outputs disagree, the 'with prior' option has lower error rate but increased specificity at the expense of sensitivity for detecting errors. Users should re-sequence plasmids when the two outputs disagree, similar to manual inspection of ambiguous Sanger sequencing chromatograms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the dual output approach or the interpretation guidance. The analogy to Sanger sequencing manual inspection is not questioned. The flexibility of providing both biased and unbiased outputs is consistent with reviewers' positive assessment of the tool's practical utility and is not identified as a concern.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C12",
+      "C191",
+      "C233",
+      "C253"
+    ],
+    "result": "SAVEMONEY should further democratize whole-plasmid sequencing by nanopore and related technologies, accelerating widespread adoption of whole-plasmid sequencing and helping to spread nanopore sequencing as an attractive alternative to Sanger sequencing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the expected impact. One reviewer states the tool is 'readily available to scientists interested in rapid and cost-effective verification of plasmid sequences as well as in scaling up analysis.' Another notes it will help 'further democratizing these powerful techniques for whole-plasmid and other long-read sequencing applications.' The democratization claim is accepted as a reasonable expectation given the demonstrated cost reduction and accessibility.",
+    "result_type": "MAJOR"
+  }
+]

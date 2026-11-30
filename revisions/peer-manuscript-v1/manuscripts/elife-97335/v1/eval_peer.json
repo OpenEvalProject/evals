@@ -1,0 +1,126 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28"
+    ],
+    "result": "The authors performed scRNA-seq on 15 cervical cancer samples (11 ADC, 4 SCC) and identified 102,012 qualified cells categorized into 9 distinct cell types. ADC exhibited significantly higher proportions of neutrophils (20.05% vs 4.23%) and T cells (41.13% vs 35.48%) compared to SCC, while SCC showed nearly threefold enrichment of epithelial cells (47.43% vs 16.48%).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge the dataset as useful for the community. The editor states the article provides 'a potentially helpful dataset for researchers studying cervical cancer.' Reviewer 1 notes 'The dataset could be useful for the community' and Reviewer 2 states 'This study provides a valuable resource of scRNA-seq data from a well-curated collection of patient samples.' While methodological concerns are raised about batch correction and clustering parameters, the basic cellular composition findings are not directly challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "Epithelial cells were classified into 12 sub-clusters, with four clusters (Epi_09_SST, Epi_10_CYSTM1, Epi_11_REG1A, Epi_12_RRAD) exclusively enriched in ADC. The Epi_10_CYSTM1 cluster was exclusively present in stage IIIC patients, exhibited the highest predicted malignancy score, and was predicted to be more active in regulating immunity-related pathways and cell-to-cell interactions. SLC26A3 was identified as specifically enriched in this cluster.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express significant concerns about the Epi_10_CYSTM1 cluster. Reviewer 1 states 'The cluster Epi_10_CYSTM1 remains somewhat problematic. None of the additional data supports its existence outside of the single patient who has cells from that population' and notes 'most of the upregulated pathways in this cluster appear to be related to class II antigen presentation which would fit better with a dendritic cell/macrophage than an epithelial cell.' Reviewer 2 identifies this as 'The key limitation' noting 'This population only contains cells from one of the 11 ADC samples and represents only a small fraction of the malignant cells from that sample.' Both reviewers question whether this represents a robust biological finding or a technical artifact.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41"
+    ],
+    "result": "IHC validation showed ADC patients at stage IIIC exhibited higher SLC26A3 expression compared to early stages, suggesting SLC26A3 might serve as a potential predictor of lymph node metastasis. Clinical cohort data showed upstaging rates of 10.85% (Cohort 1) and 15.31% (Cohort 2), with significantly higher misdiagnosis rates in HPV-negative patients and ADC patients being more likely to be misdiagnosed.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on SLC26A3 as a biomarker. Reviewer 1 states 'SLC26A3 could potentially be a useful marker to predict lymph node metastasis with further study' but notes 'The linkage between the cluster types and IHC for prediction of lymph node metastasis is tenuous' and 'given the lack of association of the other markers, it may be premature to say this is due to the same Epi_10_CYSTM1 cluster.' Reviewer 2 questions 'why this marker is so rare in the scRNA-seq data, but abundant in the IHC.' The editor notes 'without more extensive validation, the evidence supporting the conclusions remains incomplete.' Statistical concerns are also raised about the chi-squared analysis with categories having below 5 observations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44",
+      "C71"
+    ],
+    "result": "T cells were categorized into four types (exhausted, cytotoxic, regulatory, and activated T cells). ADC had a significantly higher proportion of Tregs compared to SCC, leading to the hypothesis that establishment of an immunosuppressive TIME in ADC may involve recruitment of Tregs and subsequent inactivation of cytotoxic T cells.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises significant concerns about T cell classification: 'In the analysis of T cell subset, all CD4+ T cells are currently scored as Tregs, what happened to the T-helper cells? Additionally, Activated T and Cytotoxic T both seem to contain CD8+ cells, but all their populations have equivalent expression of the activation marker CD69. Moreover, the \"Cytotoxic\" ones also express TIGIT, HAVCR2 and LAG3 which are generally exhaustion markers.' These classification issues undermine confidence in the Treg enrichment findings. Both reviewers also note that causal language is used inappropriately for correlative findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C72",
+      "C73"
+    ],
+    "result": "Neutrophils were clustered into three sub-types of TANs (pro-tumor, anti-tumor, and TANs with isg). Pro-tumor TANs were significantly higher in ADC compared to SCC, while anti-tumor TANs were lower in ADC. Patients with higher expression of pro-tumor TAN gene panels exhibited poorer prognosis, suggesting ADC-specific epithelial clusters may recruit pro-tumor TANs and that increased malignancy in ADC may be related to pro-tumor TAN enrichment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 identifies problems with neutrophil classification: 'For neutrophils, several obviously different clusters have been grouped together (Neu_1 containing two diametrically opposite cell clouds being an obvious example).' Reviewer 2 notes concerns about 'KRT+ neutrophils, which may reflect doublets with cancer cells' and states 'there is mention of quality control steps to remove contaminant cell clusters, but there is no method or supplemental figure to describe and/or justify these steps.' These technical concerns about cell type identification cast doubt on the biological interpretations regarding pro-tumor TANs.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "Six distinctive clusters of plasma/B cells were identified, with Plasma/B_01_IGHA2 found to be higher in ADC compared to SCC. Higher expression of Plasma/B_01_IGHA2 signature genes predicted poorer prognosis in cervical cancer patients.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "While reviewers raise general concerns about clustering methodology and validation, no specific critiques are directed at the plasma/B cell findings. The survival analysis using TCGA data provides independent validation of the prognostic association, which strengthens these claims relative to other findings in the manuscript.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C70",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "CellChat analysis revealed ADC-enriched epithelial sub-clusters exhibited higher propensity for interaction with Tregs through ALCAM and MHC-II signaling pathways. TGFβ-TGFBR interaction between Tregs and epithelial cells (particularly Epi_10_CYSTM1) was activated in ADC but not SCC. Immunofluorescence showed greater Treg recruitment near SLC26A3-high regions, increased ALDH1A1 expression (stemness marker), ALCAM-expressing tumor cells near CD6+ Tregs, and reduced E-cadherin expression, suggesting intricate crosstalk establishing immunosuppressive TIME and heightened stemness.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers strongly criticize the causal language used for these correlative findings. Reviewer 1 states 'Casual language is used in the abstract around immunosuppressive microenvironment and signal cross-talk between Epi_10_CYSTM1 cluster and Tregs. The data show localization that supports a possible interaction and probable cytokines, but functional experiments would be needed to establish causality' and 'Again in the CellChat section of the results causal language is being repeatedly used. These are just possible interactions, not validated ones. While the co-localization in the provided IF images certainly supports the co-localization, this still is only correlative and doesn't prove causality.' Reviewer 2 notes 'many of the conclusions are inferred from the data analysis with little follow-up in experimental models or orthogonal assays.' The editor emphasizes 'Correlative data is provided to support the possible establishment of an immunosuppressive microenvironment' but notes evidence is incomplete.",
+    "result_type": "MAJOR"
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C48",
+      "C49",
+      "C50",
+      "C82",
+      "C84"
+    ],
+    "result": "The authors demonstrate that machine learning models (MLPs) can predict a neuron's anatomical location across multiple brain regions and structures based solely on spiking activity. Classification performance varies by anatomical level and input representation, with ISI distributions and concatenated PSTHs outperforming simpler metrics. Anatomical signatures generalize across animals and laboratories.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge the core finding. Reviewer 1 states 'This paper provides a useful systematic quantification of the relationship between electrophysiological response properties of single neurons with their position in the brain' and notes 'the quality of the classification setup is high and the methodology is solid.' Reviewer 2 confirms 'the paper uncovers that, at the single neuron level, the firing pattern of a neuron carries some information on the neuron's anatomical location.' Reviewer 3 similarly states 'the authors demonstrate that a nonlinear population based classifier can pull out reasonable information about the brain area and layer' and notes the result is 'interesting' with 'reasonably compelling' generalization across animals.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "result": "Logistic regression models trained on 14 individual spiking metrics achieved weak but above-chance classification of anatomical location. Performance was notably low for visuocortical structures, and the arrangement of effective metrics was highly task-dependent. Combined metrics substantially increased balanced accuracy.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not explicitly critique these baseline results. Reviewer 3 notes 'the authors walk the reader through various analyses starting as simply as PCA, then finally showing a MLP trained on ISI distributions and PSTHs performs modestly well,' implicitly accepting the progression from simpler to more complex methods. The lack of criticism of these methodological steps suggests acceptance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C31"
+    ],
+    "result": "Unsupervised dimensionality reduction methods (PCA) showed low adjusted rand index values for clustering by anatomical location across all 24 combinations of tasks and features. Supervised LDA showed greater alignment, suggesting potential for supervised analyses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these exploratory findings. Reviewer 3 acknowledges 'the authors walk the reader through various analyses starting as simply as PCA,' indicating acceptance of this methodological approach. The progression from unsupervised to supervised methods is treated as a logical analytical framework.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "Feature importance analysis revealed that anatomical information is temporally distributed, with sensitivity increasing monotonically with input duration. Specific ISI ranges were differentially important for different brain regions, with subtle but statistically significant differences in ISI distribution properties.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these feature importance findings. Reviewer 1 notes 'the quality of the classification setup is high,' which encompasses the feature analysis methodology. The detailed characterization of which features contribute to classification is treated as a strength of the systematic approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C56",
+      "C90"
+    ],
+    "result": "Inductive models (trained on separate animals) performed significantly above chance in seven out of eight conditions. ISI-based models generalized across animals comparably to transductive models, while PSTH-based models showed reduced performance, suggesting ISI distributions capture intrinsic, conserved anatomical properties.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 specifically highlights this as a key finding: 'The key is ISI distributions work well in inductive settings for generalizing from one mouse to the other.' Reviewer 2 notes the paper 'uncovers that...the firing pattern of a neuron carries some information on the neuron's anatomical location,' which is demonstrated most convincingly through cross-animal generalization. This result is treated as a strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "Spatial smoothing across neighboring electrodes dramatically improved classification accuracy across all tasks. The hierarchical inductive model with smoothing achieved 46.91% balanced accuracy across 19 labels, with only 5 cross-regional errors above chance, suggesting stochastic rather than systematic errors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the smoothing approach or results. Reviewer 1 states 'the quality of the classification setup is high,' which would encompass this methodological refinement. The improvement from smoothing is presented as evidence for the validity of the underlying anatomical signal rather than as a problematic post-hoc correction.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C97",
+      "C98",
+      "C100"
+    ],
+    "result": "Within visual cortex, classification was most effective at distinguishing primary (VISp) from secondary areas (VISs), achieving 79.98% balanced accuracy in binary classification. Individual secondary visual structures were poorly separable, suggesting computational properties may be largely indistinguishable based on spike timing. Cortical layers were more readily distinguishable than areas.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 expresses concern about this finding: 'given that ISIs cannot separate between visual areas, why is the statement that these are conserved.' This suggests skepticism about the interpretation of poor visual area separation. However, reviewers do not dispute the empirical finding itself—that visual areas are difficult to classify—only its interpretation and implications for the broader claims about conserved anatomical signatures.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C77"
+    ],
+    "result": "MLPs trained on one stimulus condition (drifting gratings, naturalistic movies, or spontaneous activity) performed above chance when tested on different conditions across almost all tasks. Brain region classification showed remarkable cross-stimulus generalizability (mean MCC = 0.90), though within-stimulus models performed better than across-stimulus models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the cross-stimulus generalization findings. Reviewer 1's statement that 'the methodology is solid' encompasses these generalization experiments. The demonstration that anatomical information persists across different stimulus conditions strengthens the claim of a fundamental anatomical code.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C83"
+    ],
+    "result": "Models trained on Allen Institute data successfully predicted brain regions above chance in nearly all Steinmetz et al. animals (80.46-81.28% balanced accuracy). Mixed-stimulus models outperformed drifting-gratings-only models for structure-level classification. Visuocortical structures did not transfer effectively between laboratories, but hippocampal and thalamic structures were identifiable well above chance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge cross-laboratory generalization as a strength. Reviewer 3 notes the result is 'interesting' and that generalization 'in a reasonably compelling way' occurs 'across animals.' Reviewer 2 states 'the paper uncovers that...the firing pattern of a neuron carries some information on the neuron's anatomical location,' which is most convincingly demonstrated through cross-laboratory validation. The failure of visuocortical structure transfer is presented as an empirical finding rather than a methodological flaw.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C69",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "Cortical layer classification achieved robust performance (62.59% smoothed inductive balanced accuracy), with similar performance between transductive and inductive models. ISI distributions outperformed concatenated PSTHs for layer classification. Layer IV showed the greatest confusion with adjacent layers (28% sensitivity).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the layer classification results. Reviewer 3 notes 'the authors demonstrate that a nonlinear population based classifier can pull out reasonable information about the brain area and layer,' explicitly acknowledging layer classification as part of the core findings. The layer results are treated as supporting evidence for anatomical embedding.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "Feature importance analysis of concatenated PSTHs revealed that visuocortical structure information was distributed across multiple stimulus variants, though some stimuli carried more predictive value. Similar improvements from concatenated PSTHs were observed for hippocampal and thalamic structures despite these regions not being primarily visual.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these stimulus-specific feature importance findings. The observation that non-visual structures also benefit from stimulus-aligned representations is presented as an interesting finding rather than a problematic result, and reviewers do not challenge this interpretation.",
+    "result_type": "MINOR"
+  }
+]

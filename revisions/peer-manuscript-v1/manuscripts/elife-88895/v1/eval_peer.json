@@ -1,0 +1,194 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "result": "The authors used the Boruta feature selection algorithm on 200 resampled datasets (80% of 870 samples each) to identify 408 Core genes persistently predictive of ecDNA presence. They then applied pvclust hierarchical clustering to identify 354 stable co-expressed gene clusters, expanding the Core set to 643 CorEx genes (408 Core + 235 co-expressed genes).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the methodology as 'solid' and 'rigorous,' with one stating 'the iterative selection process and two-tier multiple hypothesis testing ensured the selection of reliable DEGs.' Another reviewer noted 'the authors achieved their aims with solid data mining and analysis approaches.' The methods were accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C23",
+      "C24"
+    ],
+    "result": "Cross-validation experiments showed that CorEx and Core genes had higher predictive performance (AUPRC 0.48 and 0.5) compared to GLM genes and Top-|LFC| genes (mean AUPRC 0.43 each). At precision ≥0.7, CorEx genes had significantly higher recall than Top-|LFC| genes (p=4.8e-21) or GLM genes (p=8.5e-20).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirmed the predictive superiority of Boruta-selected genes. One reviewer stated 'the author showed that the DEG selected using Boruta has stronger predictive power than genes with top log-fold changes,' and another noted 'the added analysis using GLM is especially appreciated and provides convincing evidence for the predicting power of the Boruta-selected genes.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C27",
+      "C28"
+    ],
+    "result": "The directionality of CorEx gene expression patterns was significantly consistent across 11 tumor types (p-values 4.2e-12 to 3.5e-85), with the exception of Sarcoma. The 643 CorEx genes showed consistently higher or lower expression in ecDNA(+) versus ecDNA(-) samples across multiple tumor types, consistent with a pan-cancer role in ecDNA biogenesis and maintenance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge the pan-cancer consistency findings. One reviewer noted the work 'points to specific GO processes associated (up and down) with ecDNA+ tumors' and accepted the cross-tumor-type validation. The exception of Sarcoma was explained by the authors and not contested.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C38",
+      "C39"
+    ],
+    "result": "Among 643 CorEx genes, 262 were up-regulated in ecDNA(+) samples, enriching 187 GO biological processes that clustered into 11 categories. These included cell-cycle regulation, cell division, DNA damage response, and HOX gene cluster up-regulation. The 11 categories explained 165 of 262 up-regulated genes, suggesting mitotic cell-division, cell cycle regulation, and DNA damage response are the three broad categories up-regulated to ensure ecDNA presence.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirmed these findings. One stated 'the author performed a thorough interpretation of the findings with GO enrichment analysis...and presented interesting findings, including the enrichment in DNA damage process among the genes upregulated in ecDNA(+) tumors.' Another noted the work 'points to specific GO processes associated (up and down) with ecDNA+ tumors, namely, specific DNA damage repair processes and specific oncogenic processes.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "Analysis of 129 DNA damage repair genes showed significant up-regulation of Alt-EJ (p=0.0063), SSA (p=0.0063), and HR (p<0.00001) pathways in ecDNA(+) samples, while classical NHEJ was not significantly up-regulated (p=0.19). Key c-NHEJ genes (XLF/NHEJ1, LIG4, PNKP, POLL, POLM) were down-regulated, while Alt-EJ genes (PARP-1, POLQ, LIG1, LIG3, FEN1) and HDR genes (BLM, EXO1, RPA1, RPA3, BRCA1, BRCA2, RAD51) were up-regulated, suggesting enhanced dependence on alt-EJ and homology-directed repair pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings as part of the 'specific DNA damage repair processes' associated with ecDNA+ tumors. One reviewer noted the work provides 'interesting findings, including the enrichment in DNA damage process among the genes upregulated in ecDNA(+) tumors.' The pathway-specific analysis was not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "The 271 down-regulated CorEx genes enriched 73 GO terms clustering into seven immunomodulatory categories, including Lymphocyte activation (75 genes), Cytokine activation, TNF super-family, Inflammation, Leukocyte chemotaxis, and NF-κB pathway regulation. Four categories mapped to facets of the cancer immune cycle, with significant down-regulation in Inflammation (p=0.005), Leukocyte migration (p=0.03), and Lymphocyte activation (p=0.0075). All ten TLRs were significantly down-regulated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognized this as a key finding. One stated 'the observation that immune programs are downregulated in ecDNA+ cancers may initiate new preclinical and translational studies that impact the way ecDNA+ cancers are treated in the future.' Another noted the work identifies 'specific oncogenic processes' and immune-related changes. The immune findings were treated as important and credible.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84"
+    ],
+    "result": "Total mutation burden was significantly higher in ecDNA(+) samples (p<0.0001), including when limited to deleterious mutations. However, when controlling for cancer type, only GBM, LGG, and UCEC showed differential burden. TP53 was the only gene with significantly higher mutations in ecDNA(+) samples (OR 2.67, adjusted p=4.22e-07), while BRAF mutations were more common in ecDNA(-) samples (OR 0.27, adjusted p<0.1).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge the mutation burden findings. The TP53 enrichment was noted as 'consistent with previous findings' by the authors, and reviewers accepted this as supporting evidence for the role of DNA damage response in ecDNA presence. No concerns were raised about the mutation analysis methodology or conclusions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C85",
+      "C86",
+      "C89"
+    ],
+    "result": "Collections of gene mutations did not distinguish ecDNA(+) from ecDNA(-) samples using XGBoost classification or unsupervised PCA at a pan-cancer level, in contrast to gene expression data which showed strong discriminatory power.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this negative finding without challenge. One reviewer had initially suggested exploring variant allele frequencies, but in the revision noted 'the authors addressed the comments and recommendations with solid analysis and explanations.' The contrast between mutation and expression data was accepted as valid.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C114",
+      "C115"
+    ],
+    "result": "The study concludes that ecDNA-containing tumors show profound alterations in gene regulation, specifically up-regulating DNA damage and repair, cell cycle control, and mitotic processes, while down-regulating global immune regulation pathways. These transcriptional differences arise from fundamental global processes rather than solely from genes on ecDNAs themselves, strengthening the case for targeting proteins involved in mitotic cell-division, cell-cycle regulation, and DNA damage response.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers affirmed the findings as 'important' and 'convincing' but consistently noted the work remains 'observational' and lacks experimental validation. One stated 'some of the data remain observational and the inferences would therefore be more robust with experimental validation.' Another noted 'the biological interpretation of the data remains observational. The direct implication of these genes in ecDNA(+) tumors is not tested experimentally.' The conclusions are accepted as well-supported by the data but require experimental confirmation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C21"
+    ],
+    "result": "ecDNA(-) samples had slightly but significantly lower tumor purity than ecDNA(+) samples (p=0.0036), but the directionality of CorEx genes in high-purity samples (CPE≥0.8) was highly correlated with all samples, with 75.8% of genes showing concordant directionality.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise concerns about tumor purity confounding the results. The authors addressed this potential confound proactively, and the validation in high-purity samples demonstrated robustness. No reviewer challenged this aspect of the methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C90",
+      "C91"
+    ],
+    "result": "Robustness analysis across eight different Boruta selection thresholds (5-200 trials) showed that 93 of 187 GO terms (49.7%) were enriched at all thresholds, and 155 terms (82.9%) were enriched in at least 5 of 8 thresholds, demonstrating the stability of the biological process findings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge the robustness analysis. One reviewer had initially requested 'some justification for choosing Boruta over other feature selection methods' but accepted the methodology after revision, noting the authors 'addressed the comments and recommendations with solid analysis.' The robustness findings were implicitly accepted.",
+    "result_type": "MINOR"
+  }
+]

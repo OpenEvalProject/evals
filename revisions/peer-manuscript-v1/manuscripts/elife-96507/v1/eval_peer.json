@@ -1,0 +1,143 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C36",
+      "C43",
+      "C44",
+      "C46",
+      "C47",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C71"
+    ],
+    "result": "Protonation of H87 and D342 controls the OCC↔OF transition as an extracellular gate. Unbiased MD simulations show that the extracellular gate remains closed when H87 or D342 are protonated individually, but opens spontaneously when both are protonated. 2D-PMF calculations reveal that H87 protonation raises the OCC basin by ~4 kcal/mol and decreases the barrier to ~1.5 kcal/mol, while D342 protonation lowers the transition barrier by ~1 kcal/mol without affecting relative free energies. These effects are additive, abolishing the metastable OCC state when both residues are protonated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the extensive MD simulations and free energy calculations as 'convincing' and 'rigorous,' but Reviewer 1 raises concerns about the non-reactive MD approach, noting that 'ideally, proton-coupled conformational transitions should be modelled using a free energy landscape with two or more reaction coordinates' including protonation as a CV. The reviewer questions whether OF states with different charge states are equally stable as plotted, suggesting the authors should clarify this to avoid misleading readers. While the computational findings are methodologically sound, the lack of explicit proton movement modeling introduces uncertainty about the precise sequence of events.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C37",
+      "C70"
+    ],
+    "result": "Cell-based transport assays validate the importance of H87 and D342 for transporter function. Mutations H87A, D342A, and S321A all significantly decrease transport activity compared to wild-type, with H87A showing the strongest effect. D342A transports more than H87A, consistent with 2D-PMF results showing H87 protonation contributes more than D342 protonation to stabilizing OF with respect to OCC.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge the experimental validation, with one stating 'cell-based transport assays clearly establish the importance of the residues that have been identified as significant contributors to the transport mechanism using simulations.' The experimental results align with computational predictions, and reviewers note the authors 'validate their conclusions by mutating two of the residues that they predict to be critical for transport.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C38",
+      "C48",
+      "C49",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "E53xxER glutamates and E622 control the OCC↔IF transition. Unbiased MD shows the intracellular gate is more flexible than the extracellular gate in standard protonation states, and becomes more flexible and can spontaneously open following protonation of E53 and E622 or substrate insertion. 2D-PMF calculations demonstrate that when either E53 or E622 are protonated, IF drops to a similar free energy level as OCC and the transition barrier lowers by ~1 kcal/mol. These effects are additive: when both are protonated, IF is favored by ~3.5 kcal/mol and accessible via a barrier of only ~1 kcal/mol.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers find the simulations 'well designed and conducted,' Reviewer 1 expresses concern that 'without including the protonation as a CV, the authors tried to model the free energy changes from multiple FECs using different charge states.' The reviewer notes this is 'a practical workaround' and the conclusion seems 'valid,' but questions whether states with different charge states are equally stable as plotted. Additionally, reviewers note 'there is an additional protonation event that may take place as the protein goes from occluded to inward-facing...but as the authors comment they have not identified this residue(s),' indicating incomplete mechanistic understanding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C74"
+    ],
+    "result": "E622 has a dual function: protonation both stabilizes the IF state with respect to OCC and facilitates substrate release. ABFE calculations show that substrate affinity is similar in OF and IF states, but E622 protonation significantly decreases substrate affinity. Combined with 2D-PMF results showing E622 protonation favors the OCC→IF transition, this suggests E622 protonation serves both to stabilize IF and facilitate substrate release from holo IF.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers describe the work as using 'alchemical binding free energy calculations' appropriately combined with other methods, and note that 'each of these 4 methods provides a unique insight regarding the transport mechanism.' The dual role of E622 is presented as a logical inference from combining ABFE and 2D-PMF data, and reviewers do not challenge this interpretation. The conclusions are described as 'mostly convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C39",
+      "C63",
+      "C64"
+    ],
+    "result": "Substrate binding exerts a small thermodynamic bias towards the OCC state via increased flexibility in orthogonal degrees of freedom. In holo PepT2, the OCC state is stabilized by ~1 kcal/mol compared to apo due to increased OCC basin width in PC 2. This indicates substrate presence in conformations approaching OCC from OF may trigger proton movement further down the transporter, driven by entropic gains from increased flexibility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises a significant concern that 'it appears that the authors assumed fixed protonation states' for the substrate, noting 'variations in PepT2 stoichiometry suggests that substrates likely participate in proton transport.' The reviewer states 'it is not rigorous to assume that the N- and C-termini of a peptide do not protonate/deprotonate when transported' and requests the authors 'explicitly state that the current work and the proposed mechanism (Figure 8) are based on the assumption that the substrates do not uptake/release proton(s).' This limitation affects confidence in substrate-related mechanistic conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C40",
+      "C65",
+      "C66",
+      "C67",
+      "C73"
+    ],
+    "result": "Substrate binding increases the pKa value of E56 in the ExxER motif by ~0.6 log units in both OF and OCC states, thermodynamically facilitating proton movement. Constant-pH MD simulations show this effect, and ABFE results demonstrate a complementary effect of E56 protonation state on substrate affinity, closing the thermodynamic cycle and validating the CpHMD results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 expresses 'more serious concerns about the CpHMD employed in the study,' noting 'the CpHMD in AMBER is not rigorous for membrane simulations' because 'the underlying generalized Born model fails to consider the membrane environment when updating charge states.' The reviewer states 'this might not be a big issue for peripheral residues of membrane proteins, it is likely unphysical for internal residues like the ExxER motif.' Additionally, the reviewer notes 'it appears that the authors did not make the substrate (Ala-Phe dipeptide) protonatable in holo-simulations,' which 'prevents a complete representation of ligand-induced protonation events.' While ABFE provides orthogonal validation, the methodological limitations of CpHMD for membrane proteins introduce significant uncertainty.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C25",
+      "C26",
+      "C27",
+      "C72"
+    ],
+    "result": "The simulations identify key differences in the extracellular gate between mammalian and bacterial POTs. The mammalian H87 residue is only conserved in some prokaryotic homologues, and R206–D342 is conserved only among mammalian POTs. This suggests the extracellular gating mechanism is conserved less widely than the overall alternating access mechanism, which is validated experimentally in cell-based transport assays.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the comparative analysis, with one noting 'comparison with bacterial proteins from the same family show that while the overall architecture of the proteins and likely mechanism are similar, the residues involved in the mechanism may differ.' The experimental validation of H87, D342, and S321 through mutagenesis supports the computational predictions about mammalian-specific gating residues. Reviewers do not challenge these comparative conclusions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C41",
+      "C42"
+    ],
+    "result": "The IF-partially-occluded cryo-EM structure (7PMY) does not behave well in MD simulations, either partially opening its extracellular gate or showing partial helical unfolding due to hydrophobic collapse. In contrast, alphafold IF state embedding replicates 1 and 3 behave well in MD simulations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is a methodological observation about model stability that reviewers do not challenge. It represents a technical detail about the derivation of the OCC state used in subsequent simulations. Reviewers acknowledge the 'extensive' nature of the simulations and do not question the choice to use alphafold-derived structures over the cryo-EM partially-occluded state.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C5"
+    ],
+    "result": "The study employs extensive unbiased and enhanced-sampling MD (totaling close to 1 ms of sampling) to map out the full SLC15A2 conformational cycle and its thermodynamic driving forces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly praise the extensive computational approach. One states 'this is an extensive MD based study of PepT2, which is beyond the typical MD studies both in terms of the sheer volume of simulations as well as the advanced methodology used.' Another notes the work uses 'long MD simulations, constant-pH MD and free energy calculations' and describes the 'simulation approaches are convincing.' The scale and rigor of the computational work is consistently affirmed.",
+    "result_type": "MAJOR"
+  }
+]

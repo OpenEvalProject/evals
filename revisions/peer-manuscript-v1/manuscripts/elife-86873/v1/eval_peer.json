@@ -1,0 +1,194 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C17",
+      "C18",
+      "C19",
+      "C23",
+      "C24",
+      "C56",
+      "C57",
+      "C58",
+      "C68",
+      "C70",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91"
+    ],
+    "result": "The OpenApePose dataset comprises 71,868 annotated photographs of six ape species with 16 body landmarks, collected from zoos, sanctuaries, and internet sources. The dataset is designed to have rich sampling of poses, backgrounds, and unique individuals, though it is dominated by captive settings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers affirm the dataset's importance and size (Reviewer 1: 'rigorously tested the utility'; Reviewer 2: 'terrific contribution'), but Reviewer 3 explicitly notes 'the variation in the database with regards to individuals, background, source/setting is not clearly articulated,' indicating insufficient documentation of dataset diversity despite the authors' claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C2",
+      "C20",
+      "C21",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C62"
+    ],
+    "result": "HRNet-W48 models trained on OpenApePose outperform models trained on monkey (OpenMonkeyPose) and human (COCO) datasets when tracking apes, with OpenApePose achieving PCK@0.2 of 0.876 and AUC of 0.897 compared to lower values for monkey (0.584/0.743) and human (0.569/0.710) trained models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this finding. Reviewer 1 states the authors 'clearly demonstrate its convincing potential, especially in relation to current alternatives,' and Reviewer 2 notes they 'provide solid evidence that their large, specialized dataset is uniquely positioned to aid in the task of pose estimation for ape species.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C3",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C51",
+      "C52"
+    ],
+    "result": "Leave-one-species-out experiments show that models trained without one ape species still track the held-out species better than monkey-trained models, though worse than the full model, suggesting species-specific information aids tracking and that current models have limited cross-species generalization even within taxonomic families.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly praises these 'ablation studies where they train pose estimation models with either specific species removed,' noting they 'provide solid evidence' for the dataset's value. The experimental design and findings are accepted without critique.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C22",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+    ],
+    "result": "OpenApePose tracking quality (AUC 0.897) is comparable to but slightly lower than OpenMonkeyPose tracking monkeys (AUC 0.929) and COCO tracking humans (AUC 0.956), with differences potentially due to dataset size and species diversity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these comparative performance metrics without challenge. Reviewer 1 notes the authors 'rigorously tested the utility of this database...in relation to current alternatives,' implicitly accepting the within-species performance comparisons.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C35"
+    ],
+    "result": "The COCO model trained on humans predicts ape landmarks better than monkey landmarks (PCK@0.2: 0.568 vs 0.332; AUC: 0.710 vs 0.578), recapitulating phylogenetic relationships.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly highlights this finding as a strength: 'Comparison to pose estimation models trained on humans vs monkeys, finding that models trained on human data generalized better to apes than the ones trained on monkeys, in accordance with phylogenetic similarity. This provides evidence for an important consideration in the field.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C42"
+    ],
+    "result": "Performance increases gradually with training set size but saturates around 70% of the full OpenApePose dataset, with no significant improvement from 70% to 100% (PCK@0.2: 0.878 vs 0.876; AUC: 0.899 vs 0.897).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 praises the 'sample efficiency experiments' that 'reflect an important property of pose estimation systems' and 'reveal important insights about scaling properties,' accepting the saturation finding without critique.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "Among ape species, gorillas are easiest to track (PCK@0.2: 0.869) while gibbons are most difficult (PCK@0.2: 0.763), consistent with gibbons' brachiation habits and pose variety making landmark annotation challenging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these species-specific findings. The ablation experiments examining individual species are explicitly praised by Reviewer 2, and no concerns are raised about the interpretation of species difficulty.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27"
+    ],
+    "result": "UMAP visualization shows Hylobatidae (gibbons and siamangs) form somewhat separate pose clusters from Hominidae, likely reflecting locomotion differences, with orangutans showing overlap with Hylobatidae due to arboreal behavior.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question the UMAP analysis or its interpretation. The visualization is presented as descriptive characterization of the dataset, and reviewers accept the dataset properties without challenging this specific analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "result": "HRNet-W48 architecture was selected as it works with higher resolution feature representations and currently remains the best performing architecture for pose estimation, outperforming alternatives like CPM, hourglass, and ResNet.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes the 'sample efficiency experiments also reveal important insights about scaling properties of different model architectures, finding that HRNet saturates in performance improvements as a function of dataset size sooner than other architectures like CPMs (even though HRNets still perform better overall),' accepting the architectural choice and performance claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C69",
+      "C71",
+      "C72",
+      "C73",
+      "C74"
+    ],
+    "result": "The dataset has several acknowledged limitations: captive setting bias may reduce wild tracking performance, only 2D tracking is enabled, only one individual per image is labeled, and fine features like face and hands are not tracked at high resolution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While authors acknowledge these limitations, Reviewer 3's concern that 'variation in the database with regards to individuals, background, source/setting is not clearly articulated' suggests the limitations may be more significant than presented, particularly regarding generalizability to wild settings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C59",
+      "C15",
+      "C16",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "The dataset's anticipated benefits include enabling future tracking algorithms for apes in photos and videos (including field sites), advancing primatology and comparative psychology, improving ape welfare and conservation, and potentially reducing need for invasive neuroscientific techniques.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the dataset's potential impact. Reviewer 1 states it 'will be important for many applications within primatology and the behavioural sciences,' and Reviewer 2 notes it is 'likely to have a significant impact on both computer vision and animal behavior,' accepting the anticipated benefits.",
+    "result_type": "MAJOR"
+  }
+]

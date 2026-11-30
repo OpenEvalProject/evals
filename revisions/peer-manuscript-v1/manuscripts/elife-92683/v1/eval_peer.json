@@ -1,0 +1,186 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C15",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C66",
+      "C123",
+      "C124",
+      "C125",
+      "C126"
+    ],
+    "result": "The authors propose a novel framework that conceptualizes GRNs as agents navigating problem spaces toward goal states (steady states) with varying competencies, specifically versatility and robustness. The framework leverages curiosity-driven exploration (IMGEP) and behaviorist-inspired empirical tests, applied to 432 systems from 30 ODE models in the BioModels database. The approach is novel in introducing AI-based exploration tools and investigating dynamic adaptability without requiring structural network alterations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states this is an 'important study' that 'develops a machine learning method to reveal hidden unknown functions and behaviors in gene regulatory networks.' Reviewers acknowledge the paper is 'well written' with 'extraordinarily well' formulated biological motivation, and that it 'presents an important development for exploring and understanding GRNs/dynamical systems broadly, with solid evidence supporting the first half of their paper.' The conceptual framework and methodology are accepted as novel and well-supported.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C67",
+      "C68",
+      "C69",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Curiosity search (IMGEP) significantly outperforms random search in discovering diverse reachable steady states across the 432 systems. At n=290, curiosity search achieves diversity exceeding random search at n=900 (using only one-third the experimental budget). For some systems, random search fails to discover latent regions revealed by IMGEP or would require extremely large experimental budgets. The results suggest most surveyed systems can reach a surprisingly wide spectrum of steady states.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the method's efficiency, Reviewer 2 raises a critical concern: 'The lack of comparison to the ground truth goal set (attractors of ODE) from arbitrary initial conditions makes it hard to evaluate the true performance/contribution of the method.' The reviewer notes that 'one could perform a sensitivity analysis of the ODEs, identifying stable equilibria' to provide ground truth versatility. The authors provide validation on two simple models (C153-C154) but this addresses only a small subset of the claims about discovery efficiency across the full database.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C52",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "The authors identify robust goal states that GRNs consistently reach despite various perturbations (noise, pushes, walls) during transcriptional space traversal. The median sensitivity remains relatively low across 432 systems, suggesting GRNs exhibit both versatility and robustness. Impressive examples show complex trajectories with detours and loops that consistently reach the same endpoint despite multiple perturbations. The behaviorist approach conditions perturbations on observed GRN behavior.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the robustness testing framework. Reviewer 3 specifically notes 'The behaviorist point of view for robustness is potentially of interest to a broad community, and to my knowledge introduces novel considerations for defining robustness in the GRN context.' The empirical tests and sensitivity analyses in Figures 1-5 are described as providing 'solid evidence' for the framework's ability to 'explore and quantify the diversity of behaviors that can be displayed by GRNs.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "Energy landscape visualizations constructed from curiosity search trajectories reveal a new wide 'valley' of reachable states not found by random search (Figure 6). The method can visualize how external cues deform the energy landscape. For the RKIP-ERK pathway, a robust region with low RKIP and high ERK (potentially associated with tumor development) was identified.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 states 'The analysis presented in Fig. 6 is exciting but preliminary' and raises methodological concerns: 'it is unclear whether the analysis presented in Fig. 6C is appropriate' because 'trajectories derived from dynamical perturbations do not only reflect the underlying pseudo-landscape of the GRN. Instead, they also include contributions from the perturbations themselves.' The reviewer also asks for comparison to other landscape construction methods and other GRNs in the database, which are not provided.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "Statistical analysis across organism categories shows generic and Homo sapiens GRNs exhibit higher versatility (mean 0.228-0.238) than rodent/amphibian (0.163-0.169) and bacteria/plant GRNs (0.117-0.136). Random network versatility (<0.026) is much lower than biological networks. Generic cell GRNs achieve pareto-optimal solutions for versatility-robustness tradeoff, though bacteria GRNs are more robust under stringent criteria.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 expresses significant reservations: 'In Fig. 7, I'm not sure how much is possible to take away from the results as given here, as they depend sensitively on the cohort of 432 (GRN, Z) pairs used.' The reviewer notes 'comparison between organismal categories is more difficult due to low sample size; for instance, the \"plant\" and \"slime mold\" categories each only has 1 associated GRN. Additionally, the \"n/a\" category is difficult to interpret.' The authors acknowledge the database limitations but the small sample sizes undermine confidence in the cross-organism comparisons.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "For the RKIP-ERK pathway, the behavioral catalog enabled design of a stimuli-based intervention (MEKPP modulation) that successfully resets disease setpoints (high ERK, low RKIP) to healthy setpoints across all discovered disease states and robustly under various perturbations. Six of ten most robust trajectories converge to the disease region despite chemical blockers.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 questions the necessity of the behavioral catalog for this application: 'In Fig. 8, it is unclear whether the behavioral catalog generated is important to the intervention design problem of moving a system in one attractor basin to another. The authors note that evolutionary searches or SGD could also be used to solve the problem. Is the analysis somehow enabled by the behavioral catalog in a way that is complementary to those methods? If not, comparison against those methods (or others e.g. optimal control) would strengthen the paper.' The authors demonstrate one successful intervention but do not provide the requested comparisons.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "In synthetic gene circuit engineering for oscillator design, curiosity search discovered 1167 oscillator configurations (out of 5000 trials) compared to 42 for random search and 0 for gradient descent from random initialization. CMA-ES found only 1 configuration. Global optimization strategies (SGD, CMA-ES) are useful for local refinement of solutions discovered by curiosity search.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 initially stated 'The analysis presented in Fig. 9 also is preliminary' and requested comparison to 'more sophisticated methods, as opposed to random search and SGD. Other options from the recent literature include Bayesian techniques, sparse nonlinear regression techniques (e.g. SINDy), and evolutionary searches.' In the second round, the reviewer notes 'the authors have included a comparison against CMA-ES, an evolutionary algorithm' but maintains the overall assessment that 'the evidence presented for the use cases in the latter half is incomplete; as the authors note, they are preliminary and meant to be built on in future work.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C153",
+      "C154"
+    ],
+    "result": "Validation experiments on two simple models (BIOMD0000000341 and BIOMD0000000454) with known ground truth goal states demonstrate that the exploration pipeline successfully re-discovers these known attractors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "While Reviewer 2 requested ground truth validation, the authors provided this validation for two simple systems where attractors are analytically known or easily computed. The reviewer's concern was about evaluating 'true performance/contribution of the method' across the database, and these validation cases partially address this by demonstrating the method works correctly when ground truth is available. However, this validation covers only a small fraction of the 432 systems studied.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C136",
+      "C137",
+      "C138",
+      "C139",
+      "C140"
+    ],
+    "result": "The authors acknowledge several limitations and propose future directions: ODE models may produce spurious behaviors not observable in vitro; the framework uses predefined problem spaces (steady states); and predictions need experimental validation in real cells. Future work should test additional cognitive competencies, apply the framework to in vitro models, use unsupervised learning for goal space representations, and establish feedback loops between computational predictions and experimental validation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are acknowledged limitations and future directions stated by the authors in the Discussion section. Reviewers implicitly accept these as reasonable caveats and research directions. Reviewer 3's assessment that results in the second half are 'preliminary and meant to be built on in future work' aligns with the authors' own framing of limitations and future directions.",
+    "result_type": "MINOR"
+  }
+]

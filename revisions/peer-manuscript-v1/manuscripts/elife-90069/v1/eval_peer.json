@@ -1,0 +1,178 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C36",
+      "C37",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "In the predictive coding network model, the network quickly reached high performance with spatially tuned units, then exhibited spontaneous sparsification over a much longer timescale. During continued training, the fraction of active units decreased while their spatial information increased, and neurons changed their tuning over time in a manner similar to experimental representational drift.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers found the simulation results convincing. Reviewer 1 states 'the evidence supporting the claims is convincing' and Reviewer 2 notes 'I find their evidence persuasive, at least in artificial network models.' Reviewer 3 states 'Ratzon et al. clearly demonstrate that hidden layer units in their model undergo consistent changes even after the task is well-learned, mirroring representational drift observed in real hippocampal neurons.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C38",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "Analysis of four experimental datasets from different labs showed that CA1 neurons become sparser (reduced fraction of place cells) and more spatially informative (increased spatial information) with exposure to the same environment, with statistically significant trends across all datasets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the experimental data analysis as corroborating the model predictions. Reviewer 2 states 'This paper includes a brief analysis of four independent experiments in Figure 3, which corroborates the main claims of the paper.' Reviewer 3 notes 'the authors provide compelling evidence that there are continuous changes in network properties during learning.' No reviewer challenged the statistical analyses or interpretation of these datasets.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C10",
+      "C47",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75"
+    ],
+    "result": "Learning is divided into three overlapping phases: (1) fast familiarity with the environment where representations form, (2) slow implicit regularization with changing activity statistics (directed drift), and (3) steady state null drift with stationary statistics but changing representations. Most experimental studies may have missed the second phase due to long pre-exposure periods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the three-phase framework as a key contribution. Reviewer 2 notes the paper 'claim[s] that drift can reflect a mixture of \"directed random motion\" as well as \"steady state null drift\"' and finds the evidence persuasive. Reviewer 3 states 'The authors suggest that their findings indicate a three stage learning process' and that 'the authors' results support the main conclusion.' The speculation about why previous experiments missed phase 2 was not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C98"
+    ],
+    "result": "The phenomenon of directed drift leading to sparsification is robust across 1151 simulations with varied parameters including different learning algorithms (SGD, Adam, RMSprop, SED), noise types, tasks, and architectures. The dynamics were not sensitive to most parameters, though timescales varied with noise amplitude. The phenomenon also occurred in the Qin et al. 2023 model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the robustness analysis. Reviewer 2 states 'Here the authors make an important contribution by translating these findings into more biologically plausible models and showing that their core assumptions remain plausible.' Reviewer 3 notes the authors 'address the conditions and parameters under which drift occurs in their model to assess the generalizability of their findings to non-spatial tasks.' The extensive parameter sweep was viewed as strengthening the claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C109",
+      "C110"
+    ],
+    "result": "The mechanism of sparsification is linked to implicit regularization of the Hessian of the loss function. Noisy learning increases flatness of the loss landscape, with update noise reducing small eigenvalues (regularizing sum of log eigenvalues) and label noise reducing the sum of eigenvalues. Inactive units correspond to zero eigenvalues of the Hessian.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers found the mechanistic explanation convincing. Reviewer 2 states 'The authors also develop helpful intuition in Figure 5 by showing a minimal model that captures the essence of their result.' Reviewer 3 notes 'they investigate the mechanism through which sparsification occurs, showing that flatness of the manifold near the solution can influence how the network reconfigures' and that 'The mechanism underlying RD in these models is clearly laid out and the explanation given is convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C7",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C85",
+      "C86",
+      "C87",
+      "C39"
+    ],
+    "result": "Representational drift arises from ongoing learning in the presence of noise after reaching good performance, with the directed component associated with sparsification. This is consistent with machine learning theory showing networks move within solution space toward flatter areas of the loss function through implicit regularization, occurring on timescales orders of magnitude longer than initial convergence.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the connection to ML theory and the main mechanistic interpretation. Reviewer 2 notes 'To establish the possibility of implicit regularization in artificial networks, the authors cite convincing work from the machine learning community (Blanc et al. 2020, Li et al., 2021).' Reviewer 3 states 'the authors' results support the main conclusion that implicit regularization in machine learning networks mirrors representational drift observed in hippocampal place cells.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C99",
+      "C100"
+    ],
+    "result": "The specific aspects of the Hessian that are minimized and the timescale of the second phase depend on the learning rule and noise type, suggesting the possibility of inferring learning rules from drift statistics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers viewed this as a promising direction. Reviewer 3 notes the paper 'promises to generate testable hypotheses to examine in real neural data, e.g., that drift rate should plateau over long timescales' and 'provides another set of tools for the neuroscience community at large to use when analyzing the increasingly high-dimensional data sets collected today.' The inference proposal was not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C88",
+      "C89"
+    ],
+    "result": "The relationship between sparseness and flatness is specific to single hidden layer feedforward networks with update or label noise. For other architectures and noise types, changes in activity statistics will likely differ. The CA1 region's lack of recurrent connections may explain why the feedforward model matches experimental data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these caveats as appropriate limitations. Reviewer 3 notes 'It still remains unclear how this mechanism may account for the learning of multiple environments, although this is perhaps a topic for future study,' acknowledging the scope limitations without challenging the validity of the claims within their stated bounds.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C14",
+      "C15",
+      "C21",
+      "C22",
+      "C23"
+    ],
+    "result": "Representational drift—the phenomenon where neural tuning changes over time in constant environments—has been observed across brain regions and is driven by active experience in CA1, suggesting it is an active learning process rather than a passive one.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background claims about representational drift are accepted by all reviewers as established context. Reviewer 1 notes this is 'a new and important theoretical account of spatial representational drift in the hippocampus.' Reviewer 2 acknowledges 'there is enough interest in this topic to justify the development of theoretical models of drift.' These foundational claims are not disputed.",
+    "result_type": "MINOR"
+  }
+]

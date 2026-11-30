@@ -1,0 +1,183 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C46",
+      "C47",
+      "C51",
+      "C58",
+      "C79",
+      "C80"
+    ],
+    "result": "The authors claim that ESM2 identifies a substantial population of conserved, disordered amino acids in IDRs, and that ESM2 scores correlate strongly with evolutionary conservation as measured by multiple sequence alignment (MSA). This conservation is interpreted as evidence of functional constraint.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises a critical concern that 'the argument about correlation between ESM2 scores and MSA conservation is circular' because 'protein language models already encode residue‑level conservation, so agreement with conservation does not establish new predictive power.' The reviewer further notes that 'conservation is a poor surrogate for function' in IDRs and that 'sequence‑only predictions therefore need orthogonal (preferably experimental or at the least in silico) tests.' This directly challenges the central claim that ESM2 provides independent validation of conservation and functional constraint.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C81"
+    ],
+    "result": "The authors claim that regions actively involved in phase separation (driving IDRs) are enriched with conserved, disordered residues compared to non-phase-separating regions, as shown by both ESM2 scores and MSA-based conservation analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the editors note the evidence is 'convincing overall,' Reviewer 3 expresses concern about the lack of 'orthogonal tests' and notes that 'without a family‑level holdout (e.g., cluster de‑duplication at low identity) and prospective tests, overlap with known motifs cannot rule out training‑data memorization/near‑duplicates.' The authors themselves acknowledge in claims C83-C85 that their results 'do not directly demonstrate that conserved residues are preferentially located in regions associated with phase separation,' introducing uncertainty about this key finding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C75",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "The authors claim that conserved disordered residues include both 'stickers' (Y, W, F) and 'spacers' (G, A, P, S), and that these residues frequently form continuous sequence motifs that may act as functional units under evolutionary selection.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3's concern about circularity and lack of orthogonal validation applies directly to this finding. The reviewer notes that 'for IDRs, conservation is a poor surrogate for function because many functions are mediated by short, degenerate SLiMs that are frequently gained and lost,' which challenges the interpretation that conserved motifs necessarily represent functional units. The authors acknowledge in claims C103-C108 that 'the analysis is entirely computational' and 'the current evidence does not constitute direct experimental validation of motif-level functionality.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C76",
+      "C105"
+    ],
+    "result": "The authors claim that many of the identified conserved motifs have been experimentally validated as essential for phase separation, with mutations or deletions shown to disrupt phase separation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the authors cite experimental validation for some motifs, they acknowledge in claim C106 that 'these motifs typically represent only a small fraction of the larger disordered segments implicated in phase separation,' and in claim C107 that 'it is not possible to attribute the functional effect of the entire region solely to the identified motifs.' Reviewer 3's concern about 'training‑data memorization/near‑duplicates' without 'family‑level holdout' further undermines confidence that the identified motifs represent genuinely novel predictions rather than learned patterns from the training data.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C89"
+    ],
+    "result": "The authors claim that ESM2 is not inherently biased toward folded domains and provides a more direct approach than MSA for identifying conserved residues in IDRs, without relying on alignment or presupposing that functional significance requires stable 3D structures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 directly challenges this claim, stating that 'protein language models already encode residue‑level conservation' and that the approach is therefore circular rather than independent. The reviewer's critique undermines the authors' assertion that ESM2 provides a fundamentally different or more direct method for analyzing IDRs compared to traditional MSA-based approaches.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "The authors claim that ESM2 has potential as a screening tool for identifying clinically relevant residues, showing that mutations with low LLR values are enriched among pathogenic variants and that mutations within conserved motifs are more likely to be pathogenic.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the ClinVar analysis provides some support for clinical relevance, Reviewer 3's fundamental concerns about circularity and lack of validation apply here as well. The correlation with pathogenicity could reflect patterns learned from the training data rather than genuine predictive power. The editors note the study is 'valuable' but that 'the theoretical grounding could benefit from further development,' which is particularly relevant to claims about clinical utility.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C29",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119"
+    ],
+    "result": "The authors describe the construction of the MLO-hProt and dMLO-IDR datasets, including the number of proteins, their characteristics, and the filtering criteria used.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The dataset construction is methodological and not directly challenged by the reviewers. The editors describe the study as 'valuable' and the evidence as 'convincing overall,' which implicitly accepts the dataset construction as appropriate.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "The authors describe the ESM2 model and how ESM2 scores are calculated and interpreted as measures of mutational tolerance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The description of the ESM2 methodology is not directly challenged by reviewers. However, Reviewer 3's critique focuses on the interpretation and validation of ESM2 predictions rather than the technical implementation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C36",
+      "C37",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45"
+    ],
+    "result": "The authors use HP1α as a case study to demonstrate that structured domains show low ESM2 scores (high constraint) while disordered regions typically show higher ESM2 scores (high flexibility), with some exceptions like the KRK patch showing conservation despite being disordered.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The HP1α case study is presented as an illustrative example and is not directly challenged by reviewers. The pattern observed (structured regions more constrained than disordered regions) is consistent with established knowledge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50",
+      "C123",
+      "C124",
+      "C125",
+      "C126",
+      "C127"
+    ],
+    "result": "The authors describe their MSA methodology using HHblits, including the rationale for using this method for disordered proteins and the filtering criteria applied.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The MSA methodology is not directly challenged by reviewers, though Reviewer 3's critique about circularity affects the interpretation of MSA results rather than the methodology itself.",
+    "result_type": "MINOR"
+  }
+]

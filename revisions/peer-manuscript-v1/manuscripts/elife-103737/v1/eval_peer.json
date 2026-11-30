@@ -1,0 +1,153 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "result": "The authors identified 88 differentially expressed radiomics features between benign and malignant pancreatic lesions after propensity score matching. Using Boruta and LASSO algorithms, they selected 4 key features to build a signature that achieved AUC=0.911 in the WUH test dataset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises critical concerns about the study design, noting that 'the CT features extracted likely differentiate solid from cystic pancreatic lesions' since benign controls were predominantly IPMNs. The reviewer states the authors 'need to incorporate...pancreatitis and normal pancreata' as controls. Reviewer 3 requests 'an additional external validation set' and notes 'the DF selection process still lacks cited references.' These methodological concerns undermine confidence in the radiomics findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Through WGCNA analysis, the authors identified 12 hub co-expressed miRNAs in the green module. By intersecting these with 295 low-abundance miRNAs (defined as lowest 30% CPM), they identified three key miRNAs (hsa-miR-1260b, hsa-miR-151a-3p, hsa-miR-5695) associated with radiomics features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 states 'the WGCNA analysis was critical...but the cut-off criteria for MM and GS have no clear justification. How were these cut-offs determined? How sensitive were the results to these cut-offs?' Reviewer 2 criticizes 'selection of low abundance miRNAs for developing the signature with inadequate rationale.' The lack of justification for key methodological choices creates uncertainty about whether these specific miRNAs are robustly identified.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C28",
+      "C29"
+    ],
+    "result": "The three identified miRNAs showed significantly elevated expression in tumor patient serum samples compared to healthy controls, and were also upregulated in tumor tissue compared to non-tumor tissue.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 requests more details about the validation datasets: 'Were these pancreatic cancers all adenocarcinoma, what stage, age range, sex distribution, comorbid conditions were the cases? Were the controls all IPMNs or were there other conditions in the controls?' The authors acknowledge in the manuscript that 'when validating the three microRNAs in tissue, the sample size of paracancerous tissue was limited.' These limitations reduce confidence in the validation results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "The three-miRNA signature achieved high diagnostic accuracy across multiple datasets: training (AUC=0.978, sensitivity=0.97, specificity=0.99), two test datasets (AUC=0.919 and 0.857), and extended validation (AUC=0.897, sensitivity=0.90, specificity=0.89), outperforming CA19-9 (AUC=0.843).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 states 'It is still not clear what Figure 4A is illustrating as regards to model performance. The authors need to state in the manuscript very clearly what they are showing.' Reviewer 2 notes the study has 'flawed study design and inadequate description of clinical characteristics' and criticizes 'drawing association of data derived from unmatched sample sets.' The fundamental design flaw (benign controls being predominantly IPMNs rather than pancreatitis/normal pancreas) undermines the clinical validity of the diagnostic performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38"
+    ],
+    "result": "Based on 117 predicted mRNA targets of the three miRNAs, tumors were stratified into two subtypes (C1 and C2). C2 patients showed prolonged survival (OS and DFS), while C1 patients were older, had larger tumors, more positive lymph nodes, more perineural invasion, and advanced staging.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'The subtype results in figures 6 and 7 are not convincing. An association on univariate analysis is not sufficient. The explanation that clinical data is not available to do a multivariable analysis indicates that the authors do not have the ability to claim that they have identified unique subtypes that have clinical relevance. A thorough evaluation of the prognostic significance and the associated molecular features of these tumors is needed.' This directly challenges the validity of the subtype identification and clinical associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C65"
+    ],
+    "result": "C2 tumors showed significantly higher enrichment for immune cell signals (CD8 T cells, cytotoxic lymphocytes, NK cells) and more physiological immune checkpoint expression, suggesting these patients may be suitable for immunotherapy after standard treatment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3's critique that 'The subtype results in figures 6 and 7 are not convincing' and that univariate analysis is insufficient applies directly to these immune infiltration claims. The authors acknowledge using 'the MCP-counter algorithm for blood samples...originally designed for solid tissues, which may affect the accuracy of cell population quantification in the blood.' This methodological limitation combined with lack of multivariable analysis undermines the immunotherapy prediction claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C41",
+      "C66"
+    ],
+    "result": "C1 patients showed predicted sensitivity to seven FDA-approved drugs (AKT inhibitor VIII, Bleomycin, Dasatinib, GNF-2, PF-562271, Refametinib, BMS-509744) and had poorer prognoses related to inhibited DNA repair and apoptosis pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewer 3's statement that the subtype results 'are not convincing' and require 'thorough evaluation of the prognostic significance' applies to these drug sensitivity predictions. The drug sensitivity analysis is based on in silico predictions from cell line data (GDSC) without experimental validation, and the pathway inhibition claims suffer from the same lack of multivariable analysis criticized by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "Functional enrichment analysis showed C1 subtype enrichment for intermediate filament organization, ribosome, and symporter activity, with activation of fatty acid metabolism and biological oxidation pathways, and potential inhibition of apoptosis, DNA repair, and Hippo signaling pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "These pathway enrichment results are part of the subtype characterization that Reviewer 3 found 'not convincing.' While the computational analysis itself may be technically sound, the biological interpretation depends on the validity of the C1/C2 subtype distinction, which reviewers questioned due to inadequate clinical validation and lack of multivariable analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19"
+    ],
+    "result": "The study enrolled 272 patients across multiple centers with CT imaging (173 from UMMD/JHC including 46 benign and 127 PC; 99 from WUH), plus 83 patients from DUH with EV miRNA data, with described demographic characteristics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 states the study has 'inadequate description of clinical characteristics of the enrolled samples.' Reviewer 3 requests extensive additional details: 'Were these pancreatic cancers all adenocarcinoma, what stage, age range, sex distribution, comorbid conditions were the cases? Were the controls all IPMNs or were there other conditions in the controls?' The incomplete clinical characterization limits interpretation of all subsequent findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "The authors acknowledge methodological limitations including use of MCP-counter algorithm (designed for solid tissues) on blood samples, and lack of enrichment for cancer cell-derived EVs, which may affect accuracy and cancer specificity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are limitations explicitly acknowledged by the authors themselves in the manuscript. Reviewers did not dispute these self-identified limitations, and Reviewer 2's concern about 'incomplete description of experimental methods' implicitly supports the need for these clarifications.",
+    "result_type": "MINOR"
+  }
+]

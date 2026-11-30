@@ -1,0 +1,190 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C20",
+      "C67",
+      "C68"
+    ],
+    "result": "The study proposes and validates the HMM-Fisher kernel approach, which combines Hidden Markov Models with the Fisher kernel to predict individual traits from brain dynamics. The Fisher kernel is constructed in a mathematically principled manner that preserves the structure of the underlying HMM, and the approach is shown to be accurate and reliable in fMRI data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the study's main contribution. The editor states the evidence is 'compelling' and the work is 'important.' One reviewer notes the authors 'adequately addressed all my comments,' and another states 'the authors have now addressed my comments, and I believe this work will be an interesting contribution to the literature.' No concerns are raised about the core methodological approach or its validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C69"
+    ],
+    "result": "The linear Fisher kernel demonstrates higher prediction accuracy than alternative methods, including naïve kernels that do not respect HMM parameter geometry and several time-averaged FC methods. The linear Fisher kernel significantly outperformed the linear naïve kernel (p=0.031) and the Selected Edges method (p=0.031), though many comparisons with other methods were not statistically significant.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor describes the evidence as 'compelling, comparing brain-behaviour prediction accuracies across a range of different traits.' One reviewer specifically notes the approach 'was shown to achieve higher prediction accuracy with lower variance on many individual traits compared to alternate kernels and measures of static connectivity.' The reviewers do not challenge these comparative accuracy findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C48",
+      "C49",
+      "C50",
+      "C70"
+    ],
+    "result": "The linear Fisher kernel demonstrates superior reliability compared to other methods, with 0% risk of large errors (NMAXAE >10) and the most robust performance among time-varying methods. It was significantly more robust than the time-averaged KL divergence model (p=0.003) and Selected Edges model (p<0.0001).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer explicitly notes the HMM-Fisher Kernel approach 'was shown to achieve higher prediction accuracy with lower variance on many individual traits,' directly acknowledging the reliability findings. The editor's statement that the evidence is 'compelling' and includes 'out of sample assessment' implicitly supports the robustness evaluation. No reviewer challenges the reliability metrics or findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C78"
+    ],
+    "result": "Through simulations and real data analysis, the study demonstrates that the Fisher kernel is most sensitive to state parameters (amplitude and functional connectivity patterns) rather than transition probabilities. In real data, removing state features significantly diminished prediction accuracy (p=0.016), while removing transition features had no significant effect (p=0.480).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "One reviewer specifically highlights this as 'an additional finding' that 'parameters of the HMM state matrix may be more informative in predicting behavioral/cognitive variables in this data compared to state-transition probabilities.' This explicit acknowledgment indicates reviewer acceptance of the feature importance analysis. No concerns are raised about the simulation methodology or interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C66",
+      "C80"
+    ],
+    "result": "The study examines the effect of separating training and test subjects before versus after fitting the HMM. In the real HCP dataset (N=1001), this separation had no significant effect on prediction accuracies. However, simulations show that when training and test groups are substantially different, the Fisher kernel's performance can worsen when trained only on the training set, as it may overestimate dissimilarity of test subjects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not raise concerns about this methodological investigation. The editor's statement that the work includes 'out of sample assessment' and the overall acceptance of the methodology suggests implicit support for these findings. One reviewer's comment that the authors 'adequately addressed all my comments' indicates that any prior concerns about train-test separation were resolved.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C75"
+    ],
+    "result": "Alternative analyses show that the Fisher kernel maintains superior performance when using only one resting-state session per subject or when modeling only time-varying FC (covariance without mean). However, overall accuracies were lower with less data per subject, indicating that prediction benefits from larger amounts of available data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not challenge these supplementary analyses. The editor's statement that the evidence is 'compelling' across 'a range of different traits' suggests acceptance of the robustness checks. The lack of specific reviewer concerns about these alternative analyses indicates implicit support.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C76",
+      "C77"
+    ],
+    "result": "Gaussian versions of the kernels are generally more error-prone and susceptible to changes in the training set compared to linear versions, although they may predict more accurately in certain runs. Gaussian kernels are also computationally more expensive due to the additional hyperparameter that needs to be estimated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not dispute these findings about Gaussian versus linear kernels. The overall acceptance of the methodology and results, with one reviewer noting the approach achieves 'higher prediction accuracy with lower variance,' implicitly supports these comparative observations about kernel variants.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C71"
+    ],
+    "result": "Working in Riemannian space improved prediction for both time-varying and time-averaged methods. Ridge regression in Riemannian space significantly outperformed standard Ridge regression (p=0.0313), indicating that respecting the geometry of the parameter space is important for predictive modeling in neuroscience.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not challenge this broader methodological insight. The editor's characterization of the work as 'important' and 'timely' for 'neuroscientists working on functional connectivity for brain-behaviour association' suggests acceptance of this general principle about Riemannian geometry in neuroimaging prediction.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C25",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C127",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132"
+    ],
+    "result": "The study used resting-state fMRI data from 1001 subjects from the Human Connectome Project, with four scanning sessions per subject (4800 timepoints total). Data were processed using a 50-parcel functional parcellation estimated via multi-session spatial ICA, and predictions were made using kernel ridge regression with 10-fold nested cross-validation repeated 100 times.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not raise concerns about the dataset, preprocessing pipeline, or analytical approach. The editor's statement that the evidence is 'compelling' and includes proper 'out of sample assessment' indicates acceptance of the methodological framework. One reviewer's statement that 'the authors adequately addressed all my comments' suggests any prior methodological concerns were resolved.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C72",
+      "C73",
+      "C74",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87"
+    ],
+    "result": "The authors discuss the potential generalizability and future applications of the method, including applicability to other modalities (MEG/EEG), other kernel-based classifiers, other probabilistic generative models, multimodal prediction approaches, and clinical applications. However, they acknowledge that generalization to other datasets and populations remains to be demonstrated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The reviewers do not challenge these forward-looking statements. The editor's characterization of the work as having 'broad applications' and being of interest to 'neuroscientists working on functional connectivity for brain-behaviour association' aligns with the authors' discussion of potential applications. The lack of reviewer criticism of these claims indicates implicit acceptance.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "result": "One-dimensional (1D) attractor architectures align grid cells and produce hexagonal firing patterns comparably to two-dimensional (2D) attractors. Both 1D and 2D simulations resulted in maps with hexagonal symmetry, shared spacing and orientation, and similar gridness scores, with only minor differences in spacing and spread metrics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 questions whether the results demonstrate that attractor dynamics per se are necessary, noting that 'the evidence provided doesn't convincingly show that attractor dynamics of the circuit are a necessary condition' and that additional controls (e.g., random connectivity) are insufficient. Reviewer 2 similarly states 'it is not shown that this connectivity, on its own, indeed sustains persistent attractor states' and questions whether attractor dynamics versus mere correlations are required. The reviewers acknowledge the alignment result but express uncertainty about the mechanistic interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "Topological data analysis reveals that population activity in all attractor conditions (1D, 2D, 1DL) forms a toroidal manifold embedded in high-dimensional space, with local dimensionality of 2, no boundaries or singularities, orientability, and Betti numbers [1,2,1] characteristic of a torus.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 notes that 'given that all the grid cells are driven by an input from place cells that span a 2d manifold...it is expected that the manifold of activity states in the grid cell layer...would also locally span a 2d plane. The result is not surprising.' Reviewer 1 states 'given the 2D structure of the network input it perhaps isn't surprising that the network generates 2D representations and this may have little to do with its 1D connectivity.' Both reviewers question whether the toroidal topology is a consequence of the 2D spatial inputs rather than the attractor architecture itself.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C33"
+    ],
+    "result": "The architecture and representation manifold of an attractor need not be topological objects of the same dimensionality—1D and stripe attractors produce 2D toroidal population activity while preserving architectural features in the transpose analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 expresses confusion about the interpretation, stating 'the connectivity is specifically important for establishing the coordinated grid firing, but that the online network does not require attractor dynamics to generate coordinated grid firing.' Reviewer 2 questions the novelty and mechanism, noting that the result may be expected given 2D inputs and that 'it is not clear whether this is even necessary to obtain the results of the model.' The claim about dimensionality mismatch is acknowledged as interesting but its mechanistic basis remains unclear to reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C39"
+    ],
+    "result": "When attractors are inactive, weak, or shuffled, grid maps show markedly lower hexagonal symmetry and fail to align, demonstrating the necessity of attractor connectivity for coordinated grid patterns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 notes that 'the authors provide one additional control based on shuffling weights. However, this is far from exhaustive and it seems difficult on this basis to conclude that it is specifically the attractor dynamics that drive the emergence of coordinated grid firing.' The reviewer requests additional controls with different connectivity patterns (e.g., Gaussian or exponential distributions) to establish whether attractor dynamics specifically, rather than structured connectivity more generally, are necessary.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C5",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "The flexibility of 1D attractors allows multiple configuration orders (O0-O3) to emerge, demonstrating that low-dimensional attractors can negotiate the geometry of the representation manifold with feedforward inputs rather than imposing it rigidly.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises concerns that 'the results of Figure 6 suggest that even across distinct rectangular environments, toroidal tuning curves will not be preserved, because there are multiple possible arrangements of the phases on the torus which emerge in different simulations.' This variability is seen as problematic rather than as evidence of flexibility, since experimental data show preserved toroidal tuning across environments. The interpretation of flexibility as an advantage is questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C19",
+      "C20"
+    ],
+    "result": "Individual spacing negatively correlates with time during learning across attractor conditions, qualitatively resembling experimental observations of spacing decrease during familiarization with novel environments.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this descriptive result about the model's learning dynamics. The correlation values and comparison to experimental trends (Barry et al., 2007) are presented as supporting evidence without reviewer objection.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "result": "Analysis of the transpose matrix (individual neuron maps) reveals that network architecture is preserved: 2D shows mixed toroidal signatures, 1D shows ring topology (86% with Betti [1,1,0]), and 1DL shows stripe topology (97% with Betti [1,0,0]).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 notes that 'the highly clustered phases obtained in the model (Fig. S1) seem incompatible with the experimental reality' where 'there is a dense and fairly uniform representation of all phases.' The reviewer suspects 'this may be related to the difficulty in identifying the topology of a torus in persistent homology analysis based on the transpose of the matrix M,' suggesting the analysis may have technical limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C37",
+      "C38"
+    ],
+    "result": "Isomap dimensionality reduction produces varied visualizations (tetrahedra, torus-like shapes, or intermediate forms) across simulations, demonstrating that the same topological structure can appear geometrically different depending on the reduction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this visualization result. The authors appropriately note the limitations of dimensionality reduction methods, and reviewers do not dispute the variability in Isomap projections or the cautionary interpretation provided.",
+    "result_type": "MINOR"
+  }
+]

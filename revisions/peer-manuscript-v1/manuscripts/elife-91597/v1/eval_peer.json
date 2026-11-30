@@ -1,0 +1,162 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C40",
+      "C41",
+      "C42",
+      "C105",
+      "C107"
+    ],
+    "result": "GromovMatcher is introduced as a novel algorithm that uses optimal transport and the Gromov-Wasserstein method to automatically align LC-MS datasets by leveraging feature intensity correlation structures. The method computes pairwise distances between feature intensity vectors and matches features based on preserved correlation/distance structures across datasets, delivering superior alignment accuracy and robustness while scaling to thousands of features with minimal hyperparameter tuning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the innovation and effectiveness of the method. Reviewer 1 states 'the underlying method is innovative, the algorithm is clearly described, and the validation that is presented is convincing.' Reviewer 3 emphasizes 'the main strength of this work in its combination of all levels of information (m/z, RT, and higher-order information on correlations between features)' and identifies 'the most innovative aspect is using the Gromov-Wasserstein method to match the features based on distance matrices.' No reviewer challenges these core methodological claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C36",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60"
+    ],
+    "result": "GromovMatcher (GM and GMT variants) outperforms existing methods (metabCombiner and M2S) on synthetic validation data across varying levels of feature overlap and noise. GM and GMT achieve recall above 0.95 and maintain precision above 0.8 even at low overlap, while metabCombiner shows lower sensitivity. At high noise levels, GMT maintains precision of 0.86 and recall of 0.92, whereas metabCombiner's recall drops below 0.6.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'the main strength is that GromovMatcher achieves significant performance metrics compared to other existing methods. The authors have done extensive comparisons to claim that GromovMatcher performs well.' Reviewer 1 notes 'the validation that is presented is convincing.' No reviewer questions the synthetic benchmarking results or performance comparisons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "GromovMatcher's use of correlation structures (variances and covariances) makes it robust to centering and scaling of feature intensities, unlike metabCombiner and M2S which rely on mean or median intensity magnitudes. When feature intensities are centered and scaled, GM and GMT maintain accurate matchings while metabCombiner's performance is significantly affected.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This result is presented as part of the systematic benchmarking that Reviewer 2 praises for 'extensive comparisons.' The methodological advantage is consistent with Reviewer 3's emphasis on GromovMatcher's strength in 'using each of the types of information in a way that is appropriate for the measure.' No concerns are raised about these normalization experiments.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C74",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82"
+    ],
+    "result": "On real EPIC data (CS-HCC matching in positive mode), GM demonstrates the highest precision and recall without prior knowledge of the validation subset, identifying approximately 1000 shared features and recovering the majority of expert-matched pairs by leveraging shared correlations. MetabCombiner shows high precision but low sensitivity (recall < 0.6), while M2S performs comparably to GM due to the near-linear RT drift and parameter fine-tuning on the validation subset.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'the validation that is presented is convincing' without distinguishing between synthetic and real data validation. Reviewer 3 notes 'the second validation was done using a (scaled and centered) dataset of metabolics from cancer datasets from the EPIC cohort that were manually matched by an expert' and does not raise concerns about these results. The performance claims on real data are accepted as part of the overall validation strategy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89"
+    ],
+    "result": "On CS-PC matching in positive mode, GM and M2S identify approximately 1000 common features with high recall, while metabCombiner's recall remains below 0.5. Both GM and M2S show decreased precision compared to CS-HCC matching. Manual inspection reveals that GM identified three correct matches initially missed by expert manual matching, demonstrating that automated methods can discover matches overlooked by manual curation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This result is part of the EPIC validation that reviewers accept. Reviewer 3 specifically notes 'this dataset was also used to show that using automated methods can identify more features that are associated with a particular group of samples than what was found by manual matching,' directly supporting the claim that automated methods improve upon manual matching. No reviewer challenges these findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C10",
+      "C37"
+    ],
+    "result": "Using GromovMatcher to pool EPIC datasets (CS, HCC, PC) for alcohol biomarker discovery, 243 features associated with alcohol intake were identified with FDR correction (including 185 consistent with prior work and 55 newly discovered), and 36 features with Bonferroni correction (including all 10 features from prior manual analysis). This demonstrates that GromovMatcher data pooling improves the ability to discover biomarkers of lifestyle risk factors associated with cancer types.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'this dataset was also used to show that using automated methods can identify more features that are associated with a particular group of samples than what was found by manual matching. Specifically, the authors identify additional features connected to alcohol consumption.' This directly affirms the biomarker discovery application. No reviewer questions the validity or significance of these findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C9",
+      "C49",
+      "C51",
+      "C52",
+      "C53"
+    ],
+    "result": "Due to limited manually curated validation datasets in untargeted metabolomics, the authors developed a dataset split procedure to generate pairs of validation datasets from a real cord blood study. This procedure randomly divides datasets with controlled feature overlap, adds realistic noise to m/z, RT, and feature intensities, and introduces RT drift to simulate experimental variations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes 'the authors might need to add the limitation of datasets and thus have tested/validated their tool using simulated data in the abstract as well,' acknowledging the validation approach but suggesting clearer communication rather than questioning its validity. Reviewer 3 identifies 'the main weakness is that there seem not to be enough manually curated datasets that could be used for validation,' confirming the motivation for the synthetic validation approach. The methodology itself is not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "The authors acknowledge limitations of GromovMatcher: it may face challenges when aligning studies from populations with different characteristics where correlation structures are inconsistent, and currently does not handle more than two datasets simultaneously. Potential solutions include focusing on subsamples with similar characteristics, aligning multiple studies to a reference dataset, extending to multiple distributions, and incorporating prior knowledge.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'the second weakness, as emphasized by the authors in the discussion is that the method as it is set up now can be directly used only to compare two datasets. I am confident that the authors will successfully implement novel algorithms to address this issue in the future.' This shows the reviewer accepts the stated limitation and the proposed future directions. The limitations are acknowledged rather than contested.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C17",
+      "C20",
+      "C21",
+      "C25",
+      "C26"
+    ],
+    "result": "The low throughput of LC-MS poses challenges for biomarker discovery and experimental comparison, necessitating dataset merging. Current data pooling methods have limitations including vulnerability to data variations, hyperparameter dependence, substantial fine-tuning requirements, and failure to leverage correlations among metabolic features. Differing instruments and protocols across laboratories result in seemingly incompatible datasets, and manual matching is laborious and error-prone.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These background claims about the field's challenges are implicitly accepted by all reviewers. Reviewer 3 states 'the authors of the paper identify two main shortcomings with previously established methods that attempt to match features from different experiments: (a) all other methods require fine-tuning of user-defined parameters, and, more importantly, (b) do not consider correlations between features,' directly affirming the stated limitations of existing methods. No reviewer disputes these characterizations of the problem space.",
+    "result_type": "MINOR"
+  }
+]

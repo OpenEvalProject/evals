@@ -1,0 +1,333 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C21",
+      "C22",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C148",
+      "C149"
+    ],
+    "result": "BADGERS is introduced as a powerful, computationally efficient method for biobank-wide association scans using GWAS summary statistics without requiring multiple traits measured in the same cohort. The method reduces reverse causality by training imputation models on independent, younger, dementia-free reference cohorts and can serve as a hypothesis-free screening tool with substantially improved statistical power compared to Mendelian randomization methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge BADGERS as a valuable new tool. Reviewer 1 states the method 'provides a new way to find correlations between the genetic component of a phenotype of interest' and that it 'adds as a new tool to investigate genetic correlation between traits.' Reviewer 3 describes BADGERS as 'an interesting new addition' and notes it 'provides a balanced opportunity to dissect the correlation between traits of interest in settings with small sample size in which other methods do not work well.' The reviewers accept the methodological framework without challenging these core claims about the method's capabilities.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C112"
+    ],
+    "result": "Simulation analyses demonstrate that BADGERS does not inflate type-I error, provides highly consistent effect estimates and p-values compared to traditional regression analysis based on individual-level data, and shows comparable statistical power without information loss when using summary statistics and externally estimated LD.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes that 'the results of the application of their method generally agree with what others have seen using similar AD and UKB data,' which adds prima facie validity to the work. Reviewer 3 acknowledges the simulation work implicitly by not raising concerns about the validation. No reviewer challenges the simulation results or questions the type-I error control or statistical power claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C113",
+      "C114"
+    ],
+    "result": "BADGERS was applied to two independent AD datasets (n=61,212 total) across 1738 heritable traits from UK Biobank. In the discovery phase (IGAP, n=54,162), 50 traits reached Bonferroni-corrected significance, with 14 showing p<0.05 in replication (ADGC, n=7,050). Meta-analysis identified 48 traits with Bonferroni-corrected significance showing consistent effect directions across both phases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'they find what has largely been shown by others using the same data or similar data, which add prima facie validity to the work.' Reviewer 3 notes 'they run it on two AD cohorts, to discover at least 14 significant associations between AD and traits.' The reviewers accept the discovery and replication framework without questioning the statistical approach or the number of identified associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C5",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "Among the 48 significant associations, family history of AD/dementia showed the strongest associations (p=3.7e-77 maternal, p=5.2e-28 paternal), followed by high cholesterol (p=2.5e-15), and numerous intelligence/education-related traits including fluid intelligence (p=2.4e-14), university degree (p=4.4e-12), and various cognitive test performance measures, all showing protective effects against AD.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 states 'These include expected associations with dementia, cognition (educational attainment), and socioeconomic status-related phenotypes.' Reviewer 2 notes 'they find what has largely been shown by others using the same data or similar data,' confirming these associations align with existing knowledge. No reviewer challenges the specific p-values or the direction of these associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "Multivariate conditional analysis using hierarchical clustering identified 15 representative trait clusters from the 48 significant associations. All 15 remained nominally significant (p<0.05) with consistent effect directions, though several showed reduced effects. Major trait categories (family history, high cholesterol, education/cognition) showed independent associations with AD, as did maternal and paternal family history (correlation=0.052).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly acknowledges this analysis: 'Through multivariate modelling, they distinguish between (1) clearly independent components associated with AD, from (2) by-product associations that are inflated in the original bivariate analysis.' This demonstrates reviewer acceptance of the multivariate conditional analysis approach and its findings about independent versus correlated associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C125",
+      "C126"
+    ],
+    "result": "After removing the APOE region, 38 of 48 traits remained significant under Bonferroni correction. Family history, dementia diagnosis, and high cholesterol showed substantial drops in significance, while associations with cognition/intelligence traits were virtually unchanged, suggesting APOE has a limited role in these latter associations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 specifically notes: 'Analyses stratified according to APOE inclusion show that this region does not seem to play a role in the association of some of the identified phenotypes.' This directly supports the differential impact of APOE on various trait associations. No reviewer questions these findings or the interpretation about APOE's limited role in cognition/intelligence associations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C127",
+      "C128"
+    ],
+    "result": "Mendelian randomization analysis (MR-IVW) identified 9 traits with Bonferroni-corrected significance (versus 48 for BADGERS), with 7 overlapping with BADGERS results. Among the 48 BADGERS-identified traits, 23 reached nominal significance (p<0.05) in MR-IVW. Effect directions were consistent between methods, though fluid intelligence did not reach MR significance (p=0.06), demonstrating BADGERS' superior statistical power.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly acknowledges this comparison: 'they observe overlap but significant differences in the associations identified with BADGERS and other Mendelian randomization (MR), hinting at BADGERS being more powerful than classical top variant-based MR approaches.' This statement directly supports the claim of superior statistical power while noting consistency in effect directions where overlap exists.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C129"
+    ],
+    "result": "GSMR analysis identified 18 traits with Bonferroni-corrected significance in IGAP data, showing only moderate consistency with MR-IVW and BADGERS. Only 1 trait overlapped with MR-IVW and 6 with BADGERS. GSMR failed to identify paternal family history or high cholesterol, and 23 traits lacked sufficient SNPs for analysis. After APOE removal, only maternal family history remained significant.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "While no reviewer explicitly discusses GSMR results in detail, Reviewer 3's statement about 'overlap but significant differences in the associations identified with BADGERS and other Mendelian randomization' implicitly encompasses GSMR comparisons. The lack of reviewer criticism of these comparative analyses suggests acceptance of the reported moderate consistency and methodological limitations of GSMR.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C6",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "Analysis of AD endophenotypes identified 29 significant associations (FDR<0.05) with distinct patterns. Maternal family history was strongly associated with all five EPAD cognitive subgroups (strongest with memory, p=3.3e-16), while intelligence/cognition traits were specifically associated with the 'none' subgroup (no relative impairment). High cholesterol associated with language, memory, and mix subgroups but showed weaker associations with visuospatial and none subgroups.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 states: 'They then extend BADGERS to other AD-related phenotypes, which serves to refine the hypotheses about the underlying mechanisms accounting for the genetic correlation patterns originally identified for AD.' Reviewer 2 notes 'The portions of the work dealing with AD subgroups, pathology, biomarkers, and cognitive traits of interest' as valuable contributions. These statements indicate reviewer acceptance of the endophenotype analyses and their distinct association patterns.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C94",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "AD risk factors showed surprisingly weak associations with CSF biomarkers Aβ42 and tau. Maternal family history was associated with ptau181 (p=4.2e-4) but not with Aβ42 or tau. Sex-stratified analyses yielded no associations passing FDR<0.05.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 acknowledges 'The portions of the work dealing with AD subgroups, pathology, biomarkers, and cognitive traits of interest' without expressing concern about the weak CSF biomarker associations. The lack of reviewer criticism of these null or weak findings suggests acceptance, though the authors themselves note surprise at these results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C119"
+    ],
+    "result": "Family history (maternal p=3.8e-8, paternal p=1.4e-5) and high cholesterol (p=2.1e-5) were strongly associated with NFT Braak stages and showed similar patterns with neuritic plaques (NP). Other neuropathologic features (CAA, LBD, HS, VBI) showed no strong associations, though family history showed negative trends with VBI and intelligence traits showed positive trends with LBD.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 specifically mentions 'The portions of the work dealing with AD subgroups, pathology, biomarkers, and cognitive traits of interest' as valuable. Reviewer 3's statement about extending BADGERS to 'refine the hypotheses about the underlying mechanisms' encompasses these neuropathology findings. No reviewer challenges the strong associations with classic AD pathologies or the lack of associations with other features.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C117",
+      "C118",
+      "C120"
+    ],
+    "result": "In the pre-clinical WRAP cohort (n=1,198), 12 significant associations (FDR<0.05) were identified. Surprisingly, parental history and high cholesterol were not associated with MCI or cognitive scores. Instead, education and intelligence traits strongly predicted pre-clinical cognition: A-levels and no education associated with delayed recall and learning (p-values 10⁻⁵-10⁻⁸ range), and no education associated with MCI risk (p=2.5e-4).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 expresses puzzlement: 'I was puzzled why the authors suggested surprise regarding parental history and high cholesterol not associated with MCI or cognitive composite scores since this would seem like the likely fallout of selection of the WRAP cohort.' This indicates the reviewer questions the interpretation of these null findings as surprising, suggesting they may be expected given cohort characteristics. Reviewer 3 notes 'important differences in the association patterns, suggesting that this preclinical phenotype (at least in this cohort) has a different genetic architecture than general AD,' accepting the differential patterns but with the caveat about cohort specificity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C121",
+      "C122",
+      "C123",
+      "C124"
+    ],
+    "result": "The distinct association patterns across AD stages and endophenotypes suggest various risk factors affect disease course at different time points via distinct biological processes. Genetically predicted risk factors include at least two separate components: some (e.g., high cholesterol, APOE) may directly contribute to pathology accumulation, while others (e.g., intelligence, education) may buffer the adverse effects of brain pathology on cognition through cognitive reserve mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly supports this interpretation: 'They then extend BADGERS to other AD-related phenotypes, which serves to refine the hypotheses about the underlying mechanisms accounting for the genetic correlation patterns originally identified for AD.' The reviewer's statement about 'different genetic architecture' for preclinical phenotypes aligns with the authors' interpretation of distinct mechanisms. No reviewer challenges this mechanistic interpretation of the differential association patterns.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C29"
+    ],
+    "result": "Simulation comparing marginal PRS versus LDpred-based multivariate effect estimates showed improved correlation with true effects (0.91 vs 0.79) but minimal impact on statistical power (88% vs 86% at α=0.05).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges these simulation findings. Reviewer 3's statement that 'the increased statistical power is just hinted' suggests the reviewer would have preferred more exploration of power differences, but does not dispute the reported findings. The lack of criticism indicates acceptance of these comparative simulation results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C134",
+      "C135",
+      "C136"
+    ],
+    "result": "BADGERS requires a reference panel for LD estimation, and population mismatch between reference panel and GWAS may create bias. Simulation results suggest 1000 Genomes European samples are sufficient when GWAS is conducted on European samples.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges these methodological requirements or the sufficiency of 1000 Genomes as a reference panel. The lack of criticism about reference panel choice or LD estimation approach indicates reviewer acceptance of this aspect of the methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C137",
+      "C138",
+      "C139",
+      "C140"
+    ],
+    "result": "Environmental factors may play a role in identified associations. All 48 identified traits have nominally significant heritability (p<0.05), though high heritability may be influenced by correlations with other traits. Association results from BADGERS need to be interpreted with caution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 expresses confusion: 'The discussion paragraph that started \"What's more, environmental factors may play a big role in the identified associations.\" confused me. I think what the authors are referring to are how selection, especially in a biobank dataset, can induce correlations, which is not what I think of as an environmental effect.' This indicates the reviewer questions the framing of environmental versus selection-induced correlations, suggesting uncertainty about how to interpret the role of non-genetic factors in the associations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C141",
+      "C142",
+      "C143",
+      "C144"
+    ],
+    "result": "Limited sample size in AD endophenotype studies is a limitation, making it challenging to assess effects of weakly associated traits. Maternal family history showed stronger associations than paternal history, possibly explained by sample size differences in UK Biobank (28,507 vs 15,022 cases).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges the acknowledgment of sample size limitations in endophenotype analyses. The authors' transparent discussion of this limitation and alternative explanations for differential maternal/paternal associations appears accepted by reviewers, as evidenced by the lack of criticism on this point.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R18",
+    "claim_ids": [
+      "C145",
+      "C146"
+    ],
+    "result": "BADGERS requires training data for genetic prediction models and downstream disease GWAS to be independent but of similar genetic ancestry. Development of methods more robust to sample overlap and diverse genetic ancestry remains an open problem for future research.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer challenges these stated requirements or limitations. The transparent acknowledgment of current limitations and future research needs appears accepted by reviewers without criticism.",
+    "result_type": "MINOR"
+  }
+]

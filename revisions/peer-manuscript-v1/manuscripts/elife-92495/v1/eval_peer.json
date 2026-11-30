@@ -1,0 +1,194 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C7",
+      "C45",
+      "C46",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C206",
+      "C207",
+      "C208"
+    ],
+    "result": "The proposed EMD-based neuron tracking method matches units based on estimated neuron locations and waveform similarity rather than firing statistics, using a two-stage process for drift correction and unit assignment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the method is 'generally sound and properly tested' and note that the approach of using spatial layouts and spike waveforms is important. The editor states 'the methods and the strength of the evidence are convincing,' indicating acceptance of the core methodological approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C150",
+      "C151",
+      "C152",
+      "C153"
+    ],
+    "result": "The method achieves high recovery rates (90% for recordings up to 1 week apart, 78% for 5-7 weeks apart) and accuracy (99% up to 1 week, 95% for 5-7 weeks) on datasets separated from 1 to 47 days with an 84% average recovery rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note the approach 'performs quite well, with a high proportion of neurons accurately matched across multiple weeks.' The editor confirms 'the strength of the evidence are convincing,' supporting these quantitative performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C62",
+      "C75",
+      "C107",
+      "C108",
+      "C109",
+      "C165",
+      "C209"
+    ],
+    "result": "The method was validated using visual receptive field similarity as ground truth for reference units, with improved recovery after drift correction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly discuss the validation approach, with one noting 'they used the visual receptive fields of neurons in the mouse visual cortex (which tend to change little over time) as ground truth.' The validation methodology is accepted without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C182",
+      "C183",
+      "C188",
+      "C189",
+      "C190",
+      "C191",
+      "C193"
+    ],
+    "result": "The method includes procedures for parameter adjustment and threshold selection both with and without reference data, though applying the algorithm in other brain areas may require parameter adjustment.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers raise concerns about generalizability, with one stating 'the study only looks at one brain area (visual cortex), in one species (mouse), using one type of spike sorter (Kilosort), and one type of behavioral prep (head-fixed)' and noting 'no validation of those generalizations was done using data from different experimental conditions.' The editor emphasizes 'the authors do not address whether their approach can be generalized to other brain areas, species, behaviors, or tools.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C105",
+      "C106"
+    ],
+    "result": "In a demonstration with imposed 12 μm drift, the EMD successfully detected the homogeneous movement direction and amount of drift, with all sub-threshold distances belonging to correctly matched pairs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer expresses confusion about 'the point of the imposed drift and how the value of 12µm is chosen,' requesting clarification about whether 'various values of imposed drift are tried' and how the optimal value is selected. This indicates the demonstration's methodology needs better explanation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C207",
+      "C68",
+      "C77"
+    ],
+    "result": "The EMD distance metric is a weighted combination of physical distance and waveform distance (L2 norm over 22 channels and 2.7 ms), with weight parameter ω tuned to maximize recovery rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "A reviewer questions 'how performance is affected from using a different weighting of the 2 measures (for instance, using only cell distance and no waveform similarity)' and notes that 'spike waveforms associated to a given neuron appear different on different channels.' In follow-up, the reviewer observes that 'the w value used is 1500 and the recovery rate doesn't seems to reach a peak but rather a plateau for larger w values,' suggesting 'only the 'waveform distance' matter and that the 'location distance' doesn't contribute much.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C138",
+      "C139",
+      "C140",
+      "C141",
+      "C142",
+      "C143",
+      "C146"
+    ],
+    "result": "Trackable unit chains were categorized into reference, mixed, and putative types, with 133 reference, 135 mixed, and 84 putative chains identified, and similar loss rates across chain types within subjects.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer questions the survival plot presentation: 'For a given mouse, I would expect to always see 3 dots (for ref, putative and mixed) for a given tracking gap. However, for mouse AL036 for instance, at tracking duration of 8 days, a dot is visible for mixed but not for ref and putative. How come this is happening?' This indicates confusion about the data presentation and interpretation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C166",
+      "C167",
+      "C168",
+      "C169",
+      "C170",
+      "C171",
+      "C172"
+    ],
+    "result": "The reference unit definition has limitations, with similarity scores largely driven by PSTHs rather than response selectivity, and some neurons showing high correlation with many other neurons.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The authors acknowledge these limitations explicitly in the manuscript, and reviewers do not challenge this self-critique. The discussion of limitations is treated as appropriate scientific transparency rather than a fundamental flaw.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C257",
+      "C258",
+      "C259",
+      "C260",
+      "C261",
+      "C262"
+    ],
+    "result": "Visual response similarity score consists of PSTH correlation (timing of stimulus-triggered response) and vfp correlation (response selectivity), with the similarity score being the sum of these two correlations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer suggests 'as alternative measure of matched visual responses, a correlation of the vector concatenations of all stimulus PSTHs. Such simpler measure would contain both visual fingerprint and PSTH information, and would not lose the information of PSTH specificity across visual stimuli.' This indicates the current approach may lose information, though the reviewer frames this as a suggestion rather than a fundamental flaw.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C156",
+      "C157",
+      "C179",
+      "C180"
+    ],
+    "result": "The method is simple and robust, requiring spike sorting only once per dataset using Kilosort 2.5, chosen for compatibility and generalizability as one of the most widely used spike sorting methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the method's advantages, with one noting it provides 'a new, automated way to track neurons.' The simplicity and use of standard tools (Kilosort) is not challenged, though generalizability concerns are raised separately.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C198",
+      "C199",
+      "C200",
+      "C201",
+      "C202",
+      "C203",
+      "C204"
+    ],
+    "result": "Discontinuous recordings have more false positives, and improving spike sorting reliability (e.g., requiring consensus across analysis passes) could decrease false positive rates, given that only 60-70% of units are found repeatedly due to stochastic template initialization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are acknowledged limitations and recommendations in the Discussion section. Reviewers do not challenge these statements, treating them as appropriate caveats about the method's performance characteristics.",
+    "result_type": "MINOR"
+  }
+]

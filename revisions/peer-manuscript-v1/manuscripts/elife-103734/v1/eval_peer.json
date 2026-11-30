@@ -1,0 +1,198 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "The study recruited 70 participants who completed a learning task with six blocks of 60 trials each, where volatility and noise of win and loss outcomes varied independently between blocks. The task was cleverly designed to manipulate both volatility and noise, requiring participants to distinguish between these forms of uncertainty based on temporal structure rather than magnitude of outcomes. Participants successfully learned the task, selecting the most rewarded option on 71% of trials on average.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the experimental design, with one stating 'The experimental task used is cleverly designed and does a good job of manipulating both volatility and noise.' The editor noted the study features 'a cleverly designed volatility-versus-noise paradigm.' No concerns were raised about the participant sample, task structure, or basic performance metrics.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11"
+    ],
+    "result": "Analysis of participant choice behavior and learning rates showed that participants adapted appropriately to changes in volatility (higher learning rates when volatility was high), but did not show a consistent normative response to changes in noise. An unexpected effect was observed where outcomes influenced choice more when noise was increased, opposite to the predicted direction. A significant interaction between volatility and noise was found, with higher noise associated with increased learning rates when volatility was low.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these behavioral findings without challenge. The editor summarized the core contribution as showing 'humans adapt learning rates rationally to environmental volatility yet systematically misattribute noise as volatility.' One reviewer noted the study reveals 'apparently suboptimal adaptation of learning rates results from incorrectly detecting volatility in the environment when it is not in fact present,' directly acknowledging the non-normative response to noise.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "result": "The intact Bayesian Observer Model (BOM) adapted normatively to both volatility and noise, but did not match participant behavior. Lesioning the BOM by removing its ability to adapt to either volatility or noise alone did not recapitulate participant patterns. However, a degraded BOM with coarser representation of uncertainty (particularly noise relative to volatility) better matched participant behavior, showing increased learning rates with volatility but no effect of noise. This degraded model caused misattribution of high noise trials as high volatility trials. Model comparison based on BIC scores favored the BOM over reinforcement learning models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praised the modeling approach extensively. One reviewer stated 'The modelling approach takes an interesting and creative approach to understand the source of apparently suboptimal adaptation of learning rates to noise, through carefully \"lesioning\" an optimal Bayesian model.' The editor highlighted 'innovative lesion-based comparisons between reinforcement-learning and degraded Bayesian Observer Models' as a strength. One reviewer noted the generative model is 'both innovative and insightful,' and that the degraded BOM 'provides the best fit to the participants' behavior.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C19",
+      "C20"
+    ],
+    "result": "When trials were relabeled using the degraded BOM's internal estimates of volatility and noise (rather than task block structure), participants showed normative learning rate adaptation—increasing learning rates when the degraded model estimated high volatility and low noise. This normative pattern was not observed when using labels from the intact BOM or when degrading the model's representation of outcome mean instead of uncertainty.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this key finding that validates the degraded BOM. One reviewer described how the authors 'found that a degraded BOM—in which the agent had a coarser representation of noise compared to volatility—provides the best fit to the participants' behavior,' and noted this 'suggests that participants are not fully distinguishing between noise and volatility.' The editor emphasized this demonstrates 'approximate rationality with simplified internal models.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C23"
+    ],
+    "result": "Pupillometry data showed that participants' pupils did not adapt normatively to task block structure (no effect of block volatility, opposite effect of noise). However, when analyzed using trial labels from the degraded BOM, pupil size showed the expected normative pattern—increasing with both raised volatility and reduced noise. The degraded model accounted for additional variance in pupil data associated with noise beyond what the intact model explained.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted the pupillometry findings as convergent evidence. The editor specifically noted 'convergent behavioural and pupillometric data' as a strength. One reviewer acknowledged the authors 'aimed to use pupillometry data (measuring pupil dilation) as a physiological marker to arbitrate between models' and that this objective was to 'explore whether the BOM could explain not just behavioral choices but also these physiological responses.' While one reviewer initially suggested more direct comparison between RL and Bayesian models using pupillometry, they later stated 'The authors have addressed all my questions' in revision comments.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C28",
+      "C79",
+      "C80",
+      "C81",
+      "C82"
+    ],
+    "result": "The main conclusion is that human learners adapt rationally to estimates of volatility and noise, but their estimates are imprecise, leading to relative insensitivity to outcome noise. Participants respond appropriately to a coarse estimation of noise that leads to its misattribution as volatility. This results in internally consistent errors where participants use higher learning rates due to misattributing environmental noise as volatility, which also leads to suboptimal choice.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers fully endorsed this central conclusion. The editor stated the study 'makes an important contribution by showing that humans adapt learning rates rationally to environmental volatility yet systematically misattribute noise as volatility, demonstrating approximate rationality with simplified internal models.' One reviewer summarized that the finding 'highlights a rational but approximate learning process' and noted participants 'still follow a Bayesian-like learning process, but with simplified internal models that lead to suboptimal decisions in noisy environments.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "result": "The best fitting reinforcement learning measurement model included separate learning rates for win and loss outcomes. The estimated choice inverse temperature was lower when noise was higher but was not affected by volatility. Including inverse temperature as a covariate did not influence the reported pattern of learning rate results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not raise concerns about the RL measurement model or these control analyses. One reviewer initially noted 'The model space could be more extensive' but also stated 'the authors have covered the most relevant models for the question at hand' and later confirmed 'I have no further recommendations for the authors, they have addressed my previous comments very well.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C71",
+      "C72"
+    ],
+    "result": "An alternative latent-state model was tested and found to replicate the increased learning rate in high volatility blocks but, unlike participants, significantly increased learning rates in response to noise. Using trial labels from this model did not rescue normative behavior in participants.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this comparison with an alternative model without objection. One reviewer initially suggested 'The model space could be more extensive' but acknowledged 'the authors have covered the most relevant models for the question at hand.' The inclusion of this alternative model analysis appears to have satisfied concerns about model space coverage.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "The absence of normative response to blockwise changes in noise contrasts with previous work that found reduced learning rates during high noise periods. However, in previous studies, noise was either explicitly signaled or made unambiguous by being very different from volatility-induced changes. The current results suggest that without unambiguous differences between outcomes caused by volatility versus noise, participants' ability to estimate and adapt to noise is reduced.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this interpretation and comparison with prior literature without challenge. The editor noted the study addresses how participants respond 'in the absence of unambiguous differences between outcomes caused by volatility and those caused by noise,' implicitly endorsing this distinction from prior work. No reviewer questioned the characterization of previous studies or the interpretation of differences.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C91",
+      "C92"
+    ],
+    "result": "The finding that participants' pupil size covaries in the expected direction with the degraded BOM's estimated levels of both volatility and noise provides validation that the model captures the dynamics of participants' uncertainty estimates. The presence of both volatility and noise signals in pupillometry data indicates the pupillary signal reflects general belief updating rather than specifically volatility.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these interpretations of the pupillometry data. The editor highlighted 'convergent behavioural and pupillometric data' as evidence supporting the conclusions. One reviewer acknowledged the study's objective to use pupillometry 'to explore whether the BOM could explain not just behavioral choices but also these physiological responses, thereby providing stronger evidence for the model's validity,' and later confirmed all questions were addressed.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95",
+      "C96"
+    ],
+    "result": "The BOM was developed as an algorithmic description of how the learning task may be solved, but there is little evidence it accurately describes the cognitive or neural implementation of uncertainty estimation. Alternative algorithmic approaches exist, including simpler ones that may be more likely implementational candidates. The current results indicate human learners are relatively insensitive to changes in outcome noise but do not specify the lower-level mechanisms determining this effect.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these limitations and caveats without objection. The acknowledgment of the BOM as an algorithmic rather than mechanistic model aligns with standard computational modeling practice. No reviewer challenged these statements or requested additional mechanistic claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C100"
+    ],
+    "result": "The finding of distinct behavioral and physiological responses to volatility and noise suggests that separable neural representations of uncertainty are maintained, though the study cannot directly adjudicate on neural representation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted this inference as appropriately cautious. The claim is presented as a suggestion rather than a definitive conclusion, and no reviewer challenged this interpretation of the behavioral and physiological dissociation.",
+    "result_type": "MINOR"
+  }
+]

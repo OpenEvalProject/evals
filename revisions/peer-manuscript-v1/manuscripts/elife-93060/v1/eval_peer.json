@@ -1,0 +1,187 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C17",
+      "C18"
+    ],
+    "result": "The authors identify two distinct dynamical regimes in trained RNNs: an 'aligned' regime where output weights and largest principal components (PCs) are strongly correlated, and an 'oblique' regime where they are poorly correlated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this core finding. One reviewer states this is 'a really interesting new idea' and notes the framework 'potentially unifies a collection of separate experimental results.' The editor confirms 'the authors report that two different kinds of dynamics exist in recurrent networks differing in the extent to which they align with the output weights.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C5",
+      "C19",
+      "C20",
+      "C41",
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "The magnitude of readout weights before training serves as a control knob between regimes: large output weights lead to oblique dynamics and small output weights lead to aligned dynamics across multiple tasks, with this relationship maintained after training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers strongly endorse this finding. One reviewer describes it as 'a really interesting new idea that different dynamics of neural circuits can arise simply from the initial magnitude of the output weight vector: once written out (Eq 3) it becomes obvious, which I take as the mark of a genuinely insightful idea.' Another notes 'I am thoroughly convinced of the reported effect of large or small output weights in networks.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C26",
+      "C27",
+      "C53",
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "Oblique networks are more heterogeneous than aligned networks, with different oblique networks employing different dynamics for the same tasks while aligned networks converge to stereotypical solutions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this functional distinction. One reviewer notes the paper 'shows where the oblique regime may be advantageous: allows multiple solutions to the same problem' and comments that 'versatility of oblique regime could lead to differences between subjects in neural data.' The heterogeneity finding is presented as a key advantage of the oblique regime.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C7",
+      "C28",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "Oblique networks develop a negative feedback loop that suppresses noise along output directions, with variance along output directions smaller than random directions, while aligned networks show increased variance along output directions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding as part of the functional differences between regimes. One reviewer notes the paper 'shows where the oblique regime may be advantageous... and differs in sensitivity to perturbation and noise.' The noise suppression mechanism is treated as a validated consequence of the oblique regime's structure.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C8",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "Oblique networks are more robust to perturbations along output directions than aligned networks, with aligned networks showing strong disruption to perturbations along output weights while oblique networks show weak long-term responses despite larger immediate responses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this as a key functional distinction. One reviewer explicitly states the paper 'shows where the oblique regime may be advantageous... and differs in sensitivity to perturbation and noise.' The perturbation analysis is treated as convincing evidence for differential robustness properties.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C9",
+      "C22",
+      "C34",
+      "C47",
+      "C49"
+    ],
+    "result": "The oblique regime is specific to recurrent networks and arises from dynamical stability considerations, with noise during training necessary to obtain stable oblique solutions rather than unstable 'lazy' or 'marginal' solutions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this theoretical finding. One reviewer notes 'an insightful corollary result that noise in training is needed to obtain the oblique regime' and praises 'a deep analytical investigation of when the regimes occur and how they evolve over training.' The specificity to recurrent networks is treated as an important theoretical contribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C10",
+      "C29",
+      "C89"
+    ],
+    "result": "Different degrees of alignment can be dissociated in neural recordings, with BCI experiments showing more aligned dynamics (higher correlation, smaller relative fitting dimension) and non-BCI motor control experiments showing more oblique dynamics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on the neural data connections. One reviewer states 'analysis of networks was thorough, but connections to neural data were weak' and notes 'one of the major connections to found BCI data with neural variance aligned to the outputs... doesn't this have to be the case based on the design of the experiment?' Another reviewer acknowledges the paper 'tests whether the aligned and oblique regimes can be seen in neural recordings' but the strength of evidence is questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C37",
+      "C38",
+      "C40",
+      "C45",
+      "C46"
+    ],
+    "result": "For aligned dynamics, output can be reconstructed from the largest 2 PCs with high accuracy, while oblique dynamics require many more PCs (8 dimensions) for good reconstruction despite similar intrinsic dimensionality.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this as a clear operational distinction between regimes. The reconstruction analysis is treated as convincing evidence for the dissociation between large PCs and output in oblique networks. One reviewer notes the 'diverse set of relevant tasks' strengthens these findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C80",
+      "C81"
+    ],
+    "result": "For the cycling task, aligned networks show counter-rotating trajectories matching the output, while oblique networks show co-rotating dynamics in leading PCs despite counter-rotating output, matching experimental observations from Russo et al. 2018.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this connection to experimental data. One reviewer notes the framework 'potentially unifies a collection of separate experimental results and ideas, largely from studies of motor cortex in primate' including 'that ongoing dynamics of motor cortex can rotate in the same direction even when the arm movement is rotating in opposite directions.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C25",
+      "C32",
+      "C33",
+      "C52",
+      "C54"
+    ],
+    "result": "In aligned regime, largest PCs and output are qualitatively similar with strong task constraints on dynamics, while in oblique regime they may be qualitatively different with functional decoupling providing freedom for neural dynamics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this mechanistic interpretation. One reviewer notes 'exciting to think about the versatility of the oblique regime for shared representations and network dynamics across different computations.' The functional decoupling is treated as a validated consequence of the geometric relationships.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C84"
+    ],
+    "result": "Results agree with previous studies showing weak correlation between best decoding directions and leading PCs of motor cortex activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this as consistent with prior literature. The comparison to existing experimental findings is treated as supporting evidence for the framework's relevance, though not extensively discussed.",
+    "result_type": "MINOR"
+  }
+]

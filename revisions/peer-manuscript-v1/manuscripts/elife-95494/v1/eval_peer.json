@@ -1,0 +1,100 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C28",
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "BinaryClust, a semi-supervised clustering tool within ImmCellTyper, was benchmarked against manual gating, flowSOM, and LDA using datasets of approximately 4 million cells. The authors claim BinaryClust matches manual gating precision with strong correlation (R² = 0.96-1.0, all p < 0.0001), achieves high F-measure (0.94) and ARI (0.91), outperforms flowSOM in accuracy, matches LDA in accuracy, and exhibits superior or comparable speed.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Both reviewers affirm the toolkit's utility and note that 'the evidence supporting the findings is convincing, with appropriate and validated methodology' and that 'results on different benchmark indicates competitive or better performance (in terms of accuracy and speed).' No concerns are raised about the benchmarking methodology or performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C27",
+      "C29"
+    ],
+    "result": "FlowSOM was compared to BinaryClust and manual gating on the MPN dataset, with the authors reporting that flowSOM identified significantly fewer gamma delta T cells and dendritic cells (p < 0.001 and p = 0.006) compared to the other methods, even after adjusting k values.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge the comparative benchmarking results showing BinaryClust's competitive or better performance relative to existing methods. The specific finding about flowSOM's limitations with rare cell populations is not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C7",
+      "C44",
+      "C45",
+      "C50",
+      "C55"
+    ],
+    "result": "ImmCellTyper is presented as a comprehensive R-implemented pipeline with five key workflow steps including batch effect correction (claimed as first integrated pipeline with this module), quality control, cell type identification via BinaryClust, in-depth investigation, and differential analysis, combining semi-supervised and unsupervised approaches.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers describe ImmCellTyper as 'a useful toolkit for CyTOF data analysis' that 'integrates a variety of tools to perform data quality analysis, batch effect correction, dimension reduction, unsupervised clustering, and differential analysis.' The comprehensive workflow and integration are affirmed without challenge to the novelty claim.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C34",
+      "C35"
+    ],
+    "result": "Visualization analyses in the MPN dataset showed that markers displayed binary distribution suitable for BinaryClust, and UMAP projections demonstrated high similarity between BinaryClust and manual gating results, with slight differences observed for flowSOM.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note the methodology is 'appropriate and validated' without raising concerns about the visualization or marker distribution analyses. The visual evidence supporting BinaryClust's concordance with manual gating is implicitly accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42"
+    ],
+    "result": "Application of ImmCellTyper to the COVID-19 dataset (82 FCS files) identified 12 cell populations and revealed significant immune alterations including elevated Granzyme B across all cell types (p < 0.05), upregulated TMEM173 in specific cells, and low PD-L1 expression, interpreted as indicating immune activation without exhaustion.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm that 'the evidence supporting the findings is convincing' and note the tool's utility for researchers. The COVID-19 reanalysis demonstrating the pipeline's capabilities is not questioned, and the biological interpretations are implicitly accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C56"
+    ],
+    "result": "The authors acknowledge that ImmCellTyper's semi-supervised cluster identification may not be well suited for direct identification of subpopulations defined by continuum markers, due to the method's reliance on binary marker distribution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This limitation is explicitly stated by the authors and not challenged by reviewers. The reviewers' overall positive assessment implicitly accepts this acknowledged constraint as reasonable given the tool's design and intended use cases.",
+    "result_type": "MINOR"
+  }
+]

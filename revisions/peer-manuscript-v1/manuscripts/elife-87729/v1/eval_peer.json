@@ -1,0 +1,147 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C34",
+      "C35",
+      "C40",
+      "C92",
+      "C93"
+    ],
+    "result": "The authors introduce genephys, a generative model of electrophysiological brain responses that can reproduce structured patterns of decoding accuracy observed in real data. The model includes multiple configurable response types (phase resetting, additive oscillations, amplitude modulations, non-oscillatory responses) and is publicly available as a Python package.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge the model as a 'valuable finding' and 'state-of-the-art generative model' with 'convincing' evidence. One reviewer notes it is 'a major strength' that the technique 'has the potential to further our understanding' and that 'the paper clearly outlines how the method can be used to capture empirical data.' The model's public availability and technical implementation are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C36",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C108",
+      "C109",
+      "C137"
+    ],
+    "result": "The model demonstrates that two different mechanisms—phase resetting plus frequency entrainment, or additive oscillatory response—can both produce realistic decoding patterns similar to real data. However, standard decoding analysis can only differentiate between these explanations to some extent, as the resulting TGMs are not enormously different.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers find the evidence 'convincing,' one reviewer explicitly notes a weakness: 'there is no unambiguous mapping between neurobiological mechanisms and different signal generators, making it hard to draw firm conclusions about neural underpinnings.' Another reviewer asks about 'which implications may be drawn' and requests 'a more profound explanation of the conclusions that can be drawn from this specific showcase, including potential limitations.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C37",
+      "C38",
+      "C39",
+      "C54",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C66",
+      "C67",
+      "C68",
+      "C111",
+      "C112",
+      "C113",
+      "C114"
+    ],
+    "result": "The model shows that features supporting successful decoding require an oscillatory component spanning multiple channels with diversity in frequencies and latencies, coupled with a slower additive response. The stimulus-specific subspace must be high-dimensional both spatially and temporally, with stochastic channel activation at the single-trial level.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers identify this as a key finding, with one stating the model 'identify[ies] that the correspondence between the mimicked and the experimental TGM to depend on an oscillatory component that spans multiple channels, frequencies, and latencies of response; and an additive, slower response with a specific (cross-frequency) relation to the phase of the oscillatory, faster component.' The evidence is described as 'convincing' and the model 'shows that complexity is necessary in terms of spatial configuration, frequencies and latencies.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C71",
+      "C72",
+      "C75",
+      "C76",
+      "C77"
+    ],
+    "result": "The broadening of decoding accuracy over time in TGMs can be reproduced by adding a slowly progressing non-oscillatory response. The vertical/horizontal bars of high accuracy emerge from phase coupling between oscillatory and slower components, with in-phase relations producing the most realistic patterns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These findings are part of the model's ability to 'capture empirical observations in terms of fundamental signal properties' as noted by reviewers. The demonstrations showing how different model components produce characteristic TGM features are not challenged, though reviewers note the comparison 'remains descriptive.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C78",
+      "C79",
+      "C115"
+    ],
+    "result": "Amplitude modulations are not necessary for observed decoding effects but can enhance existing patterns. The main TGM features remain present regardless of amplitude effect size, though more prominent with higher modulations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is presented as part of the systematic exploration of model parameters. Reviewers do not challenge these specific results, though one notes the analysis is 'illustrated for only one specific set of parameters, added in a stepwise manner.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C136",
+      "C143"
+    ],
+    "result": "The demonstrations are intentionally qualitative and not tailored to specific datasets, as TGMs vary across subjects and experiments. The model hyperparameters can be optimized to specific scientific questions, datasets, or individuals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "A reviewer explicitly identifies this as a weakness: 'the power of the model is illustrated for only one specific set of parameters, added in a stepwise manner and the comparison to on specific empirical TGM, assumed to be prototypical; And that this comparison remains descriptive. (That is could a different selection of parameters lead to similar results and is there TGM data which matches these settings less well.)' The reviewer requests 'wider considerations of how scientists may empower the generative model.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C31",
+      "C94",
+      "C98"
+    ],
+    "result": "Each effect in the model may be underpinned by distinct neural mechanisms, and by contrasting generated TGMs to empirical TGMs, insights can be gained about mechanisms at play in specific tasks. Optimization may lead to identification of neurobiologically interpretable features.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Multiple reviewers raise concerns about neurobiological interpretation. One states 'there is no unambiguous mapping between neurobiological mechanisms and different signal generators, making it hard to draw firm conclusions about neural underpinnings.' Another asks for clarification on 'which added value the model may have in understanding the nature of underlaying brain mechanism (rather than a mere technical characterization of sensor data).' The editor notes 'results will be strengthened by providing more clear mappings between neurobiological mechanisms and signal generators.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C116"
+    ],
+    "result": "At the individual trial level, responses are highly variable due to factors including phase noise and probabilistic activations. The stimulus-specific subspace remains highly stochastic at the trial level despite average patterns.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding about trial-level variability is part of the model's characterization that reviewers find 'convincing.' One reviewer notes the model 'considers the complexity of neural data that contribute to the findings obtained in stimulation experiments' as a strength.",
+    "result_type": "MINOR"
+  }
+]

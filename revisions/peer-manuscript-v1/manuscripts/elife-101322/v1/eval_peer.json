@@ -1,0 +1,170 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C10",
+      "C39",
+      "C40",
+      "C44"
+    ],
+    "result": "The authors assembled a benchmark dataset of 164 cryoEM maps of monoclonal antibody-antigen complexes from EMDB, of which 152 maps yielded non-zero alignment scores and were analyzed to evaluate the ModelAngelo/Stitch workflow for antibody sequencing.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the benchmark construction, with one stating 'The tests constructed seem appropriate and fair' and another noting the work demonstrates 'solid' evidence. No concerns were raised about the dataset assembly or methodology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C12",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "The authors demonstrate that antibody variable domains can be sequenced from cryoEM reconstructions with accuracies of 80-90%, though the 15% error rate exceeds typical somatic hypermutation levels (1-10%), and map quality is a critical bottleneck.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings without challenge. One reviewer states the workflow 'works pretty well' and another notes the 'strength of evidence to support its findings is considered solid.' The accuracy limitations are acknowledged by the authors and not disputed by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C45",
+      "C53"
+    ],
+    "result": "ModelAngelo-derived sequences show significantly higher V-gene identity compared to random draws from the IMGT repertoire (p<0.0001), with mean/median identities improving from 0.59/0.52 to 0.78/0.87 for heavy chains and 0.56/0.53 to 0.75/0.85 for light chains, and V-gene identity scales with alignment scores in Stitch.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this result, with one stating 'For a small subset (~17%) of the EMPEM maps analysed the workflow was able to get convincing assignments of the V-genes.' The statistical significance and correlation with alignment scores are not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C17",
+      "C18",
+      "C46"
+    ],
+    "result": "Complete CDR3 regions (CDRH3 and CDRL3) were covered in 66 and 68 maps respectively, with length estimated with average errors of 0.5±3.3 (heavy) and 1.7±6.0 (light) residues, and the better CDRH3 accuracy is attributed to its tight involvement in antigen binding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these CDR3 reconstruction results. The mechanistic explanation for CDRH3 accuracy is presented as the authors' interpretation and is not disputed by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C19",
+      "C47"
+    ],
+    "result": "Global FSC resolution is a poor predictor of both Stitch alignment score and V-gene identity, likely because it is dominated by the bulk of the antigen rather than representing local resolution in the epitope-paratope region.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is not questioned by reviewers. The mechanistic explanation about antigen-dominated resolution is presented as the authors' inference and accepted without challenge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "result": "For the CR3022 antibody proof-of-principle case, ModelAngelo correctly identified the IGHV5-51 and IGKV4-1 germline sequences, and when used as templates for LC-MS/MS assembly, achieved 96% and 99% identity for heavy and light chains respectively, with only three I/L assignment errors remaining.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this proof-of-principle demonstration without critique. One reviewer notes the workflow 'works pretty well' based on the tests, implicitly including this CR3022 validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C32",
+      "C48",
+      "C49",
+      "C54",
+      "C55"
+    ],
+    "result": "ModelAngelo-derived templates improve tolerance to polyclonal antibody backgrounds: accuracy drops below 0.6 with a 5:1 monoclonal background but recovers to >0.95 with ModelAngelo templates, while diffuse polyclonal IgG background is already well-tolerated by Stitch alone.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these background mixing experiments. The demonstration that ModelAngelo templates improve accuracy in complex mixtures is accepted as part of the overall workflow validation that reviewers found 'appropriate and fair.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C33"
+    ],
+    "result": "Analysis of 46 published EMPEM maps showed 23 with non-zero alignment scores, of which 8 had scores above 50 for both chains (estimated V-gene identity ~0.85/0.90), demonstrating that experimental EMPEM studies may yield sufficiently detailed reconstructions to narrow down candidate V-genes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this result. One states 'For a small subset (~17%) of the EMPEM maps analysed the workflow was able to get convincing assignments of the V-genes,' directly supporting the claim that some EMPEM maps are of sufficient quality.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "result": "CryoEM data complements MS-based sequencing by providing heavy-light chain pairing information (trivial in cryoEM but lost in proteomics due to denaturation) and by enabling CDRH3 reconstruction (especially challenging for proteomics due to the hypervariable D-segment junction).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These complementary advantages of the integrated approach are not questioned by reviewers. One reviewer notes the work provides 'openly available tools' of 'genuine value,' implicitly accepting the methodological advantages described.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C37",
+      "C38"
+    ],
+    "result": "Both EMPEM and MS-based polyclonal antibody sequencing are currently limited to the top 1-10 antibodies in polyclonal mixtures, and EMPEM is biased towards bigger, well-ordered antigens.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these stated limitations. The acknowledgment of current constraints is consistent with reviewers' acceptance of the work as a proof-of-principle with recognized scope limitations.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43"
+    ],
+    "result": "Stitch was extended to accept mmCIF files as input, using ModelAngelo's per-residue confidence scores (from B-factor column) as weights for determining consensus sequences of overlapping polypeptides.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note the authors 'use a series of established computational methods to provide workflows' and do not challenge the technical modifications to Stitch. The methodological adaptations are accepted as part of the overall workflow.",
+    "result_type": "MINOR"
+  }
+]

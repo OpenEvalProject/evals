@@ -1,0 +1,318 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "result": "The manuscript establishes the context that IDPs are recognized drug targets and that NMR CSP is the best experimental method for identifying drug-interacting residues, with aromatic residues frequently involved due to π-π interactions with aromatic-rich drug molecules.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these background claims. The editor notes the study addresses 'a significant challenge in understanding small-molecule:IDP interactions' and reviewers acknowledge the role of aromatic interactions is well-established. These contextual claims are implicitly accepted as the foundation for the work.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C6",
+      "C11",
+      "C12"
+    ],
+    "result": "The manuscript identifies limitations of current methods: CSPs can be small and fall within spectral resolution, and MD simulations suffer from force field inaccuracies and insufficient sampling, with replicate simulations potentially identifying different drug-interacting residues.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these limitations as motivation for the new method. One reviewer notes 'no time-consuming MD simulations and NMR studies are needed' as a strength of DIRseq, implicitly accepting the stated limitations of existing approaches. The editor confirms the study addresses 'a significant challenge.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C25",
+      "C29",
+      "C32",
+      "C34",
+      "C35"
+    ],
+    "result": "DIRseq is developed as an adaptation of SeqDYN by implementing four key changes: modifying q parameters to downgrade hydrophobic interactions and upgrade electrostatic interactions, adjusting the b parameter to expect 3-4 residues interacting with a drug simultaneously, padding sequences to eliminate terminal effects, and converting R2 values to drug-interacting propensities via a sigmoid function.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the methodological development. One reviewer states the method 'builds on the authors' prior work looking at NMR relaxation rates' and notes it makes 'small modifications to their prior tool.' The editor describes it as building 'on the authors' previous work' with 'ad hoc modifications,' indicating acceptance of the approach though noting its empirical nature.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "DIRseq correctly predicts drug-interacting residues in four well-characterized IDPs (p27, p21, p53, α-synuclein), with strong to very strong correlations between DIRseq propensities and CSP data (r = 0.51-0.82), successfully identifying aromatic-centered motifs that interact with drugs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm these validation results. One reviewer states 'the predictions are in accordance with chemical shift perturbations and MD simulations' and notes 'the validity of the method is supported by case studies.' The editor confirms 'solid support through examples underscoring the role of aromatic interactions' and notes 'validation was done on a total of 10 IDPs at varying depths.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C71",
+      "C73",
+      "C77",
+      "C78",
+      "C79",
+      "C80"
+    ],
+    "result": "Parameter optimization shows that DIRseq achieves optimal performance with specific choices: the aromatic-only model performs poorly (TP-FP = -1), stickiness-based models fail, and the final parameters (b=0.3, s1=m+1.5 SD) optimize both correlation and true positive identification.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the parameter optimization results. The editor's comment about 'ad hoc modifications' suggests awareness of the empirical tuning but does not reject the approach. One reviewer notes the method is 'easy to use,' implicitly accepting the final parameter choices as reasonable.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86"
+    ],
+    "result": "The manuscript observes that CSP-identified drug-interacting motifs are anchored on aromatic residues, which contributes to DIRseq's performance, and proposes that consensus identification by CSP and DIRseq may be reliable when clear aromatic signals are absent.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this interpretation. The editor explicitly notes 'examples underscoring the role of aromatic interactions' as a strength. One reviewer acknowledges 'the discovery is that the IDPs interact with drugs mostly using aromatic residues that are easy to understand, as most drugs contain aromatic rings.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98"
+    ],
+    "result": "DIRseq successfully identifies drug-interacting residues in Tau-5* of the androgen receptor (R360DYY363, A396WAA399, W433H434), with proposed expanded motifs (A396WAAAAAQ403, W433HTLF437) based on combining CSP and DIRseq data, consistent with MD simulation results.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these specific predictions. The editor's statement about 'validation on a total of 10 IDPs at varying depths' encompasses this case. One reviewer confirms 'the predictions are in accordance with chemical shift perturbations and MD simulations,' supporting these Tau-5* results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104"
+    ],
+    "result": "For NS5A-D2D3, where CSPs were 'nearly undetectable,' DIRseq predicts drug-interacting motifs (P310AWARPD316, E323SWRRPDY330, R352RRR355), with the first motif proposed as A308LPAWARPD316 based on consensus with limited CSP data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers do not explicitly validate or challenge these predictions. The editor notes 'predicted binding sites remain coarse,' which may apply to cases like this where experimental validation is limited. The speculative nature of the small CSP explanation (C101) and untested additional motifs (C104) contribute to uncertainty.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111"
+    ],
+    "result": "For β2 microglobulin, DIRseq predicts D59WSFY63 as drug-interacting residues, with an expanded motif D59WSFYLLYY67 proposed based on combining DIRseq with mutational data, plus an additional motif K94WDR97.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these predictions. The combination of DIRseq with mutational data (rather than CSP alone) represents a valid complementary approach acknowledged by reviewers who note the method's utility when 'no time-consuming MD simulations and NMR studies are needed.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "For short IDP hIAPP (37 residues), using a reduced threshold (m+1.0 SD), DIRseq identifies T9QRLA13 and F15 as drug-interacting residues, with a proposed primary binding site T9QRLANFLVH18 that is also prone to α-helix formation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the approach for short IDPs or these specific predictions. The methodological adjustment (reduced threshold for sequences ≤50 residues) is accepted as part of the validation across 10 IDPs noted by the editor.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124"
+    ],
+    "result": "For Aβ42, DIRseq predicts E3FRH6 and H13H14 as drug-interacting residues, with proposed primary binding sites E3FRH6 and V12HHQKLV18 based on combining DIRseq with NMR chemical shift movements and peak broadening data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these predictions. The use of chemical shift movements and peak broadening (rather than calculated CSPs) as complementary data represents a valid approach within the validation framework accepted by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133"
+    ],
+    "result": "For c-Myc, DIRseq predicts drug-interacting motifs (E363RQRR367, K371RSFFA376, K397KATAY402) that overlap with CSP-identified sites, leading to revised binding site assignments (E363RQRRNELKRSFF375, S373FFALRDQI381, K397KATAYILS405) that accommodate multiple compounds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these predictions or the revision of previously published binding site assignments. The reanalysis using a different threshold (m+1.0 SD vs. 20 ppb) is accepted as part of the method's systematic approach validated across multiple IDPs.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C134",
+      "C135",
+      "C136",
+      "C137",
+      "C138"
+    ],
+    "result": "DIRseq is presented as the first sequence-based method to predict drug-interacting residues of IDPs, with accuracy demonstrated against NMR CSP, revealing that drug-binding motifs are anchored on aromatic residues and suggesting IDPs may have a relatively simple sequence code for drug binding.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the novelty and validation. One reviewer states 'This work provides the first sequence-based prediction method to identify potential drug-interacting residues in IDP' and 'The validity of the method is supported by case studies.' The editor calls it 'an important study' addressing a 'significant challenge.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C139",
+      "C140",
+      "C141",
+      "C142",
+      "C143",
+      "C144",
+      "C145",
+      "C146",
+      "C147",
+      "C148",
+      "C149"
+    ],
+    "result": "The manuscript discusses that the same drug can bind different IDPs (e.g., EGCG, 10074-G5) and different compounds can bind distinct sites on single IDPs (e.g., c-Myc, p27), with chemical properties explaining binding patterns, and proposes future drug-specific parameter training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer explicitly identifies a weakness: 'The method does not depend on the information of binding compounds, which may give general features of IDP-drug binding. However, due to the size and chemical structures of the compounds...the number of interacting residues varies, which is not considered.' This directly challenges the generality claims and highlights the limitation acknowledged in C149.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C158",
+      "C159",
+      "C160",
+      "C161",
+      "C162",
+      "C163",
+      "C164"
+    ],
+    "result": "The manuscript discusses DIRseq's advantages (fast speed, simple sequence-to-propensity link) and potential applications including complementing CSP and MD simulations, defining IDP fragments for detailed studies, and guiding virtual screening against IDPs, while noting the current study's drug molecules span a narrow size range (360±130 Da).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express mixed views on applications. One reviewer notes the limitation: 'Lacking specific information may restrict its application in compound optimization, aiming to derive specific and potent binding compounds.' The editor states 'predicted binding sites remain coarse,' suggesting limitations for some proposed applications. However, reviewers acknowledge the method is 'easy to use' and provides a useful starting point.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "The correlation between CSPs elicited by two different compounds (Fasudil and Ligand 47) on α-synuclein is 0.78, which might represent an upper bound for correlation between CSP and DIRseq propensity since DIRseq does not consider drug-specific information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this analysis. It provides context for interpreting DIRseq's performance (r=0.51 for α-synuclein) and acknowledges the method's limitations in a scientifically reasonable way, consistent with the reviewer concern about lack of compound-specific information.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R17",
+    "claim_ids": [
+      "C165",
+      "C166"
+    ],
+    "result": "Methods section describes that IDP conformations were generated using TraDES and docking of EGCG onto p53 was performed via SwissDock using Autodock Vina.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the methodological details. These are standard computational approaches for the illustrative virtual screening example presented in Figure 5.",
+    "result_type": "MINOR"
+  }
+]

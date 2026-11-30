@@ -1,0 +1,262 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C93"
+    ],
+    "result": "The authors developed a novel hybrid computational model combining Kuramoto oscillators (representing the medial septum) with a biophysically realistic hippocampal formation model to generate both theta-nested gamma oscillations and theta phase reset, addressing limitations of previous models that used fixed theta inputs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge the model as a novel contribution. Reviewer 1 states the model 'combines a detailed physiologically realistic hippocampus model and an abstract theta oscillator' with 'convincing approaches.' Reviewer 2 describes it as 'a novel model of hippocampal oscillations' that displays 'phase-amplitude coupling of gamma oscillations, as well as theta resetting, which are known features of physiological theta that have been missing in previous models.' Reviewer 3 notes 'the main strength of this model is its use of a fairly physiologically detailed model of the hippocampus' and acknowledges the methodological innovation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "result": "The model replicates the PING (pyramidal-interneuronal network gamma) mechanism for gamma oscillation generation, showing emergence of gamma oscillations above a certain input threshold and reaching approximately 60 Hz, consistent with optogenetic studies. Decoupling excitatory and inhibitory populations abolished gamma oscillations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 acknowledges 'the main strength of this model is its use of a fairly physiologically detailed model of the hippocampus' which 'allows the understanding of how ion channels (possibly modifiable by pharmacological agents) interact with system-level oscillations.' The reviewers do not challenge the PING mechanism results or the validation against optogenetic studies, implicitly accepting these findings as correctly implemented.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "The model replicated experimental findings from Cardin et al. (2009) showing that interneurons are preferentially entrained at gamma frequencies (40-50 Hz) during pulsed optogenetic stimulation, while excitatory neurons respond better to lower frequencies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes that 'it would be much more convincing to first show the model is able to reproduce some measured empirical neurostimulation effect before proceeding to make predictions,' suggesting validation against experimental data is important. However, no reviewer explicitly challenges these specific validation results against Cardin et al.'s data, indicating implicit acceptance of this model validation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C57",
+      "C58",
+      "C59",
+      "C63",
+      "C64"
+    ],
+    "result": "The model generates theta-nested gamma oscillations with gamma activity (40-80 Hz, peaking around 60 Hz) occurring preferentially at the peak of theta oscillations (3-6 Hz), demonstrating theta-gamma phase-amplitude coupling quantified by the modulation index.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states the model 'displays phase-amplitude coupling of gamma oscillations, as well as theta resetting, which are known features of physiological theta that have been missing in previous models.' Reviewer 1 describes the modeling as based on 'convincing approaches.' No reviewer challenges the PAC results, indicating acceptance of this core model capability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "The model demonstrates theta phase reset in response to single-pulse stimulation, with a biphasic phase response curve inspired by experimental data from hippocampal pyramidal cells. The phase response function must be critically tuned to generate theta-nested gamma oscillations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 acknowledges the model displays 'theta resetting, which are known features of physiological theta.' However, Reviewer 3 raises significant concerns: 'the MS model seems somewhat unsupported' and 'there is also a phase reset mechanism included. This mechanism is important because it underlies several of the phase reset behaviors shown by the full model. However, it is not derived from experimental phase response curves of septal neurons of which there is no direct measurement.' This indicates the phase reset mechanism, while present, lacks direct experimental validation for septal neurons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C73",
+      "C74"
+    ],
+    "result": "The Kuramoto oscillator approach is generalizable to other models, as demonstrated by successfully adapting the Onslow et al. neural mass model to generate theta phase reset, showing the approach captures general principles rather than being specific to parameter tuning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes 'the study is presented in a didactic way, making it easy for a broad audience to understand the significance of the results' and acknowledges the framework's utility. No reviewer challenges the generalizability demonstration with the Onslow model, suggesting acceptance of this claim about the method's broader applicability.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C38",
+      "C39",
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "In the absence of theta input, single-pulse stimulation produces transient bursts of activity (one or two bursts separated by ~200 ms depending on amplitude). The second burst depends on the interplay between CAN (calcium-activated non-specific cationic) and M-type potassium currents.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes 'some indication that particular ion channels, CAN and M are relevant is briefly provided' but suggests 'the work would be much improved by examining this aspect in more detail.' While requesting more detail, the reviewer does not challenge the findings themselves, indicating acceptance of the basic result with a request for deeper mechanistic analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C40",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84"
+    ],
+    "result": "For moderate theta input (just below threshold for self-sustained oscillations), single-pulse stimulation can switch the network from a non-oscillatory state to sustained theta-nested gamma oscillations. This bistability depends on CAN currents and exists in an intermediate regime of theta input amplitude.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 raises significant concerns about the model's specificity and the bistability phenomenon: 'the model shows bistability between quiescence and TNGO, however what aspect of the model underlies this, be it some particular network structure or particular ion channel, for example, is not addressed' and 'the quiescent state itself shown by this model seems quite artificial.' The reviewer questions whether this is a general phenomenon or model-specific artifact, indicating uncertainty about the validity and generalizability of this result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C88",
+      "C89"
+    ],
+    "result": "The phase-dependence of single-pulse stimulation effects depends on the presence of phase reset: without phase reset, stimulation at theta peak is more effective; with strong phase reset, stimulation at either peak or trough can induce sustained oscillations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3's concern about the phase reset mechanism being 'somewhat unsupported' and 'not derived from experimental phase response curves of septal neurons' casts doubt on conclusions that depend critically on this mechanism. Since the phase-dependent effects are directly determined by the phase reset implementation, the uncertainty about the phase reset mechanism extends to these phase-dependent predictions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "For very weak theta input that abolishes oscillations, only pulse train stimulation at theta frequency can restore theta-gamma oscillations during stimulation. This effect is phase-dependent only without phase reset; with phase reset, stimulation at trough or peak is equally effective.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Similar to the single-pulse results, Reviewer 3's concerns about the phase reset mechanism ('somewhat unsupported' and lacking direct experimental validation for septal neurons) create uncertainty about predictions that critically depend on this mechanism. The phase-dependence of pulse train effects relies on the same phase reset implementation that the reviewer questions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C126",
+      "C127"
+    ],
+    "result": "The authors modeled pathological states (e.g., Alzheimer's disease) by reducing theta input amplitude to simulate medial septum neurodegeneration, which disrupted theta power, gamma power, and theta-gamma PAC in the model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 questions the pathology modeling: 'The authors test conditions of low theta inputs, which they liken to pathological states (line 112). It is not clear what pathology the authors are referring to, especially since a large amount of \"oscillopathies\" in the septohippocampal system are associated with decreased gamma/PAC, but not theta oscillations (e.g. Alzheimer's disease conditions).' This indicates the modeling choice may not accurately reflect the actual pathophysiology, creating uncertainty about the relevance of these simulations to real disease states.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C128",
+      "C129",
+      "C130"
+    ],
+    "result": "The model uses a simplified representation where the medial septum projects only to the EC (not directly to CA1 or CA3), based on computational studies suggesting direct septal-CA1 projections are not essential for theta generation, though they may be important for phase synchronization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 identifies 'anatomical inaccuracies: line 129 and fig1C, the authors omit medial septum projections to area CA1 (in addition to the entorhinal cortex). Moreover, in addition to CA1, CA3 also provides monosynaptic feedback projections to the medial septum.' The reviewer notes 'this could be of particular relevance to support claims related to effects of neurostimulations, whereby minutious implementation of anatomical data could be key.' This indicates the anatomical simplifications may affect the validity of neurostimulation predictions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C113",
+      "C114",
+      "C115",
+      "C116"
+    ],
+    "result": "The model simplifies inhibitory interneurons to only basket cells, omitting other interneuron types like OLM cells that have been shown to play crucial roles in gamma synchronization and theta-gamma PAC.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 notes this as a significant limitation: 'it includes only excitatory cells and a single type of inhibitory cell. This is particularly important since there are many models and experimental studies where specific cell types, for example, OLM and VIP cells, are strongly implicated in TNGO.' This simplification may affect the model's ability to accurately capture the mechanisms underlying theta-gamma oscillations and their modulation by stimulation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R14",
+    "claim_ids": [
+      "C94"
+    ],
+    "result": "The hybrid interfacing approach between Kuramoto oscillators and biophysical models represents a methodological innovation that could be applied to other brain structures driven by dynamical rhythms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'this study has a strong utility for researchers wanting to explore hypotheses in the field of neurostimulations' and sees 'value in such models for exploring more intricate, phase specific effects of continuous, as well as close loop stimulations which are on the rise in systems neuroscience.' This indicates acceptance of the methodological contribution and its potential broader applicability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R15",
+    "claim_ids": [
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "Single-pulse stimulation can have behaviorally relevant network effects (as shown by memory impairment in humans), and the receptivity to stimulation is modulated by theta phase. Conflicting memory outcomes in DBS studies could potentially be attributed to phase reset induction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 emphasizes 'while investigations of hippocampal neurostimulation are important there are few experimental studies from which one could judge the validity of the model findings. All its findings are therefore predictions. It would be much more convincing to first show the model is able to reproduce some measured empirical neurostimulation effect before proceeding to make predictions.' This indicates the predictions about phase-dependent effects and their relation to memory outcomes lack sufficient experimental validation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R16",
+    "claim_ids": [
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125"
+    ],
+    "result": "The model has several acknowledged limitations including: neglected synaptic delays, representation of only a thin coronal slice, no synaptic plasticity, and simplified stimulation as uniform intracellular current rather than realistic extracellular stimulation with spatial gradients.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 notes these limitations align with concerns about model completeness: 'considerable important factors are not included' including 'short-term plasticity between different hippocampal cell types and active dendritic properties' which 'one may think might have a strong impact on model response to neurostimulation (in particular stimulation trains).' The reviewers acknowledge the authors are transparent about limitations, though these limitations affect the model's predictive validity.",
+    "result_type": "MINOR"
+  }
+]

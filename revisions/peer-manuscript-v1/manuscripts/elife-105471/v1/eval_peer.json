@@ -1,0 +1,213 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C77",
+      "C114",
+      "C115",
+      "C117",
+      "C139",
+      "C140"
+    ],
+    "result": "The authors developed 'thrifty' CNN models using 3-mer embeddings and convolutions that can achieve wider sequence context (up to 13-mer) with fewer parameters than traditional 5-mer models, while providing modest performance improvements on predictive metrics (AUROC, AUPRC, R-precision, substitution accuracy).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly affirm this core contribution. Reviewer 1 states the authors 'show convincingly that their model outperforms previous methods with fewer parameters' through 'use of machine learning to expand the context dependence.' Reviewer 2 notes 'The new model structure is quite clever' and Reviewer 3 highlights 'Efficiency and Performance: Thrifty CNNs outperform traditional 5-mer models.' The editor confirms 'the authors show convincingly that their model outperforms previous methods with fewer parameters.' No reviewer challenges the validity of these claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C7",
+      "C33",
+      "C86",
+      "C87",
+      "C88",
+      "C107",
+      "C108",
+      "C120",
+      "C121",
+      "C127"
+    ],
+    "result": "Adding per-site rates, transformer architectures, positional encoding, and joint branch length optimization did not improve out-of-sample performance, contrasting with previous work by Spisak et al. 2020 that suggested per-site rates were helpful.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these negative findings without challenge. Reviewer 3 notes 'more complex modeling techniques, like transformers, did not enhance predictive performance, which underscores the role of data availability.' The editor states 'it is also shown that current machine-learning methods are currently limited by the availability of data, which explains the only modest gain in model performance.' No reviewer questions the validity of these negative results or the contrast with Spisak et al.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C128",
+      "C129",
+      "C130"
+    ],
+    "result": "A per-site effect is not necessary to explain SHM patterns given nucleotide context, and while per-site rate and mesoscale-level effects may exist biologically, their impact appears insufficient to significantly enhance statistical modeling performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this interpretation without objection. The editor summarizes this as a key finding without expressing doubt. Reviewer 3 acknowledges the work 'highlights that more complex modeling techniques, like transformers, did not enhance predictive performance.' No reviewer challenges the conclusion that per-site effects are not necessary for predictive modeling, though the authors themselves acknowledge biological effects may exist.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C9",
+      "C10",
+      "C34",
+      "C111",
+      "C112",
+      "C113",
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C136",
+      "C138"
+    ],
+    "result": "The two current methods for fitting SHM models—using out-of-frame sequence data versus synonymous mutations—produce significantly different results, models trained on one do not perform well on the other, and augmenting out-of-frame data with synonymous mutations does not improve out-of-sample performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly highlight this as a key finding. The editor states 'They also show that models learned from nonsynonymous mutations and from out-of-frame sequences are different, prompting new questions about germinal center function.' Reviewer 2 calls this 'A surprising finding' that 'models trained on all mutations from non-functional rearrangements give divergent results from those trained on only silent mutations.' Reviewer 3 notes 'A distinction is made between using synonymous mutations and out-of-frame sequences for model training, with evidence suggesting these methods capture different aspects of SHM.' No reviewer questions the validity of this finding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C78",
+      "C79",
+      "C80",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "The thrifty models perform comparably to the much larger DeepSHM model (which has ~100x more parameters) and slightly better than the 5-mer and Spisak models, with performance depending on training data composition.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these comparative performance claims. Reviewer 2 commends 'the authors' efforts to communicate with the developers of previous models and use the strongest possible versions of those in their current evaluation.' Reviewer 3 states 'Thrifty CNNs outperform traditional 5-mer models and match the performance of significantly larger models like DeepSHM.' The rigorous comparison methodology is praised by multiple reviewers, and no concerns are raised about the validity of the performance comparisons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "All metrics except substitution accuracy performed better on the tang data (from a distinct sequencing experiment) than on held-out briney data (from the same experiment), which the authors attribute to differences in sequencing error between experiments due to different UMI requirements.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this observation or the authors' interpretation. The finding is presented as a data quality issue rather than a model limitation. No reviewer questions the explanation about sequencing error differences or suggests alternative interpretations. The observation is accepted as part of the careful data curation that reviewers praise.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C104",
+      "C105",
+      "C106"
+    ],
+    "result": "When evaluating model fit using overlap metrics and log likelihood after branch length optimization, all models gave similar performance with differences smaller than differences between datasets, though CNN models showed slightly better log likelihood on all held-out data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these model fit assessments. The finding that differences between models are modest is consistent with the overall theme that reviewers accept: current methods are limited by data availability rather than model architecture. No concerns are raised about the evaluation methodology or interpretation of these fit metrics.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C109",
+      "C110",
+      "C141",
+      "C142",
+      "C172",
+      "C173",
+      "C174",
+      "C175"
+    ],
+    "result": "The richness of these models is limited by data volume, and despite extensive efforts, the authors were unable to find sufficient additional out-of-frame sequence data, as full-length IgH data is generally limited in common sequencing approaches.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge and accept this limitation. The editor states 'it is also shown that current machine-learning methods are currently limited by the availability of data.' Reviewer 3 notes 'the work is constrained by the availability of high-quality out-of-frame sequence data.' Reviewer 2 praises 'Careful attention is paid to curating and processing large existing data sets.' The data limitation is treated as a field-wide constraint rather than a weakness of the study.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C35",
+      "C36"
+    ],
+    "result": "The authors released an open-source Python package with pretrained models and a simple API, and made the analysis reproducible via a GitHub repository.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly praise this contribution. The editor highlights 'an open-access tool for using the model' as a strength. Reviewer 3 notes 'Open Source Contributions: The release of a Python package and pretrained models adds practical value for the community.' Reviewer 4 mentions 'Release of open-source tools and scripts for reproducibility' as a strength. This is universally viewed as a valuable contribution to the field.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C51",
+      "C52",
+      "C53",
+      "C144",
+      "C145",
+      "C146",
+      "C147",
+      "C148",
+      "C149",
+      "C150",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C158"
+    ],
+    "result": "The study uses phylogenetic reconstruction and ancestral sequence inference on out-of-frame BCR sequences clustered into clonal families to create parent-child pairs for predicting SHM, following previous work but with improved data processing including removal of gaps and use of IQ-TREE with K80 substitution model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers praise the methodological rigor. Reviewer 2 commends 'Careful attention is paid to curating and processing large existing data sets.' Reviewer 4 highlights 'Complete separation of training and test data by using different subjects for training vs testing' as a strength. The editor notes 'a careful curation of existing data sets' and 'a rigorous benchmark.' No concerns are raised about the data processing or phylogenetic methods.",
+    "result_type": "MINOR"
+  }
+]

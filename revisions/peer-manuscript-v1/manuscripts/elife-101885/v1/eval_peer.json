@@ -1,0 +1,173 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C22",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C30",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C54",
+      "C55",
+      "C56",
+      "C72",
+      "C73",
+      "C78",
+      "C79"
+    ],
+    "result": "The manuscript presents background knowledge about lung cancer epidemiology, the tumor microenvironment, and the dual role of cancer-associated fibroblasts (CAFs) in tumor progression, drawing on established literature. These claims describe the biological context including CAF functions, T-cell recruitment mechanisms, cell sizes, and the importance of spatial distribution for patient outcomes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge any of these background claims, which are presented as established knowledge supported by citations. The reviewers acknowledge the biological complexity and accept the authors' framing of the problem, focusing their critiques on modeling assumptions rather than the underlying biology.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C23",
+      "C24",
+      "C43",
+      "C50"
+    ],
+    "result": "The authors measured fibroblast composition and spatial distribution in human NSCLC samples using multiplex immunohistochemistry, finding that in LUSC fibroblasts occupy 35% of stroma (TSR=1.29) and in LUAD 31% (TSR=1.07). They observed that FAP+αSMA+ fibroblasts lining the tumor correlate with T-cell exclusion, while their absence correlates with T-cell infiltration.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question the experimental data or immunohistochemistry measurements. The data from 13 LUSC and 22 LUAD patients is accepted as valid input for the model, and Figure 3 showing the correlation between FAP+αSMA+ fibroblasts and T-cell exclusion is not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C29",
+      "C39",
+      "C40",
+      "C44",
+      "C51"
+    ],
+    "result": "The dynamical system model identifies two key mechanisms controlling tumor growth: competition between species for resources and space, and the efficiency of the T-cell response. The model uses a pressure-like term to avoid excessive proliferation and demonstrates that final outcomes (invasion, persistence, or eradication) depend on patient-specific parameter values reflecting the interplay between cancer cell growth, T-cell cytotoxicity, and fibroblast activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers find the dynamical system analysis 'convincing' and state that 'the authors do an excellent job of analyzing the behavior of their model.' The identification of key control mechanisms and the systematic parameter analysis are accepted as valid contributions, though reviewers note the model makes simplifying assumptions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C31",
+      "C34",
+      "C35",
+      "C37",
+      "C38",
+      "C45",
+      "C52",
+      "C53",
+      "C57",
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "The spatial model based on Onsager's variational principle reproduces the dual role of CAFs: they create a fibrotic barrier (20-30% mass fraction) that limits tumor expansion but also excludes T-cells from the tumor even when T-cells are efficient. When NAFs do not transform to CAFs, efficient T-cells can eliminate the tumor. The model demonstrates that CAFs act as both tumor suppressors (limiting expansion) and tumor promoters (blocking immune response).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers state the model 'follows standard procedures' and that 'the results of the model do indeed offer some significant insights into the critical factors which determine how fibroblasts might affect tumor growth.' The spatial simulations demonstrating CAF ambiguity are accepted as logically following from the model assumptions, though reviewers note concerns about equilibrium assumptions for active biological systems.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C71"
+    ],
+    "result": "Simulations of two adjacent tumor nests show that when CAFs marginalize T-cell activity, nests coalesce into a single solid tumor; when T-cells are active, coalescence is reduced; and without T-cell chemotaxis, unrestricted growth occurs. Coalescence leads to anisotropic tumor shapes, with relaxation to round shapes being slower for large and fibrotic tumors due to increased friction.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These simulation results are presented as logical consequences of the model and are not challenged by reviewers. The observations about coalescence and anisotropy are accepted as valid model predictions, consistent with the reviewers' overall assessment that 'the results presented are convincing and follow logically from the model's assumptions.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C74",
+      "C75"
+    ],
+    "result": "The model predicts that fiber orientation strongly affects tumor outcomes, with cancer cell flux being much higher when fibers are oriented normal to the tumor surface compared to parallel orientation, affecting both immune response and cancer escape.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge this aspect, noting that 'the authors have now addressed what used to be a separate weakness concerning the assumption that fibroblasts affect T cell behavior primarily by just making a more dense ECM.' The discussion of anisotropy and introduction of nematic order parameters is viewed positively as addressing previous concerns.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C41",
+      "C42"
+    ],
+    "result": "The authors note a discrepancy where fibroblasts are considered major stromal components but appear in small proportions in scRNA-seq with 10X systems, potentially due to tissue digestion processes, incomplete stroma extraction, and lower efficiency of 10X systems for fibroblasts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This methodological observation about measurement discrepancies is presented as known in the field and is not challenged by reviewers. It serves to justify the authors' use of immunohistochemistry rather than scRNA-seq data.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C59",
+      "C76",
+      "C77"
+    ],
+    "result": "The model makes specific scope limitations: it focuses on early tumor growth prior to angiogenesis, does not consider NAF-to-CAF transformation as reversible, and represents ECM fibers through friction increase rather than as explicit components.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge these limitations, noting that 'some of these assumptions, as acknowledged by the authors, may oversimplify certain aspects in light of complex experimental findings.' One reviewer expresses concern that 'it is not clear the extent to which this type of interaction can be captured by the approach being used here,' though accepts the authors' justification that these are 'reasonable first steps.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C80"
+    ],
+    "result": "The authors propose that classification and quantitative characterization of TME outcomes could help monitor treatment in real-time according to TME evolution.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This forward-looking claim about potential applications is consistent with reviewers' assessment that the model 'opens up new possibilities for studying fibroblast-driven effects in diverse settings, which is crucial for understanding potential tumor microenvironment manipulations that could enhance immunotherapy efficacy.'",
+    "result_type": "MINOR"
+  }
+]

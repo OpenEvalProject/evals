@@ -1,0 +1,204 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C22",
+      "C23",
+      "C26",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "The recall-gated consolidation model proposes that synaptic updates are consolidated into LTM only when they can be recalled sufficiently strongly by STM, filtering out unreliable memories and resulting in higher SNR in LTM compared to STM or parallel models. This mechanism shields LTM from spurious changes and substantially amplifies signal-to-noise ratio.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge the novelty and theoretical rigor of the recall-gated consolidation mechanism. The editor states the work 'proposes a novel mechanism' and provides 'convincing analysis of the benefits.' Reviewer 1 notes 'the suggestion of a novel consolidation mechanism provides a good starting point' and that simulations 'demonstrate the model's advantages.' Reviewer 3 states 'the suggested consolidation mechanism is novel' and 'the analysis is thorough and convincing.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C37"
+    ],
+    "result": "Recall-gated consolidation provides significant benefits in supervised learning, reinforcement learning, and unsupervised auto-associative memory tasks, as demonstrated through simulations in Figures 3E, F, and G.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states that 'the authors investigate the mechanism with different types of learning problems including supervised learning, reinforcement learning, and unsupervised auto-associative memory' and that 'simulations demonstrate the model's advantages...and showcase its potential application to various learning tasks.' No reviewer challenges these task-specific implementations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C42"
+    ],
+    "result": "As STM SNR increases, stricter consolidation thresholds can filter unreliable memories without reducing reliable memory consolidation, leading to LTM SNR that grows much larger than STM SNR and exceeds parallel control models. This enables longer learnable timescales, particularly at high target SNRs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes that the authors 'extensively analyse the suggested mechanism in terms of memory recall, consolidation dynamics, and learnable timescales' and that 'simulated results align with theoretical predictions.' The editor confirms the work provides 'convincing analysis of the benefits of the proposed model.' No reviewer questions these specific scaling results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C53"
+    ],
+    "result": "Higher consolidation thresholds differentially affect reliable versus unreliable memories, and recall-gated consolidation achieves linear scaling of learnable timescale with memory repetitions R, outperforming synaptic models (binary switch, cascade) which show at best logarithmic scaling. Even sophisticated synaptic models suffer constant factor reductions compared to recall-gated consolidation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges the 'extensive mathematical treatment of the suggested mechanism' and notes that the model demonstrates 'substantially higher SNRs than previous synaptic consolidation models.' Reviewer 3 states 'the analysis is thorough and convincing.' The comparison to synaptic models is central to the paper's contribution and no reviewer disputes these scaling results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C99",
+      "C100",
+      "C101"
+    ],
+    "result": "A non-monotonic gating function produces spaced learning effects consistent with experimental observations in flies, rodents, and humans. Unlike synapse-level models where spacing effects require few intervening events, recall-gated consolidation yields robust spacing effects in the presence of many intervening plasticity events.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly states 'the model's predictions align with observed spaced learning effects.' The editor notes the model explains 'spaced learning effects' among other phenomena. Reviewer 3 acknowledges the authors 'illustrate how the mechanism can explain spaced training effects.' No reviewer challenges the spacing effect predictions or comparisons to synaptic models.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "An extended model with LTM subdivided into subpopulations with distinct gating functions specializing for different memory timescales improves performance and naturally produces the observed smooth increase in memory retention timescale with training spacing interval, consistent with experimental observations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This extension of the model is part of the theoretical framework that reviewers found convincing. Reviewer 1 notes the model 'covers various aspects of synaptic plasticity, memory recall, and the influence of gating functions on memory storage and retrieval.' No reviewer questions this extended model or its predictions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "The model predicts that responsibility for memory recall gradually shifts from STM to LTM as consolidation progresses, and that the rate of LTM updates increases with time (as STM recall strengthens) and with environmental reliability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 notes 'the connection is rather weak and the model needs to make more specific predictions to be distinguishable from other theories.' While reviewers acknowledge the model makes predictions, they express concern about the specificity and testability of these predictions. The predictions are presented but their experimental validation remains unclear.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74"
+    ],
+    "result": "The model predicts that optimal memory sparsity depends on reinforcement rate, with LTM benefiting from denser representations than STM. Denser representations provide greater generalization and robustness, implying optimal STM/LTM systems should employ more generalizable representations in LTM.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 acknowledges the model 'covers various aspects of synaptic plasticity, memory recall' and makes predictions about 'differing neural representations in short- and long-term pathways.' The analytical derivation of optimal sparsity is part of the theoretical framework reviewers found rigorous, though no reviewer specifically discusses this prediction.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C79",
+      "C81",
+      "C82",
+      "C85",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "Experimental evidence from Drosophila, songbirds, rodents, and hippocampal replay studies is interpreted as consistent with recall-gated consolidation predictions, including circuit implementations, performance-dependent consolidation rates, and familiarity-biased replay.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 explicitly states 'the connection is rather weak and the model needs to make more specific predictions to be distinguishable from other theories of memory consolidation...and verifiable by experimental data.' The editor notes analyses are 'limited to the type of memory consolidation the authors consider (and don't consider), which limits the impact.' While the authors present experimental evidence as consistent with their model, reviewers find the connections insufficiently specific.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98"
+    ],
+    "result": "Recall-gated consolidation improves memory performance regardless of underlying synapse model, providing complementary benefits to synaptic consolidation. It allows learnable timescale to decay more slowly with target SNR and achieves linear (or superlinear for bursty environments) scaling with repetitions, demonstrating that systems-level mechanisms enable simple synaptic machinery to support LTM.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 notes 'the model is not compared to other consolidation models in terms of performance and how much it increases the signal-to-noise ratio. It is only compared to a simple STM or a parallel LTM...It would be nice to compare the model to an actual or more sophisticated existing consolidation model to allow for a fairer comparison.' This directly challenges the claim that benefits are demonstrated 'regardless of underlying synapse model' by questioning the adequacy of the comparisons.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "result": "Recall-gated consolidation gives rise to multiple behavioral phenomena including spaced learning effects, task-dependent consolidation rates, and differing neural representations in short- and long-term pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly states the work shows the model 'gives rise to' these phenomena. Reviewer 1 confirms 'the model's predictions align with observed spaced learning effects' and notes the model addresses 'task-dependent rates of consolidation, and differing neural representations.' These are treated as established results of the model.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C102"
+    ],
+    "result": "The authors speculate that mechanisms at both synaptic and systems levels likely contribute to spacing effects, with longer-timescale effects arising from systems-level recall mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is presented as a measured speculation that integrates the model with existing synaptic mechanisms. Reviewer 3's concern about 'the equation of recall strength with synaptic changes' relates to a different issue (continuation of consolidation after learning), not to this integrative speculation. No reviewer challenges this specific claim.",
+    "result_type": "MINOR"
+  }
+]

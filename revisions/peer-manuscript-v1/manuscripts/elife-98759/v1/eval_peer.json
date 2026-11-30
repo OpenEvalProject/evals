@@ -1,0 +1,246 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C28",
+      "C39",
+      "C40",
+      "C41",
+      "C130"
+    ],
+    "result": "The authors report that tree-based machine learning models (Random Forest, XGBoost, LightGBM) achieved very high predictive performance with AUC scores above 0.95 (reaching 0.99), outperforming traditional logistic regression. Random Forest achieved the highest positive predictive value (PPV) at 0.864.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the models show 'very good explicative performance' and 'seem to have very good predictive ability' but express significant concerns about validation. One reviewer notes 'lack of cross-validation' and 'possible bias in external validation results,' while another states external validation results 'may be biased/overoptimistic' due to the focused collection of positive cases. The lack of cross-validation and potential bias in external validation undermine confidence in the reported performance metrics.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C31",
+      "C99"
+    ],
+    "result": "In external validation, the Random Forest model achieved sensitivity of 0.91 and PPV of 0.95. The external validation cohort focused on collecting positive cases to test the model's ability to identify them.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNSUPPORTED",
+    "evaluation": "Reviewers explicitly challenge these results, stating that 'External validation results may be biased/overoptimistic, since the authors informed that \"The external validation cohort focused more on collecting positive cases to examine the model's ability to identify positive samples\", which may result in overoptimistic PPV and Sensitivity estimations.' One reviewer notes 'The specificity for the external validation set has not been disclosed,' indicating incomplete reporting that prevents proper evaluation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C43",
+      "C44",
+      "C61",
+      "C127",
+      "C131",
+      "C132",
+      "C133",
+      "C134"
+    ],
+    "result": "The study identified multiple risk factors for post-stroke epilepsy through statistical analysis and SHAP interpretation, including clinical characteristics (female gender, older age, higher NIHSS), complications (hydrocephalus, cerebral hernia, DVT, hypertension), affected brain regions (frontal, parietal, temporal lobes, cortex, subcortex), and laboratory indicators (elevated WBC, D-dimer, CRP, AST, CK-MB, HbA1c; lower HBDH, Plt, APTT). NIHSS, WBC, and D-dimer were identified as the most crucial predictors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings without specific critique. One reviewer states 'Analysis of features contributing to PSE may provide clinical researchers with ideas for further research on the underlying aetiology of PSE,' indicating acceptance of the feature analysis. Another notes 'The design and implementation of the trial are acceptable, with the credibility of the results,' supporting the validity of the risk factor identification.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C17",
+      "C111",
+      "C112",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The study employed comprehensive data processing methods including Random Forest imputation for missing values, SMOTEENN for handling class imbalance, LASSO regression for feature selection (20 features), nine machine learning algorithms with grid search optimization, and SHAP analysis for model interpretation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise the methodology, with one stating 'The Statistical Approach section is very well written. The approaches used in this section are very sensible for the data in question.' Another notes 'Typos have now been addressed and improved interpretability has been added to the paper, which is appreciated,' indicating acceptance of the SHAP-based interpretation approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C97",
+      "C98",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "The study included 21,459 patients from Chongqing Emergency Center (training: 15,021; test: 6,438; PSE incidence 4.3% in both sets) and 536 patients from three external validation centers. Detailed exclusion criteria were applied including hemorrhagic strokes, prior stroke history, TIA, unclear-cause strokes, missing data, other seizure causes, seizure history, in-hospital deaths, and loss to follow-up.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the cohort description, with one noting 'This is a large cohort of ischemic stroke patients from a single centre' and 'The models have been derived from real-world large-scale data.' The detailed exclusion criteria and patient flow are not challenged, though concerns are raised about temporal validation timing rather than cohort composition itself.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C42"
+    ],
+    "result": "The calibration curve showed a Brier score of 0.006, decision curve analysis indicated strong practical value in clinical decision-making, and the SMOTEENN technique improved model performance by addressing class imbalance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these specific performance metrics or methodological choices. One reviewer states the approaches are 'very sensible for the data in question,' implicitly accepting the use of SMOTEENN and the reported calibration/decision curve results. No concerns are raised about these specific claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C68",
+      "C77",
+      "C78",
+      "C79"
+    ],
+    "result": "The study found that patients with certain comorbidities (coronary heart disease, diabetes, fatty liver, hyperlipidemia) were less likely to develop epilepsy, explained by TOAST classification categories. Among diabetic patients, higher HbA1c indicated higher risk while better control reduced risk. Elevated uric acid at admission was associated with PSE, but prior hyperuricemia diagnosis was protective.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these specific findings or their interpretations. The editor notes the study is 'valuable' and 'evidence supporting the conclusions is convincing,' which encompasses these clinical associations. No specific concerns are raised about these particular risk factor relationships.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "The study found that cortical and subcortical involvement were associated with increased PSE likelihood, consistent with prior literature (Lekoubou et al., Lin et al., Al-Sahli et al.), but these regions had smaller influence compared to other features and were not selected in LASSO regression.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings about brain region involvement. The acknowledgment that these features had smaller influence and were not selected by LASSO is presented transparently and not questioned by reviewers, who accept the overall feature importance analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C59",
+      "C60",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88"
+    ],
+    "result": "The study identified multiple laboratory biomarkers associated with PSE risk, including inflammatory markers (WBC, CRP), coagulation parameters (D-dimer, APTT, fibrinogen), lipid profiles (HDL, LDL, TG), liver enzymes (AST, ALT), renal function markers (urea, uric acid), and cardiac enzymes (CK, CK-MB, IMA), with mechanistic explanations provided based on literature.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these specific laboratory marker associations. One reviewer notes the study 'may provide evidence of seizure prevention in the field of stroke treatment,' implicitly accepting the identified biomarkers. The comprehensive biomarker analysis is part of the accepted 'very sensible' statistical approach.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C129"
+    ],
+    "result": "The authors acknowledge multiple limitations: dataset may not be fully representative (primarily Chongqing region, past 5 years), retrospective design led to missing important indicators (hemorheology, thromboelastography, hormones), analysis used only initial admission data without leveraging subsequent exams, and further prospective studies are needed for clinical validation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge these limitations align with their concerns. One states 'the dataset may not be fully representative, and the model's generalizability requires further evaluation,' echoing the authors' own acknowledgment. Another notes the need for validation, consistent with the authors' statement that 'further prospective studies are necessary.' The transparent discussion of limitations is implicitly accepted.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C113",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125",
+      "C126"
+    ],
+    "result": "The study employed rigorous statistical methods including 7:3 train-test split, Shapiro-Wilk test for normality, appropriate parametric/non-parametric tests (Mann-Whitney U, Student's t-test, Welch's t-test), bootstrap resampling for confidence intervals (1000 iterations), Youden index for threshold selection, and p<0.05 significance threshold.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise the statistical approach, with one stating 'The Statistical Approach section is very well written. The approaches used in this section are very sensible for the data in question.' The detailed statistical methodology is accepted without challenge, though the lack of cross-validation is noted as a separate concern.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C128"
+    ],
+    "result": "The authors claim the model's transparency and interpretability can build trust among clinicians and support decision-making.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While one reviewer notes 'If this model works as claimed, it will be useful for predicting PSE. This has some direct clinical utility,' this is conditional ('if') and another reviewer raises concerns about temporal validation, stating 'they have not shown that these features did not occur before the time of post-stroke epilepsy. Explicit clarification of this should be performed.' This temporal concern undermines confidence in clinical applicability.",
+    "result_type": "MINOR"
+  }
+]

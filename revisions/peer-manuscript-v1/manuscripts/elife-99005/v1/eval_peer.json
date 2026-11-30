@@ -1,0 +1,195 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+    ],
+    "result": "The model was designed with three functional layers (inter-leg phase coordinator, trajectory generator, and optimal controller) inspired by the hierarchical anatomical organization of the fly nervous system. Each leg is modular and governed by its own dynamics, optimal controller, and trajectory generator, with inter-leg coordination accomplished solely by the phase coordinator.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the model architecture. The editor states 'The hierarchical control model is sensible' and Reviewer 1 notes the model 'is modular, with divisions inspired by the fly nervous system.' Reviewer 2 acknowledges the three-level abstraction approach without critique. No concerns were raised about the model's layered design or modularity.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C150"
+    ],
+    "result": "The model generates 3D walking kinematics that resemble real kinematic data from walking flies. Simulated time series matched the mean, frequency, and pseudo-triangular shape of fly data, though simulated amplitudes were generally smaller and trajectories more regular. Mean differences between real and simulated joint angles were less than 6 degrees, comparable to tracking uncertainty (5.56 degrees).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises significant concerns, stating 'the reviewer cannot conclude that the kinematics \"match real fly walking kinematics\"' and notes 'The range of motion of several joints is 30% too small compared to the animal (Figure 2B).' While the authors acknowledge the model 'still underfits the joint angle oscillations,' Reviewer 1 finds the comparisons show 'qualitative and quantitative similarities.' The evidence is mixed regarding how well the model truly matches real fly kinematics.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "The model maintains realistic walking in the presence of external dynamic perturbations (both impulse and persistent stochastic), despite being trained only on data without perturbations. The combination of trajectory generator and optimal controller, using proprioceptive feedback, enables this robustness. Joint angle trajectories were different during perturbations but recovered afterward.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm this finding. Reviewer 2 notes 'Their model was not trained to reproduce animal responses to perturbations, but it successfully rejects small perturbations and continues to operate stably.' Reviewer 1 states the model 'convincingly show[s]' robustness to perturbations. The editor confirms 'the evidence supporting the conclusions convincing.' No concerns were raised about the model's ability to handle perturbations within the training regime.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C31",
+      "C60",
+      "C61",
+      "C62",
+      "C64",
+      "C65",
+      "C66",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "The model's robustness to perturbations deteriorates when sensorimotor delay parameters exceed the physiological range. The model maintained realistic walking up to about 30 ms motor delay and 10 ms sensory delay, consistent with measured physiological values. Robust walking was contingent on the sum of motor and sensory delays rather than specific individual values.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledge the delay findings, significant concerns exist about their interpretation. Reviewer 1 notes 'It is unclear if this comparison is meaningful in the context of the model's simplifying assumptions' regarding ground contact forces and body dynamics. Reviewer 2 questions whether the model's complexity obscures results, stating 'the reviewer thinks the authors did not use the most parsimonious model possible, and as such, leave many possible sources for other causes of instability.' The conclusion about physiological limits is accepted but with caveats about model assumptions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C32",
+      "C77",
+      "C78"
+    ],
+    "result": "The fly locomotor control system operates close to the temporal limit at which it can detect and respond to external perturbations. Sensory and motor delays establish a fundamental tradeoff between the speed and robustness of fly walking.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This interpretive claim receives mixed support. The editor states the model 'suggests that, if sensorimotor delays in the neural circuitry were any longer, the system would be easily destabilized,' affirming the general conclusion. However, Reviewer 1 questions whether 'this comparison is meaningful in the context of the model's simplifying assumptions,' and Reviewer 2 expresses concern about whether the instability is due to delays or 'the many, many moving parts within the model.' The conclusion is plausible but uncertain given model limitations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C185",
+      "C186",
+      "C187",
+      "C188",
+      "C189"
+    ],
+    "result": "Kinematic similarity (KS) was computed using Principal Components Analysis (PCA) to reduce joint angles to two dimensions, followed by Gaussian Kernel Density Estimation (KDE). Two dimensions were chosen because they accounted for 52.7% of variance and KDE works effectively only in low-dimensional spaces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises significant concerns about this metric: 'the KS score is calculated using only the first two PCA modes that cumulatively account for less than 50% of the variance in the joint angles. It is not obvious that the information in the remaining PCA modes may not change the log-likelihood.' The reviewer questions whether 'the remaining information in joint-angle trajectories that are not used in the computation of the KS score can be ignored.' While the metric is novel and useful, its validity is questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108"
+    ],
+    "result": "The controller compensates for motor delay by predicting future dynamics. The model was sensitive to prediction horizon and worked best when the prediction horizon matched the motor delay. Future predictions are crucial for compensating for motor delays, suggesting fly motor circuits may encode predictions of future joint positions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes 'The model proposes a crucial role in future predictions to ensure robust walking trajectories against external perturbations and motor delay' and states 'Realistic simulations under a range of prediction intervals, perturbations, and motor delays generating realistic walking trajectories support this claim.' No reviewer challenges the role of predictive control in the model's function.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129",
+      "C130"
+    ],
+    "result": "The dynamics model did not allow dynamical coupling between legs through body mechanics, and did not consider explicit leg-ground contact interactions. Interactions with the ground were implicitly taken into account by trajectories learned by the neural network. The model's goal was to mimic kinematic trajectories (motion control).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge these limitations. Reviewer 1 states 'the control and dynamics model makes some simplifying assumptions about Drosophila physics/physiology in the context of walking. For instance, the model does not incorporate ground contact forces and inertial effects of the fly's body.' Reviewer 2 notes 'the dynamics model used does not model the movement of the body and ground contacts.' These are accepted as known simplifications rather than flaws.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116"
+    ],
+    "result": "Robust walking in the presence of external perturbations can emerge from a local controller combined with a trajectory generator trained only on perturbation-free data. The layered model architecture breaks down multi-legged locomotion into three sub-problems, with each layer providing an abstracted interface. This suggests fast, robust locomotion could be maintained locally with minimal plasticity in central circuits.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 affirms 'The modular architecture of the framework provides opportunities to make testable predictions regarding motor control in Drosophila.' The editor notes the model 'will serve as a well-grounded starting point for future studies.' Reviewer 2 acknowledges the approach is 'impressive' despite concerns about complexity. The layered architecture and its implications for local control are accepted as valid contributions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C98",
+      "C99",
+      "C100"
+    ],
+    "result": "In the model, which does not include limb compliance or other biomechanical adaptations, the fly effectively overcomes perturbations using only proprioceptive feedback. The authors hypothesize that removing proprioceptive feedback would impair an insect's ability to sustain locomotion following external perturbations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'The model proposes a crucial role in future predictions to ensure robust walking trajectories against external perturbations and motor delay' and notes the model provides 'testable hypotheses for novel discoveries regarding neural control of locomotion.' No reviewer challenges the role of proprioceptive feedback in the model's perturbation response, though the hypothesis about biological systems remains untested.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81"
+    ],
+    "result": "The model predicts that walking robustness decreases as delays increase at the same perturbation magnitude. This could be experimentally tested by altering conduction velocities via temperature manipulation. If robustness remains unchanged despite decreased delays, this would indicate a stronger role for central control than the model suggests.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes the model generates 'testable hypotheses for novel discoveries regarding neural control of locomotion in Drosophila.' The editor affirms the model 'will serve as a well-grounded starting point for future studies that incorporate richer or more complete empirical data.' These experimental predictions are accepted as valid contributions, though untested.",
+    "result_type": "MINOR"
+  }
+]

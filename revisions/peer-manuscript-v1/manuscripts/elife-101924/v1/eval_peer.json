@@ -1,0 +1,159 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "result": "The authors demonstrate through simulations that low SNP density per genetic unit, driven by high recombination rates relative to mutation rates, inversely correlates with recombination rate and significantly increases false negative and false positive rates in IBD detection. Specifically, P. falciparum-like genomes have ~25 SNPs/cM compared to ~1660 SNPs/cM in human-like genomes, and most IBD callers show elevated error rates as recombination increases, with isoRelate being an exception.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this finding, stating 'The evidence presented by the authors is convincing demonstrating that users should be cautious calling IBD when SNP density is low and recombination rate is high.' One reviewer notes 'high recombination rates significantly reduce marker density, leading to higher false negative rates for short IBD segments,' directly supporting these claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "result": "By default, hmmIBD shows relatively low false negative/false positive error rates and less biased relatedness estimates compared to isoRelate and human-oriented callers, which exhibit high false negative rates and varying false positive rates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding without challenge. One reviewer states 'They showed that the best tool for IBD detection in Pf is hmmIBD, because it has relatively low FN/FP error rates and is less biased for relatedness estimates,' directly affirming these baseline performance claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C52"
+    ],
+    "result": "Parameter optimization tailored to P. falciparum genomes substantially improves IBD detection accuracy for human-oriented callers (hap-IBD, Refined IBD, phased IBD), with dramatic reductions in false negative rates and more balanced relatedness estimates, while hmmIBD and isoRelate show minimal changes during optimization attempts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support this result, noting 'they performed parameter optimization for Plasmodium falciparum and benchmarked the robustness of downstream analyses.' Another reviewer states the authors 'demonstrate the critical importance of tailoring analytical tools to suit the unique characteristics of a species' and provide 'practical recommendations, such as...fine-tuning parameters for tools originally designed for non-P. falciparum datasets.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "For selection signal detection using optimized parameters, most IBD callers capture the majority of simulated selection signals except Refined IBD (detecting only 2-3/14 loci), while isoRelate shows increased false positives. Most callers accurately recapitulate simulated population structure, though isoRelate generates many smaller groups due to high false negative rates for short segments.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the downstream analysis benchmarking without raising concerns. One reviewer notes 'The authors highlight how optimized IBD detection can help identify signals of positive selection, infer effective population size (Ne), and uncover population structure,' accepting these findings as valid contributions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "For effective population size (Ne) estimation, most IBD callers produce trajectories with wild oscillations and significant deviations from truth, particularly for older generations, due to underestimation of population-level total IBD for short segments. hmmIBD uniquely generates highly accurate, relatively unbiased Ne estimates comparable to true IBD, demonstrating that IBD-based Ne estimates are highly sensitive to input IBD segment quality.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support this finding. One states 'This effect compromises the reliability of IBD-based downstream analyses, such as effective population size (Ne) estimation' and notes 'Their suggestion is to optimize human-oriented IBD methods and use hmmIBD only for the estimation of Ne,' directly affirming the sensitivity of Ne estimation and hmmIBD's superior performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "Validation with empirical P. falciparum data from Southeast Asia and multiple geographic regions confirms simulation findings: with optimized parameters, most callers (except Refined IBD) detect known selection signals for drug resistance genes; hmmIBD produces more realistic Ne estimates mirroring expected malaria reduction; and InfoMap-based community detection reveals expected continental population structure, though isoRelate generates fragmented small groups in high-transmission African settings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the empirical validation without criticism. One reviewer notes the study uses 'simulated and empirical data' and that 'the analyses presented support their claim,' indicating acceptance of both the simulation and empirical validation components of the benchmarking framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50"
+    ],
+    "result": "Computational efficiency analysis shows probabilistic inference algorithms (isoRelate, Refined IBD, hmmIBD) are approximately two orders of magnitude slower than IBS-based/PBWT-based methods (hap-IBD, phased IBD) in single-thread mode, with Refined IBD having highest memory consumption and hmmIBD being ~10× more efficient but limited to single-thread computation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this finding, with one noting 'However, this method is less computationally efficient' when discussing hmmIBD, and another stating 'They also tracked the computational efficiency of these methods,' indicating acceptance of the computational efficiency comparisons without dispute.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C51",
+      "C53"
+    ],
+    "result": "The authors conclude that low marker density per genetic distance significantly affects IBD detection accuracy and generally recommend hmmIBD for IBD estimation in Plasmodium genomes when phased genotype data are available, emphasizing the necessity of context-specific evaluation and parameter optimization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support these conclusions. One states 'the analyses presented support their claim that users should be cautious when calling IBD in contexts of low SNP density and high recombination rate.' Another notes the authors 'provide practical recommendations, such as employing hmmIBD for quality-sensitive analyses,' directly affirming the main recommendations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "Background claims establish that malaria remains a major global health challenge with 263 million cases and 597,000 deaths in 2023; IBD is used for various population genomic analyses; P. falciparum has ~70× higher recombination rate than humans with similar mutation rates (~10^-8); and this results in orders of magnitude lower SNP density per cM in P. falciparum compared to humans.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these background claims without challenge. One reviewer notes 'Plasmodium falciparum has a mutation rate similar to that of humans but a much higher recombination rate and lower SNP density,' affirming the key genomic parameters. Another states the revised version 'placed greater emphasis' on malaria's importance, indicating acceptance of the public health context.",
+    "result_type": "MINOR"
+  }
+]

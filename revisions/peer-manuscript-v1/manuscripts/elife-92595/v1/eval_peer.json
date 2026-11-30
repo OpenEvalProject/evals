@@ -1,0 +1,208 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C6",
+      "C48",
+      "C49",
+      "C51",
+      "C52",
+      "C53",
+      "C55",
+      "C57",
+      "C58",
+      "C60",
+      "C61"
+    ],
+    "result": "The authors derived four biophysical mechanisms for increasing synaptic reliability (calcium efflux, vesicle membrane surface area, actin, and trafficking) and their associated energetic costs, expressed as power-law relationships of the form cost ∝ σ^(-ρ) with different exponents (ρ = 1/2, 2/3, 4/3, 2).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 explicitly states 'I also particularly appreciate the derivation of the reliability cost terms as a function of the different biophysical mechanisms (calcium efflux, vesicle membrane, actin and trafficking). Independently of the proposed mapping between the Bayesian inference perspective and the energy efficiency perspective, those reliability costs (expressed as power-law relationships) will be important for further studies on synaptic energetics.' This indicates strong support for the biophysical cost derivations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C7",
+      "C8",
+      "C9",
+      "C66",
+      "C67",
+      "C119",
+      "C120",
+      "C121",
+      "C123"
+    ],
+    "result": "The authors embedded energetic reliability costs in artificial neural networks with trainable stochastic synapses, trained on MNIST image classification, revealing a tradeoff between circuit performance and energetic cost of synaptic reliability. Heterogeneous noise (optimized per-synapse) allowed considerably improved accuracy compared to homogeneous noise at a given reliability cost.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers accept the ANN simulation methodology and findings without critique. Reviewer 1 states the paper 'makes a compelling case that synapses are noisy because reducing noise is expensive' through 'theoretical analysis, simulations, and comparison to existing experimental data.' Reviewer 2 notes 'This paper provides a strong mix of theoretical analysis, simulations and comparison to experiments.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "The optimized networks showed that the system invests energy in improving reliability for 'important' synapses (those with large impact on predictions) while allowing unimportant synapses to have high variability. As synapse importance (measured by Hessian curvature) increased, optimized noise level decreased.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding without challenge. Reviewer 2 states 'What is interesting about the study is that the model makes experimental predictions about the relationship between learning rate, variability and presynaptic firing rate. Those predictions are consistent with experimental data, making it a strong candidate model.' This implicitly supports the importance-based allocation mechanism.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C10",
+      "C11",
+      "C73",
+      "C74",
+      "C75",
+      "C76",
+      "C12"
+    ],
+    "result": "The optimized networks exhibited two testable predictions: (1) synapses with lower variability had higher input firing rates, and (2) synapses with lower variability had lower learning rates. These predictions are consistent with pre-existing experimental data from Schug et al., 2021 and Aitchison et al., 2021.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'the model makes experimental predictions about the relationship between learning rate, variability and presynaptic firing rate. Those predictions are consistent with experimental data, making it a strong candidate model. The fact that the predictions come from reasonable biological mechanisms make it a very strong candidate model.' Reviewer 3 notes 'both frameworks predict that (a) synaptic variances should decrease when the input firing rate increases and (b) that the learning rate should increase when the weight variances increase. Both predictions have some experimental support.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C85",
+      "C93",
+      "C94",
+      "C95",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C109",
+      "C110",
+      "C111",
+      "C114"
+    ],
+    "result": "The predictions from energy-efficient synapses match those arising from Bayesian synapses. A formal theoretical link was established between the performance-reliability cost tradeoff and Bayesian inference through variational inference, where the biological power-law reliability costs bound the ideal entropic reliability cost (ELBO). Energy efficiency considerations give rise to phenomena consistent with Bayesian inference without requiring specific implementations of Bayesian computation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states 'the predictions made by this model are nearly indistinguishable from the predictions made by a normative model Synaptic plasticity as Bayesian inference' and notes 'the authors relate their cost of reliability to the cost used in variational Bayesian inference. Intriguingly, the biophysical cost provides an upper bound on the variational cost. This is intellectually satisfying, as it answers a \"why\" question.' Reviewer 3 states 'The tight link between the Bayesian inference perspective and the energy efficiency perspective is elegant and well supported, both with numerical simulations as well as with analytical arguments.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C115",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The connection between energy efficiency and Bayesian inference suggests two incompatible interpretations: evolution may have implemented Bayesian inference by optimizing energy efficiency, or alternatively, energy-efficient synapses may display signatures of Bayesian inference without actually using Bayes to reason about uncertainty. Distinguishing these requires determining whether downstream brain areas exploit or ignore uncertainty information from synaptic variability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly acknowledges this interpretive ambiguity, stating 'working out whether the brain is using Bayesian inference to tune learning rules, or it just looks like it's Bayesian inference but the root cause is cost minimization, will be an interesting avenue for future research.' This indicates acceptance of both interpretations as valid possibilities arising from the work.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C104",
+      "C105"
+    ],
+    "result": "The patterns observed are characteristic of energy-efficient networks and should not depend on the specific learning rule (backpropagation was merely the route used to reach an energy-efficient configuration in the ANN simulations).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this claim. Reviewer 2 notes the work provides 'a strong mix of theoretical analysis, simulations and comparison to experiments' without raising concerns about the use of backpropagation or its biological plausibility affecting the conclusions.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C77",
+      "C78",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92"
+    ],
+    "result": "The authors provide mechanistic explanations for why input firing rate and learning rate correlate with synaptic variability: higher input rates provide more information about optimal weights (reducing uncertainty), and adaptive learning rates (used in modern ANNs) result in lower learning rates for important synapses with high gradients. There is a strong connection between synapse importance and uncertainty.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these mechanistic explanations without challenge. Reviewer 2 states the extended appendices 'provide additional mathematical insight,' suggesting acceptance of the theoretical framework. No reviewer questions the logic connecting importance, uncertainty, input rates, and learning rates.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C47"
+    ],
+    "result": "Background claims about synaptic transmission: synapses are unreliable with variable PSP amplitudes arising primarily from presynaptic mechanisms (variable release probabilities and quantal sizes), though some synapses show low-noise transmission. Variability exists both between and within synapse types. The process follows the Katz and Miledi quantal model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are established background facts cited from literature. Reviewer 1 states 'This important study provides deep insight into a ubiquitous, but poorly understood, phenomenon: synaptic noise (primarily due to failures),' acknowledging the phenomenon as established. No reviewer challenges these foundational claims.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C5",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "result": "Background and motivation: mechanisms exist to increase synaptic reliability but cost energy. Previous models (Laughlin et al., Levy and Baxter) demonstrated energy-performance tradeoffs but focused on information transmission between two neurons rather than circuit-level computation. The brain performs computation through neuronal interactions, requiring circuit-level optimization of energy costs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this motivation. Reviewer 2 notes the paper 'proposes a perfectly reasonable explanation: reducing failures (or, more generally, reducing noise) is costly' and that previous work showed 'there is a value for the precision which optimises the energy cost of information transmission.' No reviewer challenges the conceptual framework or motivation.",
+    "result_type": "MINOR"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C11",
+      "C12",
+      "C13",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C50"
+    ],
+    "result": "The authors developed miniML, a CNN-LSTM deep learning model trained on ~30,000 labeled samples of synaptic events from cerebellar mossy fiber to granule cell recordings. The model achieved 98.4% validation accuracy, an area under the ROC curve close to 1, and used 190,913 trainable parameters with training time of ~8 minutes on GPU.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers explicitly praised the technical development and performance of miniML. Reviewer 1 stated the 'benchmark results presented in the paper are compelling, demonstrating the superiority of miniML over current state-of-the-art alternatives.' Reviewer 3 noted 'The revised manuscript presents a compelling framework' and 'The training process along with other technical issues are now described in a satisfactory level of detail.' No concerns were raised about the model architecture or training performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C58"
+    ],
+    "result": "Benchmarking using simulated ground-truth data showed that miniML outperformed existing methods (template-matching, deconvolution, threshold-based, Bayesian, SimplyFire, MiniAnalysis) in precision (no false positives at any SNR), recall, F1 scores, robustness to threshold changes (5-195% range), and robustness to variable event kinetics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 stated 'Benchmark results presented in the paper are compelling, demonstrating the superiority of miniML over current state-of-the-art alternatives.' Reviewer 3 noted 'Compared to five other state-of-the-art methods, miniML leads to the highest detection rates and is most robust to specific choices of threshold values for fast or slow kinetics' and 'The benchmarking pipeline is indeed valuable and the results are compelling.' No reviewer challenged the benchmarking methodology or results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C53"
+    ],
+    "result": "miniML successfully detected synaptic events in out-of-sample data from diverse preparations including mouse calyx of Held, cerebellar Golgi cells, human iPSC-derived neurons, and zebrafish telencephalon, despite being trained only on cerebellar granule cell data. The method detected more events with consistent waveforms compared to other detection methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly stated 'miniML is able to quantify and standardize the analyses of miniature events, using both voltage and current clamp electrophysiology, as well as optically driven events using iGluSnFR3, in a variety of preparations, including in the cerebellum, calyx of held, golgi cell, human iPSC cultures, zebrafish, and Drosophila.' Reviewer 1 noted 'The performance of miniML is demonstrated across various experimental paradigms.' No concerns were raised about generalization to these preparations.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C28",
+      "C29",
+      "C30",
+      "C51",
+      "C52",
+      "C62"
+    ],
+    "result": "Transfer learning (TL) enabled effective model adaptation to new datasets with as few as 400-500 samples, achieving comparable performance to full training with ~10 times more samples. TL models performed comparably across different datasets and required only a few hundred labeled events for training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 highlighted this as a major strength: 'A major strength of miniML is the ability to use it for different datasets. For this purpose, the CNN part of the model is held fixed and the subsequent networks are trained to adapt to the new data. This Transfer Learning (TL) strategy reduces computation time significantly and more importantly, it allows for using a substantially smaller data set (compared to training a full model) which is crucial as training is supervised.' No concerns were raised about the TL approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C54"
+    ],
+    "result": "miniML detected significant differences in mEPSC properties in Drosophila GluRIIA mutant NMJs compared to wild-type: 54% reduction in amplitude, 64% reduction in frequency, and faster decay (-58%) and rise times (-18%), consistent with previous reports.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly mentioned that miniML works 'in a variety of preparations, including...Drosophila' without raising concerns. The genetic perturbation experiment demonstrates the method's ability to detect biologically meaningful differences. No reviewer questioned these specific findings or the application to Drosophila NMJ.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C33"
+    ],
+    "result": "Analysis of zebrafish telencephalon neurons revealed broad distributions of event statistics with diverse kinetics. Decay and rise times were correlated across neurons, and input resistance (proxy for cell size) was negatively correlated with decay times, suggesting cell size determines event kinetics.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 noted miniML's application to 'zebrafish' without concerns. Reviewer 1 stated 'The performance of miniML is demonstrated across various experimental paradigms.' The biological interpretation about cell size and event kinetics was not challenged by any reviewer, suggesting implicit acceptance of these findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C37",
+      "C38",
+      "C55"
+    ],
+    "result": "miniML reliably detected optical miniature events in iGluSnFR3 recordings from rat neuronal cultures. Detected events had kinetics similar to previous reports (rise time median 21.8 ms, decay time median 48.7 ms), and event frequencies showed a power-law distribution consistent with fractal glutamate release.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly stated miniML works with 'optically driven events using iGluSnFR3' and noted 'The software appears to be flexible, in that users are able to hone and adapt the software to new preparations and events.' No concerns were raised about the iGluSnFR3 application or the biological findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C57"
+    ],
+    "result": "In simultaneous ASAP5 voltage imaging and electrophysiology recordings, miniML detected ~40% of mEPSPs in optical data with superior recall compared to template-based methods at comparable precision (~90%). ASAP5 linearly reported subthreshold voltage changes, though SNR was lower than electrophysiology (2.26 vs 4.79).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 noted 'The performance of miniML is demonstrated across various experimental paradigms' without specifying concerns about voltage imaging. Reviewer 3 stated the results are 'compelling' across experimental setups. The lower recall in voltage imaging (~40%) compared to electrophysiology was presented as a limitation but the superior performance over other methods was not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C5",
+      "C59",
+      "C60",
+      "C61",
+      "C69"
+    ],
+    "result": "miniML provides automated, reproducible synaptic event analysis that eliminates manual inspection, runs rapidly on commodity hardware, and can be adapted to different recording conditions through data resampling and/or transfer learning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 stated 'Overall this new software has the potential to become widely used in the field and an asset to researchers' and 'miniML should now be of considerable benefit and utility to a variety of researchers.' Reviewer 3 noted 'miniML has a great potential to become a valuable tool for this purpose as it yields highly accurate detection rates, it is robust, and is relatively easily adaptable to different experimental setups.' The automation and flexibility were explicitly praised.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C14",
+      "C15"
+    ],
+    "result": "The performance gain was marginal when exceeding 5000 training samples (<0.2%), and miniML provided clear peaks for all synaptic events without false positives in real recordings.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 initially requested more information about training data requirements but after revision stated 'The training process along with other technical issues are now described in a satisfactory level of detail.' The claim about minimal training data requirements aligns with the praised TL approach requiring only hundreds of samples.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C56",
+      "C63",
+      "C64",
+      "C66",
+      "C68",
+      "C70"
+    ],
+    "result": "The authors speculate that more extensive training may improve voltage imaging performance, that combining advanced imaging with AI could transform optical recording analysis, that the method could extend to clinical applications, and that future work might explore unsupervised learning or additional signal processing techniques.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "These are speculative statements about future directions and potential applications. No reviewer explicitly endorsed or challenged these speculations. They represent the authors' interpretation of future possibilities rather than demonstrated results, and reviewers did not comment on them specifically.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C65",
+      "C67"
+    ],
+    "result": "The supervised learning approach requires labeled training data, and at very high event frequencies, overlapping events may be difficult to separate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 3 initially noted 'training is supervised (i.e. uses labeled examples)' as a consideration, but praised the TL approach that minimizes this requirement. The limitation about overlapping events was not challenged by reviewers, suggesting implicit acceptance. These are acknowledged limitations rather than contested claims.",
+    "result_type": "MINOR"
+  }
+]

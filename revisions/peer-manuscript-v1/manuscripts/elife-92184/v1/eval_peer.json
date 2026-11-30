@@ -1,0 +1,240 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C45",
+      "C46",
+      "C48",
+      "C49",
+      "C50",
+      "C54",
+      "C58"
+    ],
+    "result": "PLMGraph-Inter is a structure-informed method that builds SE(3) invariant geometric graphs from monomeric structures, embeds multiple PLM features (ESM-1b, ESM-MSA-1b, PSSM, ESM-IF) in graph nodes, and uses graph encoders (GVPs) and residual networks to predict inter-protein contacts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers acknowledge the method is 'carefully written and very well detailed' (Reviewer 2) and that it 'combines protein language models and geometric graphs' (Editor summary). The reviewers do not question the technical architecture or the SE(3) invariance properties described in the manuscript.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "PLMGraph-Inter outperforms DeepHomo, GLINTER, CDPred, DeepHomo2, and DRN-1D2D_Inter by large margins on HomoPDB and HeteroPDB test sets when using both experimental and predicted structures, demonstrating the importance of structural information and the efficacy of the deep learning framework.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 states that 'various comparisons suggest that PLMGraph-Inter performs substantially better, given the same input, than DeepHomo, GLINTER, CDPred, DeepHomo2, and DRN-1D2D_Inter.' Reviewer 3 confirms 'PLMGraph-Inter shows better performance' compared to other methods. The evidence supporting claims is described as 'solid' by the Editor.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C188"
+    ],
+    "result": "Ablation studies demonstrate that sequence embeddings, MSA features, 2D pairwise features, structure embeddings (ESM-IF), and cross-validation all contribute to model performance, with the graph representation showing a 14% improvement over DRN-1D2D_Inter on HomoPDB and significantly outperforming the GVP Graph-based model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly states 'the ablation studies convincingly demonstrate that the chosen model architecture is appropriate for the task.' The reviewers do not challenge the ablation study results or the incremental contributions of different components.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96"
+    ],
+    "result": "When predicted structures are used instead of experimental structures, mean precisions decrease by about 5% on both test sets, but PLMGraph-Inter shows robustness to structure quality when DTM-score ≥0.8.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these findings about the impact of structure quality. The analysis is presented with supporting data (Figure 3) and the conclusions about robustness at DTM-score ≥0.8 are not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C110"
+    ],
+    "result": "PLMGraph-Inter maintains performance with stringent sequence identity thresholds (only 2-4% decrease at 10% identity), but shows significant performance decrease (17-19%) on HomoPDB when using fold similarity de-redundancy (TM-score 0.5), possibly because homomeric PPI binding modes are determined by monomer folds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises a critical concern about the de-redundancy approach, stating 'a more challenging test would be to restrict the test set to pairs of interacting proteins such that *none* of the chains are separately similar to monomers present in the training set' and suggests replacing 'min's with 'max's in the equation. This indicates the reviewer questions whether the current de-redundancy adequately addresses data leakage, particularly for fold-based redundancy.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "On DHTest and DB5.5 datasets, PLMGraph-Inter achieves mean precisions of 71.9% and 29.5% respectively using experimental structures, dramatically outperforming other methods, though performance on DHTest may be comparable to CDPred (whose performance may be overestimated due to training set overlap).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these performance results. The authors acknowledge the potential overestimation of CDPred's performance due to training set overlap, which demonstrates appropriate caution. The lower performance on DB5.5 is explained by lower contact densities.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C43",
+      "C137",
+      "C138",
+      "C139",
+      "C140"
+    ],
+    "result": "Comparison with AlphaFold-Multimer shows that PLMGraph-Inter yields better results for many targets where AlphaFold-Multimer performs poorly, and establishes 50% precision as a critical threshold for inter-protein contact prediction (above which complex structures have acceptable quality).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises significant concerns about the AlphaFold-Multimer comparison, noting different training set cutoffs (April 2018 vs March 2022) and suggesting comparison on the 'Benchmark 2' dataset. Additionally, Reviewer 2 points out that the analysis in Figure 6c-d showing PLMGraph-Inter improves precision by 'only about 3% on average' for heterodimers when AFM has low confidence, and that gains in 'DockQ-failed' and 'precision-failed' bins 'are based on knowledge of the ground truth final structure, and thus are not actionable in a real use-case.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C44",
+      "C147",
+      "C148",
+      "C149",
+      "C150",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C156"
+    ],
+    "result": "Using PLMGraph-Inter predicted contacts as constraints for HADDOCK protein-protein docking dramatically improves success rates (from 15.37% to 57.58% for homodimers top-1, and from 1.72% to 29.89% for heterodimers top-1), with 50% contact precision corresponding to ~80% docking success rate.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 notes 'a potentially useful heuristic criterion for acceptable contact prediction quality is found by the authors: namely, to have at least 50% precision in the prediction of the top 50 contacts.' The docking results are not challenged by reviewers, and the Editor summary states the work 'will be of interest to researchers working on protein complex structure prediction.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C75",
+      "C76",
+      "C77",
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82"
+    ],
+    "result": "All methods perform better on HomoPDB than HeteroPDB, likely because homodimers have C2 symmetry restricting configurational space, symmetric contact maps, easier MSA pairing, and stronger evolutionary constraints as permanent interactions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these observations or the explanations provided. The performance difference between homomeric and heteromeric PPIs is consistently observed across methods and is explained with reasonable biological rationale.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C134",
+      "C135",
+      "C136"
+    ],
+    "result": "The comparison with AlphaFold-Multimer is not on equal footing because AlphaFold-Multimer used all PDB structures before April 30, 2018 in training (with 87.8% of targets having native templates), employs multiple sequence databases including metagenomics, while PLMGraph-Inter only uses UniRef100.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The authors acknowledge these limitations explicitly. Reviewer 2 reinforces this concern by noting the different training set cutoffs and requesting additional comparisons. The authors' transparency about these differences is appropriate.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C141",
+      "C142",
+      "C143",
+      "C144"
+    ],
+    "result": "AlphaFold-Multimer generates higher quality structures than HADDOCK with PLMGraph-Inter contacts for most targets, with performance gaps attributed to insufficient precision of PLMGraph-Inter predictions (especially for heteromeric PPIs), HADDOCK's inability to model large structural rearrangements, and difficulty in objectively evaluating AlphaFold-Multimer due to training set overlap.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The authors acknowledge these limitations candidly. Reviewers do not dispute these assessments. The Editor summary notes the work 'may be useful in cases where AlphaFold-Multimer performs poorly,' implicitly accepting that AlphaFold-Multimer generally performs better overall.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C160",
+      "C161",
+      "C162",
+      "C163"
+    ],
+    "result": "There is room for improvement in PLMGraph-Inter, especially for heteromeric PPIs, with future directions including more advanced PLMs, larger training datasets, explicit physicochemical features, and integration with folding-and-docking frameworks like AlphaFold-Multimer.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are acknowledged limitations and future directions stated by the authors. Reviewers do not challenge these assessments. Reviewer 3 notes 'prediction accuracy and efficiency in terms of computational cost still remains an area for improvement,' supporting the need for continued development.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C164"
+    ],
+    "result": "The study uses multiple test sets (HomoPDB with 400 homodimers, HeteroPDB with 200 heterodimers, DHTest with 130 homomeric PPIs, DB5.5 with 59 heteromeric PPIs) that are non-redundant to PLMGraph-Inter's training set (7362 PPIs) at 40% sequence identity, though some test sets overlap with training sets of comparison methods.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 commends the authors for controlling 'for some degree of redundancy between their training and test sets, both using sequence and structural similarity criteria. This is more careful than can be said of most works in the field of PPI prediction.' However, the reviewer also requests more stringent testing (see separate result on de-redundancy concerns).",
+    "result_type": "MINOR"
+  }
+]

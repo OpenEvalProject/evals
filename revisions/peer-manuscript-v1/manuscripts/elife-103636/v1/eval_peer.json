@@ -1,0 +1,172 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28"
+    ],
+    "result": "Rank-1 RNN models can perform the CDM task but only through input modulation, with selection vectors remaining invariant across contexts while input representation directions change significantly across contexts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the manuscript's findings without questioning these results. Reviewer 1 states the paper 'shows that rank-one networks can only implement input modulation' and Reviewer 3 notes 'the manuscript starts by demonstrating that unit-rank RNNs can only implement the input-modulation mechanism.' The analyses in Figure 2 are accepted as demonstrating this constraint convincingly.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C32",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "result": "Rank-3 RNN models exhibit pure selection vector modulation, with selection vectors changing across contexts while input representation directions remain invariant, yet produce neural activity patterns indistinguishable from rank-1 input modulation models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings without critique. Reviewer 1 notes 'higher-rank networks are required for selection vector modulation' and Reviewer 3 states 'the authors then build rank three networks which implement selection-vector modulation.' The demonstration that different mechanisms can produce similar neural dynamics (C40) is implicitly accepted as supporting the challenge of distinguishing mechanisms.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C41",
+      "C42",
+      "C6",
+      "C15"
+    ],
+    "result": "The study establishes a previously unknown link between selection vector modulation and network connectivity dimensionality through pathway-based information flow analysis, showing that additional dimensions enable intermediate pathways required for selection vector modulation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praise this contribution. Reviewer 1 highlights 'establishing a link between selection vector modulation, network dimensionality and dimensionality of neural dynamics' as 'the most interesting aspect of the study.' Reviewer 3 notes 'very clear identification of the mechanisms leading to the two types of context-dependent modulation' and calls the insights 'remarkable.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51"
+    ],
+    "result": "The pathway-based definition of selection vector modulation is equivalent to the classical linearized dynamical systems definition, requiring a minimum of three dimensions (input, decision variable, and intermediate variable) to visualize and support selection vector modulation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the theoretical framework without objection. Reviewer 3 specifically praises 'the analytic approach adopted in the manuscript' as 'impressive.' The equivalence between definitions and the geometric understanding are treated as valid contributions to the theoretical framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "Networks with high-dimensional connectivity are predicted to have larger proportions of selection vector modulation, with a strong positive correlation (r=0.919) observed between effective connectivity dimension and selection vector modulation in vanilla RNNs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly notes 'the high correlation between the networks' mechanisms and their dimensionality (Fig. 7d) is surprising since differentiating between selection mechanisms is generally a difficult task' and states 'the strength of this result is further corroborated by its consistency across multiple RNN hyperparameters.' This is treated as a strong and robust finding.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59"
+    ],
+    "result": "Single-neuron response kernels provide neural dynamical signatures of selection vector modulation: high effective dimension models exhibit response kernels with peak amplitudes between pulse onset and choice onset, indicating neural dynamics in extra dimensions beyond input and decision variable subspaces.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these findings as part of the novel neural dynamical signatures. The editor states the results 'regarding the dimensionality and neural dynamical signatures of RNNs are convincing.' Reviewer 1 notes these provide 'a promising future avenue for the study of neural recordings in this task.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "The percentage of explained variance (PEV) of extra dynamical modes extracted at the population level serves as a reliable index for quantifying selection vector modulation, with high correlation (r=0.902) to the proportion of selection vector modulation in trained RNNs.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 states 'the correlation between the selection mechanism and the dimensionality of neural dynamics is also high (Fig. 7g), potentially providing a promising future avenue for the study of neural recordings.' The consistency across hyperparameters is noted as strengthening this result.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "The proposed PEV-based index works for trained vanilla RNNs because their major neural activity variance is task-relevant, but may not generalize to biological recordings with task-irrelevant variance, suggesting integrative approaches combining recordings, perturbations, connectivity knowledge, and modeling are required.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 explicitly identifies this limitation: 'the results linking selection vector modulation and dimensionality might not generalize to neural representations where a significant fraction of the variance encodes information unrelated to the task. Therefore, these tools might not be applicable to neural recordings.' The authors acknowledge this limitation, but reviewers express uncertainty about applicability to real neural data.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C29",
+      "C30",
+      "C40"
+    ],
+    "result": "The presence of irrelevant sensory input information in neural state space cannot be used as a reliable indicator for the absence of input modulation, as both input modulation and selection vector modulation models show similar representations of irrelevant information.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is implicitly accepted by reviewers as part of the challenge of distinguishing mechanisms. The editor notes the study addresses 'mechanisms used by recurrent neural networks (RNNs) to perform context-dependent accumulation of evidence' and reviewers do not question this counterintuitive result that supports the difficulty of mechanism differentiation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C63",
+      "C14"
+    ],
+    "result": "The low-rank RNN modeling approach provides well-controlled model complexity and mechanistic transparency compared to 'black-box' vanilla RNN approaches, enabling better understanding of selection mechanisms.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 notes the paper 'draws bridges between two recent important approaches in the study of CDM: circuit-level descriptions of low-rank RNNs, and differentiation across alternative mechanisms.' Reviewer 3 praises the 'mechanistically interpretable recurrent neural networks' approach and the 'very clear identification of the mechanisms.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "The pathway-based understanding may be transferable to other cognitive tasks beyond CDM, and while transient dynamics in extra dimensions are not necessary for the CDM task studied here, they may be required for more complex context-dependent computations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These speculative claims about broader applicability and future directions are not challenged by reviewers. They are treated as reasonable extensions of the framework rather than core findings requiring validation.",
+    "result_type": "MINOR"
+  }
+]

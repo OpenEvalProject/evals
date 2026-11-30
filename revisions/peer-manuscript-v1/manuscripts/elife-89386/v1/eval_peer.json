@@ -1,0 +1,193 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C17",
+      "C18",
+      "C19"
+    ],
+    "result": "The global structural accuracy of AF2 models is substantially better than traditional template-based models for GPCRs, with median RMSDs of 2.9 Å vs. 4.3 Å when comparing all non-hydrogen atoms to experimentally determined structures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge this finding without challenge. Reviewer 1 states 'binding sites are significantly more accurately modeled by AF2 compared to traditional template-based approaches,' and Reviewer 2 notes the work shows AF2 models have 'substantially better' global accuracy, consistent with the authors' claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22",
+      "C35",
+      "C36"
+    ],
+    "result": "AF2 binding pocket structures are typically very accurate, with median RMSD of 1.3 Å compared to 3.3 Å for traditional models. The binding pocket RMSD between AF2 models and experimental structures is comparable to the RMSD between two experimental structures with different ligands bound.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this finding as a key strength. Reviewer 1 notes 'binding sites are significantly more accurately modeled by AF2' and Reviewer 2 acknowledges 'the observation that the accuracy of AF models is similar to that between different holo structures of the same protein is interesting,' affirming the claim without substantive critique.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C37",
+      "C51",
+      "C52"
+    ],
+    "result": "Despite superior binding pocket accuracy, AF2 models yield ligand pose prediction accuracy similar to traditional models (15% vs. 9%, p > 0.5) and much worse than experimentally determined structures (44%). This finding holds across three docking methods (Glide SP, Glide XP, Rosetta).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers unanimously accept this as the central finding. Reviewer 1 states 'this does not translate to greater accuracy in small-molecule docking pose prediction' and calls it an 'important finding.' Reviewer 2 notes 'the main conclusion...is a good reminder' and acknowledges the authors 'very clearly communicated' this result. No reviewer challenges the statistical analysis or conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C58",
+      "C77",
+      "C78"
+    ],
+    "result": "For the same binding pocket RMSD, AF2 models yield lower pose prediction accuracy than experimentally determined structures (statistically significant for RMSD < 1.1 Å), while traditional models and experimental structures with similar pocket accuracy yield similar pose accuracy. RMSD is not a good predictor of pose prediction accuracy for AF2 models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this analysis as novel and insightful. Reviewer 1 describes 'the rigorous analysis of the binding site RMSD and docked ligand pose RMSD is novel to my knowledge and is particularly insightful.' Reviewer 2 notes this addresses 'the question of correlation between binding site RMSD and docking pose prediction accuracy,' though suggests prior work may have touched on this.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C75",
+      "C76"
+    ],
+    "result": "Specific case studies (NK1R with aprepitant, 5HT2A with LSD) demonstrate that despite more accurate binding pockets in AF2 models, docked ligand poses are less accurate than when using experimental structures or even traditional models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 notes the visual examples are clear but requests deeper analysis: 'might leave the reader wanting a more in-depth discussion of which structural elements of the AF models lead to bad docking outcomes.' The reviewer identifies potential issues (e.g., 'clash of the ligand with the slightly displaced tryptophan residue') but notes these are 'not been discussed by the authors,' indicating the examples are accepted but incompletely analyzed.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C33",
+      "C34"
+    ],
+    "result": "Even when excluding cases where experimental structures were determined with similar ligands, experimental structures still yield significantly more accurate pose predictions than AF2 models (p < 0.01).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this control analysis. The statistical rigor is implicitly accepted as part of the overall methodology that Reviewer 1 describes as 'careful, rigorous' and 'thoughtful.' No concerns are raised about this specific finding.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C39",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69"
+    ],
+    "result": "The study design focused on 18 GPCRs (54 structures) for which no experimental structure was available before AF2's training cutoff date (April 30, 2018), using AF2 models and traditional GPCRdb models that excluded templates after this date, with a 40% sequence identity threshold for traditional models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 questions the methodological choices, noting 'the use of a time limit seems less preferable than the approach taken in Ref. 1 of discarding templates above a sequence identity cutoff' and requests the authors 'discuss in more detail whether these modeling choices could change anything in their conclusions.' This indicates acceptance of the design but uncertainty about whether alternative approaches might yield different results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44"
+    ],
+    "result": "The study's focus on GPCRs is justified by their diversity and importance (35% of FDA-approved drugs, roughly half of drug discovery projects), and conclusions likely apply to many non-GPCR drug targets due to the diversity of GPCR binding pockets.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the GPCR focus and generalizability argument. Reviewer 1 notes 'the authors focus only on GPCRs for reasons they state but make a good argument as to why the conclusions are likely to extend to other protein classes.' The editor states 'the conclusions are likely to apply also to other proteins.' No substantive concerns are raised about this limitation.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49"
+    ],
+    "result": "The study did not limit ligands to specific GPCR activation states, justified because many drug targets lack well-defined activation states, the preferred state may be unknown in practice, and AF2 does not produce activation-state-specific models by default.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raises concerns about the 'apo problem,' noting 'the authors should discuss the commonly brought up problem of AlphaFold generating more apo-like structures' and questions whether rigid docking is appropriate. The reviewer cites prior work showing flexible docking improves AF2 performance, suggesting the study's methodological choice may underestimate AF2's utility. This indicates the result is accepted but with significant caveats.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C50"
+    ],
+    "result": "Results are consistent across three docking methods: Glide SP, Glide XP, and Rosetta docking.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 1 explicitly praises this as a strength: 'the fact that they use three state-of-the-art ligand docking methods is a strength of the work; many studies use just one.' No concerns are raised about the consistency of results across methods.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "Despite limitations for pose prediction, AF2 models will prove valuable for drug discovery because they are readily available for download, require no expertise to generate, and may be the only option when no structural template exists.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this practical assessment. The discussion of AF2's accessibility and utility in specific scenarios is implicitly accepted as reasonable speculation about future applications, consistent with the overall balanced tone reviewers appreciate.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C59",
+      "C61"
+    ],
+    "result": "Future methods might be designed to maximize utility for ligand-binding prediction rather than structural accuracy, and docking methods might be redesigned to perform better with computationally predicted models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly calls for this: 'Further work, understanding the structural objectives/metrics that should be placed on future AlphaFold-like models for better pose prediction performance, would greatly expand the practicality of the observations made here.' This indicates the suggestion is well-received and aligned with reviewer expectations.",
+    "result_type": "MINOR"
+  }
+]

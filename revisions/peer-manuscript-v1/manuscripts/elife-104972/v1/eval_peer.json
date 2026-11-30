@@ -1,0 +1,158 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C21",
+      "C22",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "The authors analyzed experimental data from López-Cruz et al. (2019) and found that only about half of C. elegans worms exhibited an abrupt local-to-global search transition, while the other half showed no discernible change or multiple switches. The classification of worms as 'deciders' versus 'non-deciders' was subjective, and the distributions of slope differences and transition times were continuous with no clear boundary between the two groups.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledged this observation as a key feature of the empirical data. Reviewer 1 explicitly noted 'A prominent feature of the empirical data is that 50% of the worms exhibit a single (apparent) state change and the rest show either no state changes or multiple state changes,' treating this as an established finding that the model should address.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C18",
+      "C40",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "The authors developed a stochastic model using the Gillespie algorithm that samples from a decaying reorientation rate distribution. This model reproduced both abrupt and gradual changes in reorientation behavior without requiring behavioral state switches or evidence accumulation. The model was parameterized only to match average population behavior, yet it spontaneously generated sudden transitions due to stochastic sampling.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers affirmed this core finding. The editor stated the authors 'provide convincing evidence that this transition...can instead be described as a process whose parameters are smoothly modulated within a single state.' Reviewer 1 noted 'This is a strong argument that apparent state changes can arise as an epiphenomenon of stochastic processes' and that 'The authors have made a convincing case.' Reviewer 2 acknowledged the model 'performs well, and matches the data.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C38",
+      "C39",
+      "C41"
+    ],
+    "result": "The in silico model generated reorientation curves that produced both single-transition and multi/absent transition patterns, matching the diversity observed experimentally. The distribution of linear regression parameters (slope differences and transition times) from the model was comparable to experimental data, demonstrating a continuum of switching to non-switching behavior.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers acknowledged the model matched data qualitatively, Reviewer 1 raised a critical question: 'Does the model reproduce these proportions?' regarding the 50% split between deciders and non-deciders. This question was explicitly noted as 'not addressed,' indicating uncertainty about whether the model quantitatively captures this key feature of the empirical distribution.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66"
+    ],
+    "result": "The authors tested model sensitivity to the initial value of M (M0 = 1000, 100, 10, or 1). Non-binary models (M0 ≥ 10) all reproduced average reorientation decay and produced comparable distributions of transition parameters. However, the binary model (M0 = 1) produced distinctly bimodal distributions that were significantly more dissimilar to experimental data by Jensen-Shannon divergence, supporting that a continuous decline in reorientation rate is more consistent with observations than a discrete two-state change.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not explicitly critique this analysis. The editor's statement that the model describes 'a process whose parameters are smoothly modulated within a single state' implicitly supports the conclusion that continuous (non-binary) models better fit the data. The lack of reviewer objection to this methodological test suggests acceptance of this supporting result.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C73",
+      "C74",
+      "C78",
+      "C83",
+      "C91",
+      "C98",
+      "C101"
+    ],
+    "result": "The authors interpret the decay parameter M as representing a memory timescale of the last food encounter (~10 min half-life) and suggest it is a phenomenological manifestation of multiple decaying biological factors, potentially including sensory neuron activity, AIA/ADE neuronal sensitivity, glutamate signaling, dopamine release, and neuropeptides.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 explicitly raised concerns about the biological interpretation: 'There is no obvious candidate for the neuronal basis of the decaying factor M' and noted that 'The absence of a plausible neuronal correlate of M weakens the case for the model.' Reviewer 2 similarly questioned 'what insight the model provides' and noted 'it is unclear how this model provides such a connection' to testable mechanisms, stating the authors 'provide possible roadmaps, but where they lead and how to relate that back to testable mechanistic studies remains unclear.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C81",
+      "C82",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C89",
+      "C90",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "The authors discuss neuronal mechanisms from López-Cruz et al. (2019), noting that AIA and ADE neurons redundantly suppress reorientations through glutamatergic signaling via MGL-1 receptors. They propose that both sensory neuron activity and AIA/ADE sensitivity to sensory input decay over time, though the molecular basis is complicated by observations that glutamatergic input is not essential and that depolarizing sensory neurons after 30 min starvation cannot rescue reorientation rates.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 noted the authors 'speculate that decreasing sensory neuron activity might be the correlate of M but then provide contradictory evidence that seems to undermine that hypothesis.' This indicates the reviewers found the mechanistic discussion internally inconsistent and not well-supported, contributing to uncertainty about how M maps onto biological mechanisms.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46"
+    ],
+    "result": "The authors observed that the experimental transition time distribution was shifted slightly earlier compared to the model and attributed this to potential pheromone effects from tracking 10-15 animals together, which could increase initial reorientation rates and delay the observed decay.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge this explanation for the discrepancy between model and experimental data. The lack of critique suggests implicit acceptance of this methodological caveat, though it was not explicitly discussed by reviewers.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "result": "The authors used the Gillespie algorithm to model individual worm behavior by stochastically sampling from time-interval distributions defined by a decaying reorientation rate. Parameters were fit to average experimental data from 1,631 worms, and initial M values were assigned by randomly drawing from observed experimental initial rates to account for variance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 2 raised a fundamental concern about the modeling framework: 'the distribution being sampled from is the exponential decay function of the reorientation rate. That the model performs well, and matches the data is commendable, but it is unclear how that could not be the case if the underlying function generating the distribution was fit to the data.' This suggests the reviewer questions whether the model provides genuine explanatory power beyond fitting the data it was designed to match.",
+    "result_type": "MAJOR"
+  }
+]

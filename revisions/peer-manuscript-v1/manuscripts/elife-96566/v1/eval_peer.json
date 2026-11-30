@@ -1,0 +1,172 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C3",
+      "C23",
+      "C32",
+      "C33",
+      "C34"
+    ],
+    "result": "Reshaped RP models, which optimize the random projection coefficients (a_ij) rather than the Lagrange multipliers (λ_i), outperform standard RP models for low numbers of projections. These models achieve higher accuracy with fewer projections, lower firing rates in intermediate neurons, and lower correlations between projections compared to both RP and backpropagation models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this finding, noting that 'the reshaped RP model achieved higher performance in explaining the statistics of the spiking activity of cortical neurons with more efficient representations (=lower firing rate).' The reviewers discuss alternative interpretations regarding the mechanism (pruning vs. parameter space exploration) but do not challenge the core finding of improved performance and efficiency.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C24",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C60"
+    ],
+    "result": "Incorporating homeostatic synaptic normalization (fixing total incoming synaptic weights) during reshaping results in models that are more accurate and efficient than both standard RP models and bounded synaptic weight models. Homeostatic models outperform bounded models across a wide range of synaptic budgets, show lower firing rates and correlations, and optimize network efficiency in scenarios of limited resources.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support this finding, stating that 'synaptic homeostatic normalization in the reshaped RP model yields even more efficient representations without impairing the fitting performance.' They note this demonstrates 'the relationship between synaptic homeostasis, neural representations, and computational accuracy' and consider it an important contribution to biologically plausible theory.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C5",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C62"
+    ],
+    "result": "Reshaped RP models with synaptic normalization exhibit homeostatic regulation of firing rates: different normalization values lead to different initial firing rates, but after reshaping, projection neurons converge to similar average firing rate values. The distribution of firing rates becomes narrower with tighter normalization, and reshaping with normalization implies smaller changes during the learning process.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this homeostatic effect, noting that 'λ regulates the average firing rate' and discussing the interaction between firing-rate level homeostasis (regulated by λ) and synaptic level homeostasis (regulated by φ). They interpret the results as demonstrating homeostatic mechanisms at multiple levels, supporting the authors' claims about firing rate regulation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C65"
+    ],
+    "result": "When tested on synthetic data with known connectivity, homeostatic reshaped models using true connectivity and random sparse connectivity performed very similarly, both outperforming fully connected models except at very high synaptic budgets. This demonstrates robustness to the specific connectivity pattern used and suggests no need for precise circuit wiring.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings about connectivity robustness. They note the work 'suggests the advantage of the sparse connectivity structure over the fully connected model for modeling spiking statistics' and acknowledge this as supporting biological plausibility. The lack of critical commentary on these results indicates implicit acceptance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C58",
+      "C61"
+    ],
+    "result": "Different homeostatic mechanisms (normalizing incoming synapses, outgoing synapses, or total circuit synaptic weight) result in surprisingly similar performance in terms of likelihood, firing rates, and correlations, though they produce different reshaped projections with different rotation angles. All three variants show similar minimal mean rotation angles at the same synaptic cost value.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these findings about different homeostatic mechanisms. The authors' interpretation that this 'suggests a possible universal role for homeostatic mechanisms in computation' is presented without reviewer challenge, indicating acceptance of both the empirical results and their interpretation regarding universality.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C31"
+    ],
+    "result": "Sigmoid RP models outperform step (Heaviside) RP models when using the same set of initial random projections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this methodological finding. It is presented as a preliminary comparison that establishes the sigmoid nonlinearity as superior for subsequent analyses. The lack of reviewer commentary indicates acceptance of this technical result.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C35"
+    ],
+    "result": "Optimizing projection thresholds (θ_i) in addition to reshaping has only a small effect on model performance, firing rates, and correlations for both reshaped RP and backpropagation models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this finding. It is presented as a control analysis showing that threshold optimization is not a critical factor, and the absence of reviewer critique indicates acceptance of this negative result.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C37"
+    ],
+    "result": "For models with large numbers of projections, low values of λ result in better performance than models with high values, opposite to the relationship observed for models with small numbers of projections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers discuss the role of λ extensively, noting it 'regulates the average firing rate' and interpreting results as showing interaction between λ and synaptic constraints. However, they present alternative interpretations of the λ effects and note that 'practically we are most interested in the regime where the model performs best (λ = 2.0),' suggesting the specific claim about large projection numbers may be less critical than the overall interaction effects.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C54",
+      "C55"
+    ],
+    "result": "Different synaptic budgets have different optimal in-degrees for homeostatic reshaped RP models, with optimal in-degree growing with total synaptic budget. When measuring efficiency by synaptic cost per connection, curves for different total synaptic costs coincide at a similar peak value, suggesting an optimal ratio between total resources and number of synapses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these findings about optimal sparsity and resource allocation. The results are presented as part of the broader demonstration of efficiency optimization, and the lack of critical commentary indicates acceptance.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C6"
+    ],
+    "result": "Sparse homeostatic reshaped RP models outperform fully connected neural network models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this finding, noting the work 'suggests the advantage of the sparse connectivity structure over the fully connected model.' This is treated as part of the broader demonstration of biological constraints improving performance rather than as a standalone major finding.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C7",
+      "C63",
+      "C64",
+      "C66"
+    ],
+    "result": "The findings suggest a dual functional role of synaptic normalization: maintaining homeostasis while optimizing network performance and efficiency. The biological plausibility is supported by the shallow circuit architecture (avoiding multi-layer backpropagation), locality of the reshaping process, and robustness to connectivity and homeostatic mechanism choice. The homeostatic mechanism functions as a form of 'hard' L1 regularization on the sum of weights.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm this interpretation, stating the work 'convincingly implemented the statistical inference of input likelihood in a simple neural circuit, demonstrating the relationship between synaptic homeostasis, neural representations, and computational accuracy.' They characterize this as 'an important contribution to the development of a biologically plausible theory' without challenging the dual role interpretation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C67"
+    ],
+    "result": "Homeostatic normalization may be beneficial for artificial neural network architectures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "This is presented as a hypothesis by the authors ('We, therefore, hypothesize...') and reviewers do not comment on it. As a speculative claim about future applications rather than a demonstrated result, it remains uncertain whether this would hold in practice.",
+    "result_type": "MINOR"
+  }
+]

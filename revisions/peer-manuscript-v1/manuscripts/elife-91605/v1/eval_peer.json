@@ -1,0 +1,220 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C23",
+      "C24",
+      "C27",
+      "C60",
+      "C92"
+    ],
+    "result": "CHO demonstrates superior specificity and accuracy compared to conventional methods (FOOOF, OEvent, SPRiNT) in detecting the fundamental frequency of non-sinusoidal neural oscillations in simulation studies. CHO outperformed these methods particularly in specificity, with SPRiNT showing specificity below 0.3 compared to CHO's robust performance across SNR ranges.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All three reviewers affirm the method's validation and performance. The editor states the study 'provides convincing evidence for the accuracy of the method.' Reviewer 1 notes 'the synthetic data are well-designed' and the validation demonstrates 'CHO's robustness.' Reviewer 2 states 'the algorithm is extensively validated using synthetic (simulated) data' and calls the validation 'a particular strength.' No reviewer challenges the simulation results or specificity claims.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C26",
+      "C97",
+      "C98",
+      "C99"
+    ],
+    "result": "CHO exhibits lower sensitivity than existing methods, particularly in low-SNR environments, but at physiologically relevant SNR levels (-7 dB for EEG, -6 dB for ECoG), CHO's sensitivity is comparable to SPRiNT and can detect 50-60% of true oscillations. CHO favors specificity over sensitivity when SNR is low.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewer 2 explicitly acknowledges this limitation, stating 'A weakness is that the algorithm seems to be quite conservative in identifying oscillatory activity which may render it only useful for analyzing very strong oscillatory signals (i.e. alpha), but less suitable for weaker oscillatory signals (i.e. gamma).' The authors transparently report this trade-off, and reviewers accept it as a documented characteristic rather than a fatal flaw.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C28",
+      "C88"
+    ],
+    "result": "CHO outperformed the OEvent method in specificity but not sensitivity for detecting the onset and offset of oscillations in simulation studies.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This finding is presented in Figure 4E-G and is part of the comprehensive validation that reviewers praised. The editor notes 'extensive validation' and Reviewer 2 states the 'broad validation' is 'a particular strength.' No reviewer questions the onset/offset detection results.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35"
+    ],
+    "result": "In ECoG recordings during an auditory reaction-time task, CHO detected alpha oscillations in both temporal and motor cortex but only detected beta oscillations in motor cortex, while FOOOF detected both alpha and beta in both regions. This pattern was consistent across subjects, with CHO showing significantly lower beta detection rates than FOOOF in temporal areas (p<0.05 after Bonferroni correction), suggesting FOOOF's beta detections in temporal cortex may represent harmonics of alpha.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the empirical validation across multiple recording modalities. The editor states the study uses 'various empirical data' providing 'convincing evidence.' Reviewer 1 notes 'using both non-invasive and invasive signals exposes CHO to conditions which may differ in the extent and quality of harmonic signal structure.' The interpretation that FOOOF detects harmonics is consistent with the method's stated purpose and is not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43"
+    ],
+    "result": "In EEG recordings, CHO found more focal visual alpha and pre-motor beta oscillations compared to FOOOF, which found alpha in mid-frontal and visual areas and beta throughout the scalp. CHO exhibited lower entropy values (3.82 for alpha, 4.05 for beta) than FOOOF (4.15 for both), suggesting CHO offers more region-specific oscillation detection.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The EEG validation is part of the multimodal validation praised by reviewers. Reviewer 1 specifically mentions 'multimodal recordings at multiple scales' as demonstrating robustness. Reviewer 2 notes validation using 'scalp EEG' as a strength. The entropy analysis and interpretation of more focal detection are not questioned by reviewers.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C89"
+    ],
+    "result": "CHO successfully detected the temporal dynamics of 7 Hz oscillations in auditory cortex during an auditory reaction-time task, revealing that oscillations de-synchronized at 250 ms post-stimulus (300 ms offset peak) and re-synchronized at 900 ms post-stimulus (950 ms onset peak), demonstrating suspension during stimulus processing and reemergence after behavioral response.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This temporal dynamics analysis demonstrates CHO's capability to detect onset/offset timing, which is part of the method's core contribution. Reviewer 1 notes the paper 'puts important emphasis on the 'identity' question of oscillatory identification' including 'time (length, and relative to task or rest).' The temporal precision results are not challenged and align with the method's stated objectives.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C91"
+    ],
+    "result": "CHO revealed region-specific fundamental frequencies and durations of oscillations: 11 Hz (450 ms) in auditory cortex, 7 Hz (450 ms) in motor cortex with more beta activity than auditory cortex, 17 Hz beta in Broca's area, and 8 Hz (450 ms) in hippocampus. CHO showed more specific results in hippocampus with less alpha-beta overlap and minimal low gamma detection compared to FOOOF.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The SEEG and region-specific findings are part of the comprehensive validation. Reviewer 2 specifically mentions 'stereotactic EEG in various locations and paradigms' as a validation strength. Reviewer 1 notes the use of 'multimodal recordings at multiple scales' and mentions 'hippocampal bursts' as a potential use case. The regional characterization is not questioned.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "CHO implements three principle criteria for detecting neural oscillations: (1) oscillations must be present as peaks over 1/f noise in time and frequency domains, (2) oscillations must exhibit at least 2 full cycles to distinguish from EPs/ERPs, and (3) oscillations must share the same periodicity as their autocorrelation to identify fundamental frequency. These criteria are supported by neuroscience literature and are essential for rejecting harmonic oscillations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises substantive concerns about the criteria's assumptions: 'The criteria that the authors use for neural oscillations embody some operating assumptions underlying their characteristics... The extent to which these assumptions hold in all circumstances should be investigated.' Specifically, Reviewer 1 questions whether 'the notion of consistent auto-correlation breaks down in scenarios where instantaneous frequency fluctuates significantly at the scale of a few cycles' and whether the method can 'capture complexes that manoeuvre across peak frequencies.' While reviewers acknowledge the method works well for the tested cases, they express uncertainty about generalizability.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C15",
+      "C16",
+      "C17"
+    ],
+    "result": "CHO combines autocorrelation with an improved version of the OEvent method, replacing OEvent's empirical threshold with a parametric threshold based on 1/f noise estimation and adding rejection of oscillations with fewer than 2 cycles to exclude EPs/ERPs and spike artifacts.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The methodological approach is accepted by reviewers. The editor notes the study 'builds on previous toolboxes' and introduces 'an important advancement.' Reviewer 1 states 'the authors implement an underexplored approach, using the auto-correlation structure to identify the characteristic frequency' and that 'combining this strategy with existing time-frequency tools' addresses challenges. The specific improvements to OEvent are not questioned.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "Even for sinusoidal oscillations without asymmetry, CHO outperforms existing methods in specificity, with sensitivity increasing with SNR. Existing methods are susceptible to noise resulting in detection of spurious oscillations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This is part of the simulation validation (Figure 4—figure supplement 2) that reviewers praised. The finding that CHO maintains high specificity even for sinusoidal signals strengthens the method's general applicability. Reviewer 2's concern about conservativeness acknowledges this trade-off but does not challenge the specificity findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C74",
+      "C75",
+      "C77",
+      "C79"
+    ],
+    "result": "Beta oscillations detected by conventional methods in auditory cortex are likely harmonics of alpha oscillations, and low gamma oscillations in pre-motor areas are harmonics of beta oscillations. Harmonics can occur in any brain area and frequency band because neural oscillations are inherently non-sinusoidal.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This interpretation is central to the paper's contribution and is accepted by reviewers. The editor states the method 'refines the accuracy of identifying non-sinusoidal neural oscillations.' Reviewer 2 notes the method addresses 'distinguishing real from spurious oscillatory activity due to non-sinusoidal waveshapes' which 'has plagued the field for quite a long time.' The harmonic interpretation is the logical consequence of CHO's design and is not challenged.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C105",
+      "C106",
+      "C107",
+      "C108"
+    ],
+    "result": "CHO's sensitivity could potentially be improved through various methodological enhancements including spatial averaging, wavelet transforms, state-space models, empirical mode decomposition, or Gabor transforms, though the current Hilbert transform implementation showed no significant differences from other time-frequency methods during development.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises concerns about methodological choices: 'This method appears to lack the implementation of statistical inferential techniques for estimating and interpreting auto-correlation and spectral structure' and suggests 'a more statistically principled approach might estimate harmonic structure in the presence of noise in a unified manner.' While the authors propose potential improvements, Reviewer 1's critique suggests the current implementation may have fundamental limitations that these incremental improvements might not fully address.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C109",
+      "C110",
+      "C111"
+    ],
+    "result": "CHO cannot distinguish between oscillations that have the same fundamental frequency but differ in their non-sinusoidal properties, as the study's objective was to identify fundamental frequency rather than assess harmonic structure.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "This limitation is transparently acknowledged by the authors and accepted by reviewers as outside the current scope. Reviewer 1 notes 'the paper puts important emphasis on the 'identity' question' and acknowledges 'more tools that claim to further characterize oscillations by their defining/identifying traits are needed.' The limitation is framed as a direction for future work rather than a flaw in the current contribution.",
+    "result_type": "MINOR"
+  }
+]

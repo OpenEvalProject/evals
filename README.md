@@ -2,6 +2,9 @@
 
 This repository contains the full eLife corpus processed with OpenEval, along with the code used to process the entire corpus.
 
+For the revised paper's peer-review results for 2,210 manuscripts, use the
+[manuscript-conditioned benchmark](revisions/peer-manuscript-v1/README.md).
+
 ## Overview
 
 This repo processes 16,000+ eLife manuscripts through the complete OpenEval workflow:

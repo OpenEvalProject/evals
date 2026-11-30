@@ -1,0 +1,156 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "result": "The evolutionary algorithm with constraints (requiring inhibitory AIY-AIZ connections) produced a network model with a chemotaxis index (CI) of 0.877, slightly higher than the unconstrained model (CI = 0.855). The constrained model exhibited inhibitory ASER-AIY synaptic connections, while the unconstrained model showed excitatory ASER-AIY connections.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers describe these findings as 'solid' and note that the model 'successfully' demonstrates the optimization results. The editor states the work 'demonstrates the possibility of a transition between excitatory and inhibitory signaling at the ASER-AIY synapse,' implicitly accepting the computational optimization results.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C23",
+      "C24",
+      "C33"
+    ],
+    "result": "The constrained model reproduced the experimentally observed synchronization of ASER and AIZ activation in response to decreased salt concentration, while the unconstrained model showed opposite (hyperpolarization) patterns. The inhibitory ASER-AIY connections are essential for this synchronization when AIY-AIZ connections are inhibitory.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm that the model 'successfully replicates some behaviors observed in previous experiments' and the editor notes the findings are 'solid.' The reproduction of experimental neuronal activity patterns is treated as a key validation of the model.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C25",
+      "C26"
+    ],
+    "result": "The model worm exhibits klinotaxis by continuously turning toward higher salt concentrations based on sensing the concentration gradient normal to its travel direction, as demonstrated by positive correlations between curving rate and both bearing and normal gradient.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers describe the model as successfully demonstrating 'memory-based chemotaxis' and note the work 'demonstrates how a single neuron, ASER, can change its signaling behavior' to enable navigation. The klinotaxis mechanism is accepted as part of the model's successful replication of behavior.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C27",
+      "C28",
+      "C34",
+      "C35",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "The authors propose a mechanism where salt concentration memory is encoded as basal glutamate release from ASER and decoded by differential sensitivity of GLC-3 (inhibitory) and MGL-1 (excitatory) receptors on AIY. When basal glutamate is high (Ccult > Ctest), GLC-3 mediates inhibitory transmission; when low (Ccult < Ctest), MGL-1 mediates excitatory transmission via Ca2+ release.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The reviewer explicitly states 'some key assumptions of the work still need to be verified by biological validation of further experiments,' indicating that while the mechanistic proposal is theoretically sound, it requires experimental confirmation. The editor describes these as 'solid findings' but frames them as a 'proposal' rather than established fact.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C30"
+    ],
+    "result": "The model with excitatory ASER-AIY connections (replacing inhibitory connections in the optimized model) reproduced salt preference behavior of worms cultivated at lower salt concentration than the current environment (Ccult < Ctest), matching experimental observations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers note the model 'successfully replicates some behaviors observed in previous experiments' and the anonymous reviewer states the work 'demonstrates how a single neuron, ASER, can change its signaling behavior in response to different salt conditions' to enable bidirectional navigation. The consistency with experimental data (Figure 5d) is implicitly accepted.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C31",
+      "C32",
+      "C38"
+    ],
+    "result": "Inhibition of SMB motor neuron activity (by reducing synaptic connections or bias terms) suppressed salt preference behavior in the model, consistent with experimental observations. This demonstrates that worms can switch between dwelling and dispersing behaviors by modulating only the downstream motor neurons depending on food availability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the model 'successfully replicates some behaviors observed in previous experiments.' The consistency between model predictions (Figure 6b) and experimental data (Figure 6a) regarding SMB inhibition effects is accepted without challenge.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C36",
+      "C37"
+    ],
+    "result": "The circuit downstream of ASE functions as a modular unit responsible for salt klinotaxis, allowing simple and efficient bidirectional regulation of salt preference through synaptic plasticity at the ASER-AIY synapse while downstream neurons remain unchanged.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor describes the work as offering 'a proposal for how synaptic plasticity plays a role in sensorimotor navigation,' and reviewers note the 'key novelty and strength' is demonstrating 'synaptic plasticity in a minimal neural circuit that is sufficient to replicate memory-based chemotaxis.' The modular organization is implicitly accepted as part of the model's explanatory framework.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C39",
+      "C40"
+    ],
+    "result": "The regulatory mechanism where motor responses to sensory inputs depend on the phase of motor oscillation appears to be a convergent solution for taxis and navigation across species, with analogous mechanisms observed in Drosophila larvae chemotaxis and zebrafish phototaxis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this comparative claim, and the editor notes the findings 'will be of interest to worm biologists and theoretical neuroscientists,' suggesting acceptance of the broader implications. The claim is supported by citations to other species and fits within the accepted framework of the model.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "Background claims about C. elegans neurobiology, including the 302-neuron connectome, ASE sensory neurons' roles and asymmetry, behavioral strategies (klinokinesis and klinotaxis), memory-dependent salt preference, AIB bidirectional responses, AIY-AIZ inhibitory connections, glutamate receptor properties, and the derivation of the minimal circuit model.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "These are established background facts cited from prior literature that reviewers do not question. They form the foundation for the current study and are treated as accepted knowledge throughout the review process.",
+    "result_type": "MINOR"
+  }
+]

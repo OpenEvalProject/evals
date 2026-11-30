@@ -1,0 +1,125 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C2",
+      "C3",
+      "C15",
+      "C18",
+      "C19"
+    ],
+    "result": "The DGA modifies the traditional Gillespie algorithm by approximating discontinuous operations (reaction selection and state updates) with smooth, differentiable functions (sigmoid and Gaussian), enabling gradient calculation via backpropagation and integration with automatic differentiation libraries like PyTorch.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers explicitly affirm the core methodological innovation. Reviewer 1 states the DGA 'approximates the exact Gillespie algorithm using smooth functions yielding a suitable approximate differentiable stochastic system.' Reviewer 2 notes 'the authors present a differentiable version...by approximating two discontinuous steps...with continuous functions.' Reviewer 3 confirms 'replacing discontinuous operations...with smooth, differentiable approximations using sigmoid and Gaussian functions.' The concept and algorithm design are described as 'convincing and innovative' by the editor.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C33",
+      "C34",
+      "C37",
+      "C40",
+      "C41",
+      "C86"
+    ],
+    "result": "The DGA is no longer exact and introduces approximation errors, particularly in capturing distribution tails and rare events, because the sigmoid approximation significantly impacts low-probability reaction selection processes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly acknowledge these limitations. Reviewer 1 notes 'the DGA also fails to accurately capture the tails of the underlying PDF' and that 'it was less accurate at capturing information about the tails of distributions.' Reviewer 2 states 'DGA deviates notably from ground-truth both in the simulated mRNA distributions (Figure 2A) and in the ON/OFF state occupancy (Figure 2C).' Reviewer 3 confirms the method 'was less accurate at capturing information about the distribution's tails.' The authors' acknowledgment of limitations is praised as being 'open and explicit.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C38",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C85"
+    ],
+    "result": "Despite approximation errors, the DGA accurately replicates steady-state mRNA distributions from exact Gillespie simulations, with only 0.3% deviation in entropy-normalized divergence, and captures gradient information well enough for effective gradient-based optimization.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the DGA's accuracy for steady-state properties. Reviewer 1 states 'the DGA is benchmarked by accurately reproducing the results of the exact Gillespie algorithm' and 'accurately captured the moments of the steady-state distribution and other major qualitative features.' Reviewer 3 confirms 'the DGA accurately captured the moments of the steady-state distribution.' However, Reviewer 2 expresses concern about 'substantial inference errors' in Figure 5A and questions whether 'the inference algorithm...reliably find[s] the global minimum,' indicating some uncertainty about optimization robustness.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C4",
+      "C6",
+      "C58",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "C72",
+      "C87",
+      "C88"
+    ],
+    "result": "The DGA successfully learns kinetic parameters from both synthetic data and experimental mRNA expression measurements from E. coli promoters (lacUD5 and 5DL1), with predictions for r/γ agreeing remarkably well with ground truth measurements, though Fano factor predictions show 25-28% error.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the parameter estimation capability but raise significant concerns. Reviewer 1 states the authors 'show how the DGA can be used for estimating kinetic parameters of both simulated and real noisy experimental data.' However, Reviewer 2 critically notes 'substantial inference errors' even in non-degenerate cases (Figure 5A) and states 'the authors' present approach for parameter inference and error calculation does not seem to be reliable' because 'the inference algorithm does not reliably find the global minimum.' Reviewer 2 also points out that 'analytic solutions exist for both of the systems they select for examples,' questioning the practical necessity of DGA in these contexts.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "When all three parameters (k_on^R, r, γ) are unknown, the loss function exhibits flat 'sloppy' directions where multiple parameter sets minimize the loss equally well, reflecting weak dependence of mean and standard deviation on kinetic parameters.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept this finding through their discussion of parameter degeneracy. Reviewer 2 acknowledges 'the exploration of pairwise parameter dependencies in different network architectures provides an interesting window into the design constraints' and notes the loss function flatness issues. The observation about parameter sloppiness is treated as a legitimate finding about the system's identifiability rather than a failure of the method.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C5",
+      "C7",
+      "C73",
+      "C75",
+      "C81",
+      "C82",
+      "C89"
+    ],
+    "result": "The DGA can design nonequilibrium four-state promoter architectures with desired input-output relationships, achieving sharper response curves by consuming more energy, consistent with nonequilibrium design principles for engineering sharp responses.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers acknowledge the design capability but raise concerns about interpretation and practical utility. Reviewer 2 expresses specific concern about Figure 8D results, stating 'both solutions...fall below this limit, which means that they have sharpness levels that could have been achieved with no energy expenditure,' suggesting potential misinterpretation of the energy-sharpness relationship. Reviewer 2 also notes 'analytic solutions exist for both of the systems they select for examples...there would be no need for DGA in these contexts.' Reviewer 3 confirms 'the DGA could learn parameters that produced a sharper response curve' but the concerns about correctness and practical necessity remain unresolved.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "C97"
+    ],
+    "result": "Important open questions remain about extending the DGA to dynamical trajectories, rare events, spatial systems, and more complex applications beyond steady-state gene expression, with potential challenges in computational scalability and numerical stability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly call for these extensions and acknowledge current limitations. Reviewer 1 states 'it would have been useful to have a brief discussion...of what can be achieved with the DGA and is totally beyond the reach of the Gillespie algorithm' and requests 'a more comprehensive and quantitative analysis of the limitations...for rare events, and how it might be used for stochastic spatial systems.' Reviewer 2 emphasizes the need to 'demonstrate that DGA inference works in the kinds of complex biochemical networks where it would actually be of legitimate use.' Reviewer 3 notes 'the study primarily focuses on analysing the steady-state properties' as a weakness.",
+    "result_type": "MINOR"
+  }
+]

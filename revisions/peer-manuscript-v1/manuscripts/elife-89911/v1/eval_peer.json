@@ -1,0 +1,123 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C8",
+      "C9",
+      "C42",
+      "C44",
+      "C47",
+      "C48",
+      "C61"
+    ],
+    "result": "The combination of grid cell code and DPP-A enables strong out-of-distribution (OOD) generalization on analogy tasks across both translation and scaling transformations when integrated with LSTM and transformer architectures. DPP-A achieves nearly perfect accuracy on all test regions, substantially outperforming comparison models including TCN, dropout, and L1 regularization, with improvements of up to 70% in average test accuracy for scaling tasks.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Both reviewers explicitly affirm this core finding. The editor states the work 'demonstrates out-of-distribution generalization using a grid cell coding scheme combined with an attentional mechanism' and that 'simulations provide compelling evidence that the model can improve generalization performance for analogies.' The anonymous reviewer confirms 'the authors present simulations results demonstrating this model can perform out-of-distribution generalisation to input translations and re-scaling, whereas other models fail' and notes 'I don't have any issues with the technical details.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C49",
+      "C50",
+      "C51",
+      "C54",
+      "C55"
+    ],
+    "result": "DPP-A combined with grid cell code achieves strong OOD generalization on arithmetic tasks, with nearly perfect performance for addition and 65% accuracy for multiplication using LSTM, significantly outperforming all comparison models (which achieved under 20% accuracy). With transformers, DPP-A shows nearly perfect performance for addition and approximately 40% better performance than without DPP-A on multiplication.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly states that 'simulations provide compelling evidence that the model can improve generalization performance for analogies, addition, and multiplication.' The anonymous reviewer confirms the model's success on 'the tasks of analogies, addition, and multiplication' and notes no technical issues with the results. Both reviewers accept these findings without challenge.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C43",
+      "C45",
+      "C46",
+      "C59",
+      "C60"
+    ],
+    "result": "Grid cell code alone, without DPP-A or with standard attention mechanisms, is insufficient for OOD generalization. Using all grid cell code without DPP-A led to poor performance and overfitting, and transformers with standard self-attention (no DPP-A) performed poorly on test regions. Standard regularization approaches (dropout, L1 regularization) offer only modest gains compared to DPP-A.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The anonymous reviewer explicitly acknowledges 'that there are some underlying representational bases, like grid cells, that when combined with a domain adaptation mechanism, like DPP-A, can facilitate out-of-generalisation,' implicitly accepting that grid cells alone are insufficient. The editor's statement that the work demonstrates how the combination achieves generalization also implies acceptance of the necessity of both components. Neither reviewer challenges these comparative findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "result": "Higher-frequency grid cell embeddings exhibit greater variance and lower correlations than lower-frequency embeddings over training data. The determinant of the covariance matrix is maximized when variances are high and correlations are low, allowing higher-frequency embeddings to more efficiently cover the representational space and capture relational structure across training and test distributions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The anonymous reviewer states 'the authors utilise grid cell codes, which are multi-scale as well as translationally invariant due to their periodicity' and confirms 'DPP-A which is, in this context, a mechanism of adapting to input scale changes,' indicating acceptance of the mathematical properties and their role in the mechanism. Neither reviewer questions these technical details about grid cell properties.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C56",
+      "C57",
+      "C58"
+    ],
+    "result": "Ablation studies demonstrate that grid cell code substantially outperforms alternative embeddings (one-hot and smoothed one-hot encodings) for OOD generalization. Grid cell code achieves nearly 25-30% higher accuracy on test regions compared to these alternatives, which perform near chance levels, even when alternative embeddings are passed through learned encoders.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The anonymous reviewer notes 'the paper nicely demonstrates how neural codes can be transformed into a common representational space so that analogies, and presumably other useful tasks/computations, can be performed,' implicitly accepting the superiority of grid cell representations. Neither reviewer challenges the ablation study results, and the editor's overall positive assessment encompasses these supporting findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C52"
+    ],
+    "result": "Grid cell embeddings obtained after the first step of the DPP-A algorithm are not able to fully preserve relational structure for multiplication problems on test regions, though they still afford superior OOD generalization capacity compared to other models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor explicitly acknowledges the model's performance on 'addition, and multiplication' without expressing concern about the differential performance. The anonymous reviewer confirms the model's success on multiplication tasks without challenging the limitation noted by the authors. This limitation is presented transparently and accepted within the context of overall model success.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C62",
+      "C63",
+      "C64"
+    ],
+    "result": "The DPP-A attentional mechanism is functionally different from standard transformer self-attention and both are needed for strong OOD generalization in transformers. DPP-A selectively assigns greatest weight to grid cell embeddings of the frequency with maximum determinant of covariance matrix, while standard self-attention would weight embeddings across all frequencies and phases.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The anonymous reviewer explicitly states 'to allow for domain adaptation, the authors use DPP-A which is, in this context, a mechanism of adapting to input scale changes,' accepting the distinct functional role of DPP-A. The demonstration that transformers require both mechanisms (shown in Figures 4 and 6) is not challenged by either reviewer.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C5",
+      "C6",
+      "C14",
+      "C15",
+      "C21"
+    ],
+    "result": "The mammalian brain represents metric spaces using grid cell code in the entorhinal cortex, consisting of abstract representations of relational structure organized in recurring motifs. Grid cell responses exhibit invariance to translation by their period and to scale across frequencies due to their periodic properties.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The anonymous reviewer explicitly acknowledges 'the authors utilise grid cell codes, which are multi-scale as well as translationally invariant due to their periodicity,' accepting these established neuroscience properties. The editor's characterization of the work as using 'a grid cell coding scheme' without questioning its biological basis indicates acceptance of these foundational claims.",
+    "result_type": "MINOR"
+  }
+]

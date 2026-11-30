@@ -1,0 +1,127 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C22",
+      "C35",
+      "C74",
+      "C104"
+    ],
+    "result": "The authors introduce CeeMI (Cell state-dependent Mutual Information), a novel information-theoretic framework that uses maximum entropy inference to estimate the distribution of sensing abilities in cell populations from single-cell data and stochastic biochemical models.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor states the study 'convincingly highlights the difference between single-cell and population channel capacities' and that the authors 'use an existing theoretical framework relying on information theory and maximum entropy inference.' The third reviewer notes 'the utility of a metric based on the conditional mutual information to quantify fidelity of sensing and its heterogeneity (distribution) in a cell population is supported in the comparison with data.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C25",
+      "C26",
+      "C27",
+      "C34",
+      "C46",
+      "C47",
+      "C61",
+      "C63",
+      "C73",
+      "C101",
+      "C114",
+      "C115"
+    ],
+    "result": "The authors demonstrate that in heterogeneous cell populations, most individual cells have significantly better sensing abilities (higher mutual information) than suggested by traditional cell state-agnostic channel capacity estimates (~1 bit), with sensing fidelities widely distributed and skewing toward 2 bits for both EGF/EGFR and IGF/FoxO pathways.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While the editor finds the study 'convincingly highlights the difference between single-cell and population channel capacities,' the second reviewer raises critical concerns about the EGF/EGFR system, noting 'the EGF/EGFR system does not have any data to support any claim about single-cell information that's not heavily informed by models, which assume by construction that this variability is small, naturally leading the desired conclusion.' The reviewer also notes that 'since variability is small compared to the differences between distinct stimulations, of which there are only 4, all information quantities they get are around 2 bits, which is not approaching the information capacity but merely a statement that the number of tested doses is small.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C6",
+      "C28",
+      "C70",
+      "C72"
+    ],
+    "result": "For the IGF/FoxO pathway, the computational estimates of the distribution of single-cell sensing abilities from the CeeMI framework match closely with experimental estimates obtained from live-cell imaging data.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The second reviewer acknowledges that comparing within-cell variability to cell-to-cell variability 'supports the main claim of the paper that single cells are more precise than a mean cell,' but criticizes that 'they don't show it in the paper, but only in the response' and that 'they don't use this delta_0 variability to revise their estimate of the information accordingly.' The reviewer also notes 'the true variability is clearly larger than previously assumed' based on the blue simulation violin plot, contradicting the authors' conclusion that estimates are 'stable and reliable.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C7",
+      "C24",
+      "C29",
+      "C77",
+      "C85",
+      "C116"
+    ],
+    "result": "The authors identify specific cell state variables that correlate with cells' sensing abilities in the IGF/FoxO pathway, finding that response range strongly correlates with sensing ability (r=0.53 computational, r=0.29 experimental) while total nuclear FoxO levels show weak correlation (r=0.16 computational, r=0.04 experimental).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The third reviewer states 'the utility of a metric based on the conditional mutual information to quantify fidelity of sensing and its heterogeneity (distribution) in a cell population is supported in the comparison with data.' The reviewer also notes the paper 'found the joint distribution of the cell state dependent mutual information and two experimentally accessible state variables' and that 'the data approximately follow the contour lines of the joint distribution.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C75",
+      "C76"
+    ],
+    "result": "The variability in cell states and sensing abilities are temporally stable, with the same cell's FoxO responses to the same input showing significantly less variation compared to variation within the population.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "The second reviewer strongly recommends 'that the authors actually report the figure they provided as Reviewer Figure 2 in the manuscript' and criticizes that 'they should not claim that the within-cell variability (captured by the variability across distinct presentations of the stimulus) is well captured by their initial estimate (based on the variance within a single presentation of the stimulus).' The third reviewer also recommends moving this figure to the main body and addressing it more thoroughly.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C30",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96"
+    ],
+    "result": "Using a simple receptor-ligand model, the authors demonstrate that the time scale of cell state dynamics affects cells' individuality and sensing abilities, with slow mRNA dynamics leading to cell state-dependent mutual information while fast dynamics cause cells to lose memory of cell state conditioning.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "No reviewer explicitly challenges this theoretical modeling result. The editor's overall assessment that the study 'convincingly highlights the difference between single-cell and population channel capacities' implicitly includes this supporting analysis.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C117"
+    ],
+    "result": "The CeeMI approach will be useful for identifying bottlenecks in signal transduction and disentangling effects of cell state heterogeneity from noisy cellular responses in various cellular phenotypes including chemotaxis and cell proliferation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The third reviewer states 'the authors suggest that this metric can be used to infer \"bottlenecks\" in information transfer in signaling networks, where certain cell state variables have a lower joint distribution with the cell state dependent mutual information.' No reviewer challenges these prospective applications.",
+    "result_type": "MINOR"
+  }
+]

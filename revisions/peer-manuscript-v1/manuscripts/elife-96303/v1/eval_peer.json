@@ -1,0 +1,202 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47"
+    ],
+    "result": "The authors built a spiking network model (pDpsim) constrained by experimental data from zebrafish pDp, comprising 4000 E and 1000 I neurons receiving input from 1500 mitral cells. The model reproduced key features including sparse connectivity, low baseline firing rates (~0.1 Hz) increasing to ~1 Hz during odor presentation, odor-specific population activity, dominance of recurrent inputs (>80% of excitatory conductance), balanced state during odor stimulation, and inhibition-stabilized activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised the biological constraints of the model, stating 'The authors have done a good job of gathering the current experimental information to inform a biological-constrained spiking model' and 'the spiking model is well-constrained by experimental data from the zebrafish pDp.' The reviewers noted that 'spontaneous and odor stimulus triggered spiking activity is within the range of experimental measurements' without raising concerns about these foundational model properties.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C11",
+      "C12",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C109",
+      "C111",
+      "C112"
+    ],
+    "result": "Network models with assemblies but without E/I co-tuning (Scaled I networks with global inhibition) generated persistent attractor dynamics and exhibited biologically unrealistic broadening of the firing rate distribution. When α reached ~6, networks became unstable. In Scaled I networks, correlations between E and I conductances remained near zero, indicating E assemblies alone did not enhance E/I co-tuning, and global inhibition was insufficient to maintain stable, biologically plausible firing rate distributions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these findings without challenge. One reviewer noted the work 'deviating from traditional accounts of memory systems as attractor networks' and another stated the authors 'convincingly show that E/I assemblies lead to different geometries of stimulus representation compared to unstructured networks and networks with global inhibition.' The comparison between network types was identified as a key strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C13",
+      "C14",
+      "C15",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C113"
+    ],
+    "result": "Introducing E/I assemblies (Tuned networks) established E/I co-tuning, stabilized the firing rate distribution, and abolished persistent attractor states. In Tuned networks, correlations between E and I conductances were significantly higher than in rand or Scaled I networks, and networks exhibited significant co-tuning along the balanced axis. Activity within assemblies was substantially lower and more irregular than in Scaled I networks, and mean firing rates evoked by novel odors were indistinguishable from those evoked by learned odors. E/I co-tuning prevented excessive amplification without affecting global network activity.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly endorsed these findings, with one stating 'The authors provide compelling evidence that their model performs better in multiple situations (for e.g. in terms of network stability and shaping the geometry of representations), compared to traditional attractor networks.' Another noted the authors 'made a good effort to provide a mechanistic explanation of their results (especially on the mechanism underlying medium amplification in specific E/I network models)' and performed 'systematic analysis of the parameter space.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70"
+    ],
+    "result": "Scaled I networks responded to learned odors with persistent firing and high pattern correlations, implying attractor dynamics, whereas Tuned networks exhibited transient responses and modest pattern correlations similar to rand networks, without stable attractor states. In pattern completion tests, rand networks showed linear increases in output correlations that did not exceed input correlations; Scaled I networks showed typical signatures of pattern completion with abrupt increases and output correlations exceeding input correlations; Tuned networks showed output correlations higher than rand but lower than input correlations without steep increases near learned odors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these dynamics findings without objection. One reviewer noted 'the result regarding the projection of input patterns onto local manifolds and continuous representation of input/memory is very Intriguing and novel,' implicitly accepting the absence of discrete attractor dynamics in Tuned networks. The comparison across network types was identified as a methodological strength.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C78",
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C114"
+    ],
+    "result": "In Scaled I networks, odor inputs were discretely distributed between three locations in state space representing learned odors and residual odors, consistent with discrete attractor states. Tuned networks generated continuous representations of the odor subspace with geometry distorted in the vicinity of learned odors. E/I assemblies introduced local curvature that partially separated learned from novel odors without disrupting continuity. Dimensionality was highest in rand networks, very low in Scaled I networks, and intermediate in Tuned networks. When analysis was restricted to novel odors, dimensionality was similar between rand and Tuned networks, supporting the hypothesis that E/I assemblies locally constrain activity onto lower-dimensional manifolds.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly praised these geometric findings. One stated 'Particularly, the result regarding the projection of input patterns onto local manifolds and continuous representation of input/memory is very Intriguing and novel.' Another noted 'E/I assemblies lead to the activity being locally restricted onto manifolds - a dynamical structure in-between high-dimensional representations in unstructured networks and discrete attractors.' These findings were treated as central contributions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "In Tuned networks, variance of activity patterns related to novel odors decreased only slightly as a function of PC rank, while for learned odors variance was substantially higher in the direction of the first few PCs. Angles between edges connecting activity patterns were narrowly distributed around 1 rad in rand networks but smaller near learned patterns in Tuned networks. E neurons in E/I assemblies had large loadings on the first two PCs and increased firing rates to learned odors, while non-assembly neurons had slightly lower rates. Variance projected onto first few PCs was higher in Tuned E+I than rand networks, while variance along higher-order PCs was lower, indicating local activity manifolds are delineated by both amplification along preferred directions and suppression along other dimensions.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these detailed geometric characterizations without challenge. The mechanistic explanations were specifically praised in revision, with one reviewer noting the authors 'made a good effort to provide a mechanistic explanation of their results' and performed 'systematic analysis of the parameter space by changing different parameters of E and I neurons.' These analyses were treated as supporting the main geometric transformation findings.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C101",
+      "C102"
+    ],
+    "result": "The Mahalanobis distance (dM) was asymmetrically increased in Tuned E+I networks compared to rand networks, with large increases for distances between patterns related to learned odors and reference classes representing novel odors. The geometric transformation particularly enhanced discriminability of patterns representing learned odors. In Tuned E+I networks, classification probability of mixtures similar to a pure odor was significantly higher when the pure odor was learned, indicating E/I assemblies facilitated classification of inputs related to learned patterns. When neuronal subsets were drawn from the entire population rather than assemblies, dM was generally lower, indicating assembly neurons convey higher-than-average information about learned odors.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "One reviewer raised a concern about classification performance: 'Intuitively, classification (decodability) in discrete attractor networks is much better than in networks with continuous representations... The latter networks have the advantage of providing network stability compared to the Scaled I network, but at the cost of reduced network salience and, therefore, reduced input decodability. Thus, tuned E-I networks cannot always perform better than any other network.' This suggests the reviewer questioned whether the classification advantages claimed for Tuned networks are as clear-cut as presented, though other reviewers did not echo this concern.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C103",
+      "C104",
+      "C105"
+    ],
+    "result": "Lowest prediction errors for odor concentration were observed for learned odors in Tuned networks. Support vector machines achieved highest accuracy in estimating concentrations of pure odors in mixtures for learned odors in Tuned networks. Networks with E/I assemblies enable quantitative analysis of selected stimulus components in the presence of distractors, presumably due to geometric properties of the underlying neural manifold.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers did not challenge these concentration estimation findings. The addition of 'further analysis and discussion on the potential functional and computational significance of balanced specific E-I subnetworks' was noted as strengthening the study in revision, suggesting these functional analyses were viewed positively.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C106",
+      "C107",
+      "C108"
+    ],
+    "result": "In Tuned networks, introducing additional overlapping assemblies selectively increased discriminability of corresponding odor representations in PC space while population firing rates remained almost unchanged. In Scaled I networks, creating two additional memories resulted in convergence of representations in PC space and substantial increases in firing rates. These observations are consistent with the assumption that precise balance in E/I assemblies protects networks against instabilities during continual learning, even when memories overlap.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these continual learning findings without objection. One reviewer noted 'E/I assemblies lead to smoother representations of mixtures of stimuli while those stimuli can still be reliably classified, and allows for more robust learning of additional stimuli' as a key finding, explicitly endorsing the continual learning advantage.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C22"
+    ],
+    "result": "Continuous representations in networks with E/I assemblies enable fast pattern classification, can support continual learning, and may provide a basis for higher-order learning and cognitive computations.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accepted these broader functional implications. One noted 'This finding might open the door for future studies for exploring the functional advantage of these locally defined manifolds' and another stated 'The findings have potential implications that extend beyond the olfactory system and may be applicable to other neural systems and species.' The speculative nature of the higher-order learning claim was not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C119",
+      "C120",
+      "C121",
+      "C122"
+    ],
+    "result": "Balanced networks with E/I assemblies are generally consistent with experimental observations in piriform cortex and Dp. Pattern completion and its modulation by learning has been observed in piriform cortex of rodents, but odor-evoked firing patterns are typically irregular, variable, transient and less reproducible than in the OB even after learning, indicating activity does not converge onto stable attractor states. The hypothesis that memory networks contain E/I assemblies and operate in precise synaptic balance can be derived from basic assumptions about synaptic plasticity and firing rate stability.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers endorsed the biological relevance of the model. One stated 'The work supports recent studies reporting functional E/I subnetworks in several sensory cortexes' and another noted the model 'is also general enough to be potentially applied to findings in other animal models and brain regions.' The consistency with experimental observations was treated as a strength rather than questioned.",
+    "result_type": "MAJOR"
+  }
+]

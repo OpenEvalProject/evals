@@ -1,0 +1,160 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C4",
+      "C5",
+      "C20",
+      "C23",
+      "C25"
+    ],
+    "result": "OpenSpliceAI is a trainable, open-source reimplementation of SpliceAI in PyTorch that supports both training from scratch and transfer learning, with six subcommands for data preprocessing, model training, transfer learning, calibration, prediction, and variant analysis.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the tool's implementation and functionality. Reviewer 1 states the authors 'provide convincing evidence that their new implementation of SpliceAI matches the performance...while benefiting from improved computational efficiencies' and notes 'clear and abundant' documentation. The editor describes it as a 'modern and accessible PyTorch reimplementation.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C6",
+      "C7",
+      "C17",
+      "C18",
+      "C35",
+      "C36",
+      "C37",
+      "C63",
+      "C64"
+    ],
+    "result": "OpenSpliceAI achieves faster processing speeds, lower memory usage, and better GPU efficiency than the original SpliceAI, driven by optimized PyTorch implementation with dynamic computation graphs and on-demand GPU memory allocation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the computational improvements without challenge. Reviewer 1 explicitly states the new implementation benefits from 'improved computational efficiencies' and will enable 'faster prediction and retraining.' The editor confirms the implementation 'improves usability' while matching original performance.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C8",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34"
+    ],
+    "result": "OpenSpliceAI's output is highly concordant with SpliceAI, with the best-performing OSAIMANE model (10,000 nt flanking) showing slight improvements over SpliceAI-Keras: 1.25% increase in donor top-1 accuracy, 1.56% for acceptor sites, with performance improving with longer flanking sequences.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm performance equivalence. Reviewer 1 states the authors 'convincingly evaluate their newly trained models against those from the original SpliceAI package' and provide 'convincing evidence that their new implementation...matches the performance...of the original model.' The editor confirms 'convincing evidence that their OpenSpliceAI implementation matches the performance of the original.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C9",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62"
+    ],
+    "result": "In silico mutagenesis analyses confirm both models rely on similar sequence features, with median ISM correlation of 0.857, position weight matrix similarities of 0.996 (donor) and 0.997 (acceptor), and both models correctly predicting cryptic splicing events in MYBPC3, OPA1, and CFTR genes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the ISM validation. Reviewer 1 states the comparisons are 'convincing on the grounds of model performance and their evaluation of how well the new models match the original's understanding of non-local mutation effects.' However, Reviewer 1 suggests improvements: 'it would be helpful to see a histogram of the correlations' and recommends showing 'importance scores for each nucleotide at each position.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C24",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C68",
+      "C69"
+    ],
+    "result": "Species-specific models trained on mouse, honeybee, zebrafish, and Arabidopsis using OpenSpliceAI outperformed human-trained SpliceAI-Keras by 2% (mouse), 54% (honeybee), 19% (zebrafish), and 57% (Arabidopsis), with greater improvements for more distant species. Paralogous sequences were removed using minimap2 alignment (0.71-31.97% of test sequences).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly support cross-species performance. Reviewer 1 states the authors 'produce models with strong performance on non-human model species and a simple well well-documented pipeline for producing models tuned for any species of interest. This will be a boon for researchers working on splicing in these species.' The editor confirms the work enables 'flexible retraining across species.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C50",
+      "C51",
+      "C52",
+      "C70",
+      "C71",
+      "C72"
+    ],
+    "result": "Transfer learning from human to other species showed transfer-trained models consistently outperformed scratch-trained models in accuracy and stability, achieving near-optimal performance after one epoch versus 10 epochs for scratch-trained models. Reverse transfer (cross-species to human) accelerated convergence but final accuracy was comparable to scratch training.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the transfer learning results without challenge. Reviewer 1 notes the authors 'investigate how to extend SpliceAI to make predictions in new species' and provide 'functionality for model fine-tuning.' The editor confirms the work enables 'flexible retraining across species,' implicitly accepting the transfer learning capabilities.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C19",
+      "C53",
+      "C54",
+      "C55",
+      "C56"
+    ],
+    "result": "Model calibration using class-wise temperature scaling resulted in slight improvements in NLL loss and ECE, with temperature parameters indicating overconfidence (T>1) or underconfidence (T<1). OpenSpliceAI models are well calibrated.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 1 raises significant concerns about calibration interpretation: 'Their discussion of their package's calibration functionality does not adequately acknowledge the limitations of model calibration...A model is not calibrated or uncalibrated in and of itself, only with respect to a specific dataset.' The reviewer warns that 'calibration is not guaranteed or expected to hold for any shift in the dataset distribution' and requests clarification 'to avoid confusing downstream users.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C21",
+      "C22",
+      "C65",
+      "C66",
+      "C67",
+      "C74",
+      "C75"
+    ],
+    "result": "The models produced by OpenSpliceAI and SpliceAI are not identical due to variations in weight initialization, data shuffling, batch normalization, and optimizer stochasticity (AdamW). Both use ensemble averaging of five models to improve performance.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers implicitly accept these technical differences as they do not challenge the claim that models are 'not identical' while still affirming overall performance equivalence. Reviewer 1 confirms the implementation 'matches the performance...of the original model' despite these differences, and the editor similarly accepts 'convincing evidence' of performance matching.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C73"
+    ],
+    "result": "SpliceAI exhibits an inherent bias near transcript starts and ends when padded with flanking Ns, predicting donor and acceptor sites with extremely high signal that disappears when replaced with actual genomic sequence.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this observation about SpliceAI's bias. The claim is presented as a methodological observation discovered during ISM experiments, and reviewers' acceptance of the ISM validation (Reviewer 1: 'convincing...evaluation of how well the new models match the original's understanding') implicitly supports this finding.",
+    "result_type": "MINOR"
+  }
+]

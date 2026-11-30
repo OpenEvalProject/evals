@@ -1,0 +1,227 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C1",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C110",
+      "C116",
+      "C117",
+      "C118"
+    ],
+    "result": "The study developed a scRNA-seq approach using 18,233 cells from 4,489 F2 segregants, employing pooled growth, low-coverage genotyping (~0.2× coverage), HMM-based genotype correction, and DISCERN-based expression imputation to enable large-scale eQTL mapping.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "All reviewers acknowledge the technical approach as successful. Reviewer 1 states the authors 'successfully demonstrated their stated goal of developing, and illustrating the benefit of, a one-pot scRNA-seq experiment and analysis for eQTL mapping.' The editor describes it as a 'rigorous new method' that 'shows promise for improving the efficiency of genotype-to-phenotype mapping in yeast, providing convincing evidence for its efficacy.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54"
+    ],
+    "result": "The HMM-based genotype inference from low-coverage scRNA-seq data improved genotype quality, increasing strain recovery from 58.6% to 65.7% and improving relatedness (R²) from 0.59 to 0.73 between single cells and reference lineages.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the HMM approach without critique. Reviewer 1 notes the authors 'used a Hidden Markov Model (HMM) to infer genotypes and then identify the most likely known lineage genotype from the original dataset' as part of addressing technical challenges. The editor describes the method as 'rigorous' with 'convincing evidence for its efficacy.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C72"
+    ],
+    "result": "DISCERN imputation improved expression data quality, with reconstructed expression showing R²=50.0% (median 52.9%) correlation to original data, and the first PC explaining 99.6% of variance. Denoising increased genotype-expression interaction contribution and decreased model residuals by up to 8%.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge the DISCERN imputation approach or its performance metrics. Reviewer 1 acknowledges the authors addressed 'the sparsity of genotype data in the expression profiling' and 'several technical challenges associated with scRNAseq,' implicitly accepting the imputation strategy.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61"
+    ],
+    "result": "The scRNA-seq approach recapitulated results from bulk sequencing: heritability estimates matched previous studies across 15 phenotypes, QTL mapping identified 29 QTL (vs. 31 from bulk), with 86.2% similarity between methods and non-significant differences in effect sizes (p=0.29).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these validation results without objection. Reviewer 1 notes the authors 'successfully demonstrated their stated goal' and the editor describes the work as providing 'convincing evidence for its efficacy.' The validation against bulk methods is treated as supporting the technical approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C26",
+      "C27",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C73",
+      "C109"
+    ],
+    "result": "Variance partitioning revealed that for the 30C phenotype, only 0.69% of fitness variation is explained by expression independent of genotype, while 47.8% is explained by shared genotype-expression-phenotype variation, 20.9% by genotype alone, and ~30% remains unexplained residuals.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewer 3 acknowledges this as 'a novel finding' but raises significant caveats: '(1) the particular point will perhaps only be interesting to a small slice of the eQTL research community; (2) the authors provide no statistical controls/error estimate or independent validation of the variance partitioning analysis in Figure 3.' The lack of statistical validation and limited generalizability create uncertainty about the robustness of these specific percentages.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C76",
+      "C77",
+      "C78",
+      "C101"
+    ],
+    "result": "Expression heritability analysis showed genotype explains 75.7% of overall expression variance and 35.4% at the gene level (significantly higher than previous 30.0% estimate, p<2.2e-16). Highly heritable genes are enriched for carbohydrate catabolism and biosynthesis functions, while low heritability genes are enriched for cell cycle processes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept these heritability findings. Reviewer 1 notes 'we found that gene expression is highly heritable' as consistent with previous studies. The functional enrichment results are not challenged, and the comparison to Albert et al. 2018 is treated as validating the increased statistical power of the approach.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C79",
+      "C80",
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85"
+    ],
+    "result": "The increased scale enabled detection of a median of 21 eQTL per gene (almost 4× higher than previous studies), with newly detected eQTL increasing expression heritability by 5% on average (15.7% for 59.8% of genes), and revealing new enriched biological processes (DNA metabolism, nutrient response).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the increased eQTL detection as a benefit of scale. The editor notes the work 'identifies several new biological insights that build upon the field of genotype-to-phenotype mapping.' Reviewer 1 acknowledges 'the use of scRNAseq is likely to dramatically increase the statistical power of such studies,' supporting the claim of enhanced detection.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93"
+    ],
+    "result": "eQTL hotspots correlate with QTL effect sizes (ρ=0.33, p=5.21e-5), with high-effect QTL genes (MKT1, HAP1, IRA2, VPS70) located in regulatory hotspots affecting growth-related genes. For 35.1% of genes, eQTL effects correlate with fitness effects (p<0.05).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "While reviewers do not directly challenge these findings, Reviewer 3 notes 'the authors don't seem to use the single-cell growth/fitness estimates for anything else, as Figure 4 uses loci mapped to growth from a previously published, standard culture-by-culture approach.' This suggests the integration of expression and fitness data may not fully leverage the single-cell approach, creating some uncertainty about whether these correlations represent novel insights from the scRNA-seq method itself.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C94",
+      "C95",
+      "C96",
+      "C97",
+      "C98",
+      "C99",
+      "C100",
+      "C104",
+      "C105"
+    ],
+    "result": "All genes are affected by trans-regulatory loci, with trans-eQTL having comparable cumulative effects to cis-eQTL despite individually smaller effect sizes. Trans-eQTLs have 2× higher odds of affecting fitness than cis-eQTL (p=0.01), and QTL have 2× higher odds of being in eQTL hotspots in scRNA-seq data (vs. 0.72 odds ratio in bulk RNA-seq).",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the cis/trans analysis findings. The editor notes the work 'highlighted the larger aggregate effect of trans-regulation compared to cis-regulation' as a key contribution. Reviewer 1 acknowledges the authors addressed 'the question of how quantitative trait variation and expression variation are related,' implicitly accepting the cis/trans regulatory findings.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R10",
+    "claim_ids": [
+      "C102",
+      "C103"
+    ],
+    "result": "Gene expression contributes significantly to phenotypic variation, with most detected eQTL previously shown to be QTL, supporting the connection between transcriptome and trait variation.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept this general conclusion. Reviewer 1 states the authors 'successfully demonstrated their stated goal' of eQTL mapping, and the editor describes the work as identifying 'several new biological insights that build upon the field of genotype-to-phenotype mapping,' supporting the claimed contribution of expression to phenotypic variation.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R11",
+    "claim_ids": [
+      "C3",
+      "C29"
+    ],
+    "result": "The larger scale and multidimensionality of the scRNA-seq dataset enabled recapitulation of decades of GPM results while revealing new associations and identifying more regulatory hotspots containing previously identified QTL.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "The editor describes this as a 'useful study' that 'identifies several new biological insights that build upon the field of genotype-to-phenotype mapping.' Reviewer 1 confirms the authors 'successfully demonstrated their stated goal of developing, and illustrating the benefit of, a one-pot scRNA-seq experiment,' supporting the claim of both replication and novel discovery.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R12",
+    "claim_ids": [
+      "C62",
+      "C63"
+    ],
+    "result": "Nonsynonymous sites have 2.17× higher odds of being QTL than intergenic sites (p=1.94e-4), and disordered sites have 2.00× higher odds (p=1.67e-2), though differences with synonymous/structured sites are not significant.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these QTL enrichment findings. These results are presented as validation that the scRNA-seq approach recapitulates known biological features, and reviewers accept the overall validation framework.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R13",
+    "claim_ids": [
+      "C107",
+      "C108",
+      "C74",
+      "C75"
+    ],
+    "result": "Epistasis contributes relatively little to phenotypic variance (~5% of fitness), and transcriptomic variation contributes little to missing heritability, with broad-sense heritability similar to narrow-sense heritability for the 30C phenotype.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge these interpretations about epistasis and missing heritability. These claims are presented as contextual findings that help interpret the variance partitioning results, and reviewers accept them without objection.",
+    "result_type": "MINOR"
+  }
+]

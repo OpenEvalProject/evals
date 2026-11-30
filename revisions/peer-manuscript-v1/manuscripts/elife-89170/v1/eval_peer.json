@@ -1,0 +1,130 @@
+[
+  {
+    "result_id": "R1",
+    "claim_ids": [
+      "C20",
+      "C21",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29"
+    ],
+    "result": "The authors classify growth-feedback-induced failures into six distinct categories based on computational simulations of 425 circuit topologies. Type-I failures (precision loss, 49%) are the most common, followed by Type-II (sensitivity loss, 19%), with oscillation-related failures (Types III-IV) accounting for 17% and bistability-related failures (Types V-VI) accounting for 14% of all failures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly affirm the classification scheme as 'highly valuable to the community' and note that 'a detailed investigation into the reasons for adaptation failure upon the introduction of cell growth was conducted, distinguishing this work from other studies.' The comprehensive analysis and classification framework are praised as strengths with no challenges to the failure categories themselves.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R2",
+    "claim_ids": [
+      "C30",
+      "C31"
+    ],
+    "result": "Network topologies containing oscillation-supporting motifs exhibit dramatically higher fractions of oscillation-related failures (ranging from ~0% to ~80%) compared to topologies without such motifs, as demonstrated through computational analysis and illustrated in Figure 3a.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not question these findings about oscillation-supporting motifs and their correlation with failure rates. The 'systematic approach and depth of the analysis' is explicitly praised, and the computational methodology using Latin hypercube sampling is noted as ensuring 'robust coverage of the parameter space.'",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R3",
+    "claim_ids": [
+      "C32",
+      "C33"
+    ],
+    "result": "Bistability is observed in most circuit topologies (377 out of 425), while multistability is relatively rare, based on computational simulations across the parameter space.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers accept the bistability findings without challenge. One reviewer notes that 'the authors propose bistability or multistability as the primary mechanisms behind different types of adaptation failure' and acknowledges that 'their ODE simulations provide evidence' for these dynamics, offering 'valuable insights into the underlying dynamics of adaptation failures.'",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R4",
+    "claim_ids": [
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "result": "Eight optimal circuit topologies with high robustness against growth feedback share a common motif (Figure 5b) that represents one of the minimal topologies for perfect adaptation. These optimal circuits notably lack any inhibition link from output node C.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly state the study identifies 'core motifs that ensure robust performance under such conditions' and praise the identification of 'design features that enhance robustness against growth dynamics.' No concerns are raised about the optimal circuit identification or the shared motif analysis.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R5",
+    "claim_ids": [
+      "C42",
+      "C44",
+      "C47",
+      "C49"
+    ],
+    "result": "The motif shown in Figure 6c is beneficial for circuit robustness, while inhibition links from output node C are detrimental. Three distinct groups of circuits with different robustness levels are identified, with the red group (lowest robustness) having smaller average node concentrations and higher fractions of oscillation-related failures.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers affirm the robustness analysis, noting 'approaches for assessing robustness, such as the survival ratio Q, were employed, providing tools that may be applicable to a broad range of network topologies beyond adaptation.' The machine learning approach to identify crucial links is implicitly accepted as the systematic methodology is praised.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R6",
+    "claim_ids": [
+      "C55",
+      "C56",
+      "C57"
+    ],
+    "result": "Growth feedback can induce or strengthen oscillations in adaptive gene circuits, representing a general dynamical mechanism that negatively affects circuit robustness. Growth feedback effects show highly sensitive dependence on circuit topology, where even small structural differences can produce drastically different outcomes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers explicitly recognize these as key findings, stating 'the findings have important implications for synthetic biology, where host-circuit interactions frequently compromise desired behaviors.' The comprehensive analysis of topology-dependent effects is praised, and no concerns are raised about these general conclusions.",
+    "result_type": "MAJOR"
+  },
+  {
+    "result_id": "R7",
+    "claim_ids": [
+      "C58"
+    ],
+    "result": "A small subset of circuits (2092 circuits across 306 topologies, 1.4% of all tested) exhibit loss-and-recovery behavior where adaptation is lost at intermediate growth feedback levels but restored at higher levels.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers acknowledge this finding, noting 'the analysis includes scenarios where higher growth feedback restores adaptation in circuits that lose it at intermediate levels,' though they suggest 'further elaboration on the implications for circuit design would strengthen the impact.' The finding itself is not challenged.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R8",
+    "claim_ids": [
+      "C59"
+    ],
+    "result": "The failure scenarios identified for four-gene circuits are the same as those for three-gene circuits, indicating that the growth-feedback-induced failure mechanisms are general across circuit sizes.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "SUPPORTED",
+    "evaluation": "Reviewers do not challenge this extension to four-gene circuits. The generality of the findings is implicitly accepted as part of the 'systematic approach and depth of the analysis' that is praised as a strength of the work.",
+    "result_type": "MINOR"
+  },
+  {
+    "result_id": "R9",
+    "claim_ids": [
+      "C13",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67"
+    ],
+    "result": "The study analyzes 425 three-node circuit topologies previously identified as capable of adaptation (from 16,038 total possible topologies), comprising 206 NFBL and 219 IFFL family networks. Using stricter criteria than prior work, 4 of these 425 topologies did not demonstrate adaptation in this study.",
+    "reviewer_id": "PEER_REVIEW",
+    "reviewer_name": "Peer Reviewer",
+    "evaluation_type": "UNCERTAIN",
+    "evaluation": "Reviewers express concern that 'the study focuses exclusively on a preselected set of 425 topologies previously shown to achieve adaptation, limiting the exploration' and note this 'restricts the generality of the conclusions.' While the methodology is accepted, reviewers indicate 'offering detailed information in supplementary materials or a public repository would further enhance the paper's accessibility and reproducibility.'",
+    "result_type": "MINOR"
+  }
+]
