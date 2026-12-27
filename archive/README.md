@@ -1,4 +1,11 @@
-# Claim Analysis Tools
+# Historical analysis
+
+These notebooks, plots and utilities predate the manuscript-conditioned
+peer review dataset. They are retained for reference. Some scripts can make
+paid API calls or modify files in place. To reproduce the published analyses
+from saved measurements, use [OpenEval reproducibility](https://github.com/OpenEvalProject/openeval-reproducibility).
+
+## Claim analysis tools
 
 This directory contains tools for analyzing and searching scientific claims using semantic embeddings.
 
